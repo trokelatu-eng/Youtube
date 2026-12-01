@@ -1,0 +1,948 @@
+{
+  "seed": 20261202,
+  "family_a": {
+    "A1_V85_96_Mcol": {
+      "raw_hits_dom24": 16,
+      "raw_hits_dom72": 27,
+      "out_of": 72,
+      "shift_scores_dom72": {
+        "0": 27,
+        "1": 7,
+        "2": 7,
+        "3": 11,
+        "4": 10,
+        "5": 10
+      },
+      "best_global_perm_score": 27,
+      "best_global_perm": "ABCDEF",
+      "null_global_perm_mean": 21.38,
+      "null_global_perm_z": 3.07,
+      "per_video_v85_96_best_shift_sum": 31,
+      "null_per_video_v85_96_mean": 28.73,
+      "null_per_video_v85_96_z": 1.05,
+      "v85_96_per_video_detail": [
+        {
+          "video": 85,
+          "raw": 0,
+          "best_shift": 3,
+          "best_hits": 2
+        },
+        {
+          "video": 86,
+          "raw": 2,
+          "best_shift": 0,
+          "best_hits": 2
+        },
+        {
+          "video": 87,
+          "raw": 1,
+          "best_shift": 2,
+          "best_hits": 2
+        },
+        {
+          "video": 88,
+          "raw": 3,
+          "best_shift": 0,
+          "best_hits": 3
+        },
+        {
+          "video": 89,
+          "raw": 2,
+          "best_shift": 0,
+          "best_hits": 2
+        },
+        {
+          "video": 90,
+          "raw": 2,
+          "best_shift": 0,
+          "best_hits": 2
+        },
+        {
+          "video": 91,
+          "raw": 3,
+          "best_shift": 0,
+          "best_hits": 3
+        },
+        {
+          "video": 92,
+          "raw": 2,
+          "best_shift": 0,
+          "best_hits": 2
+        },
+        {
+          "video": 93,
+          "raw": 3,
+          "best_shift": 0,
+          "best_hits": 3
+        },
+        {
+          "video": 94,
+          "raw": 1,
+          "best_shift": 3,
+          "best_hits": 2
+        },
+        {
+          "video": 95,
+          "raw": 4,
+          "best_shift": 0,
+          "best_hits": 4
+        },
+        {
+          "video": 96,
+          "raw": 4,
+          "best_shift": 0,
+          "best_hits": 4
+        }
+      ],
+      "v73_84_raw_sum": 40
+    },
+    "A2_per_video_srow_sclr": {
+      "T0_V1_12": {
+        "t0_max_vid": 12,
+        "n_held": 492,
+        "raw_xy_hits": 59,
+        "best_per_vid_srow_xy_hits": 109,
+        "null_xy_mean": 104.96,
+        "null_xy_z": 1.25,
+        "raw_full_hits": 15,
+        "best_per_vid_srow_sclr_full_hits": 52,
+        "null_full_mean": 50.68,
+        "null_full_z": 1.72,
+        "inferred_srow_V49_72_dist": {
+          "0": 13,
+          "1": 3,
+          "2": 3,
+          "3": 2,
+          "4": 2,
+          "5": 1
+        }
+      },
+      "T0_V1_24": {
+        "t0_max_vid": 24,
+        "n_held": 421,
+        "raw_xy_hits": 37,
+        "best_per_vid_srow_xy_hits": 91,
+        "null_xy_mean": 89.97,
+        "null_xy_z": 0.31,
+        "raw_full_hits": 3,
+        "best_per_vid_srow_sclr_full_hits": 50,
+        "null_full_mean": 49.68,
+        "null_full_z": 0.41,
+        "inferred_srow_V49_72_dist": {
+          "0": 11,
+          "1": 3,
+          "2": 2,
+          "3": 4,
+          "4": 3,
+          "5": 1
+        }
+      },
+      "linear_rotor_V25_96_best": {
+        "unit": "video",
+        "a_col": 0,
+        "a_row": 0,
+        "hits": 39,
+        "out_of": 432
+      }
+    },
+    "A3_visual_dihedral_per_video_V25_96": {
+      "obs_hits": 66,
+      "out_of": 432,
+      "null_mean": 52.71,
+      "null_z": 2.66
+    }
+  },
+  "family_b": {
+    "B1_early_contradictions_V1_30": 53,
+    "B1_sample_contradictions": [
+      {
+        "at": "V05P3",
+        "morse": "A6R",
+        "old_v": "D1R",
+        "new_v": "D1I",
+        "prev_owner_of_new_v": null
+      },
+      {
+        "at": "V06P2",
+        "morse": "E3O",
+        "old_v": "F2B",
+        "new_v": "F2G",
+        "prev_owner_of_new_v": null
+      },
+      {
+        "at": "V07P2",
+        "morse": "B4G",
+        "old_v": "D5G",
+        "new_v": "A2B",
+        "prev_owner_of_new_v": null
+      },
+      {
+        "at": "V11P2",
+        "morse": "E4G",
+        "old_v": "D6R",
+        "new_v": "D6B",
+        "prev_owner_of_new_v": null
+      },
+      {
+        "at": "V12P1",
+        "morse": "B3V",
+        "old_v": "B2O",
+        "new_v": "C1R",
+        "prev_owner_of_new_v": null
+      },
+      {
+        "at": "V12P6",
+        "morse": "F5R",
+        "old_v": "E5V",
+        "new_v": "E5B",
+        "prev_owner_of_new_v": null
+      },
+      {
+        "at": "V13P3",
+        "morse": "D4G",
+        "old_v": "F3B",
+        "new_v": "F3R",
+        "prev_owner_of_new_v": "D4R"
+      },
+      {
+        "at": "V13P4",
+        "morse": "A5Y",
+        "old_v": "C5B",
+        "new_v": "C5G",
+        "prev_owner_of_new_v": null
+      },
+      {
+        "at": "V13P5",
+        "morse": "F5O",
+        "old_v": "B1G",
+        "new_v": "E5B",
+        "prev_owner_of_new_v": "F5R"
+      },
+      {
+        "at": "V13P6",
+        "morse": "C3Y",
+        "old_v": "B6R",
+        "new_v": "A1Y",
+        "prev_owner_of_new_v": "C3G"
+      },
+      {
+        "at": "V14P5",
+        "morse": "C3B",
+        "old_v": "B6I",
+        "new_v": "B6R",
+        "prev_owner_of_new_v": "C3Y"
+      },
+      {
+        "at": "V15P3",
+        "morse": "F5R",
+        "old_v": "E5B",
+        "new_v": "B1B",
+        "prev_owner_of_new_v": null
+      },
+      {
+        "at": "V15P5",
+        "morse": "A6Y",
+        "old_v": "F5G",
+        "new_v": "E6G",
+        "prev_owner_of_new_v": null
+      },
+      {
+        "at": "V16P1",
+        "morse": "F6R",
+        "old_v": "E2V",
+        "new_v": "E2O",
+        "prev_owner_of_new_v": "E5O"
+      },
+      {
+        "at": "V16P3",
+        "morse": "C3Y",
+        "old_v": "A1Y",
+        "new_v": "B6R",
+        "prev_owner_of_new_v": "C3B"
+      }
+    ],
+    "B1_oscillation_returns_on_M_changes": {
+      "returns_to_earlier_V": 19,
+      "total_V_changes": 321
+    },
+    "B2_video_conflict_graph": {
+      "agree_video_pairs": 67,
+      "conflict_video_pairs": 672,
+      "overlap_both_agree_and_conflict": 12,
+      "greedy_clique_size": 6,
+      "greedy_coloring_k": 9
+    },
+    "B2_regime_clustering_dv_gt_24": {
+      "n_pairs": 18,
+      "other_Mxy_Vxy_matches_obs": 1,
+      "other_Mxy_Vxy_matches_null_mean": 1.26,
+      "other_M_conflicts_obs": 0,
+      "other_M_conflicts_null_mean": 2.43
+    }
+  },
+  "family_c": {
+    "C1_exact_repeat_positions": {
+      "all_68": {
+        "same_pos": 15,
+        "total": 68,
+        "rate": 0.2206,
+        "null_mean": 11.21,
+        "z": 1.24
+      },
+      "both_le_24": {
+        "same_pos": 5,
+        "total": 33
+      },
+      "at_least_one_gt_24": {
+        "same_pos": 10,
+        "total": 35
+      },
+      "both_gt_24": {
+        "same_pos": 8,
+        "total": 26
+      },
+      "late_pairs_detail": [
+        {
+          "morse": "C3G",
+          "visual": "A1Y",
+          "occ": [
+            [
+              4,
+              2
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              28,
+              5
+            ]
+          ]
+        },
+        {
+          "morse": "A4I",
+          "visual": "B3V",
+          "occ": [
+            [
+              6,
+              5
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              52,
+              1
+            ]
+          ]
+        },
+        {
+          "morse": "D4G",
+          "visual": "F3B",
+          "occ": [
+            [
+              8,
+              5
+            ],
+            [
+              33,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "E4G",
+          "visual": "D6B",
+          "occ": [
+            [
+              11,
+              2
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              86,
+              2
+            ]
+          ]
+        },
+        {
+          "morse": "A3R",
+          "visual": "D4Y",
+          "occ": [
+            [
+              23,
+              5
+            ],
+            [
+              53,
+              2
+            ]
+          ]
+        },
+        {
+          "morse": "E2Y",
+          "visual": "C6Y",
+          "occ": [
+            [
+              27,
+              3
+            ],
+            [
+              82,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "D4O",
+          "visual": "D3V",
+          "occ": [
+            [
+              28,
+              2
+            ],
+            [
+              36,
+              2
+            ]
+          ]
+        },
+        {
+          "morse": "B4R",
+          "visual": "D3O",
+          "occ": [
+            [
+              31,
+              3
+            ],
+            [
+              36,
+              3
+            ]
+          ]
+        },
+        {
+          "morse": "F3Y",
+          "visual": "A4R",
+          "occ": [
+            [
+              33,
+              5
+            ],
+            [
+              95,
+              3
+            ]
+          ]
+        },
+        {
+          "morse": "F3B",
+          "visual": "E1O",
+          "occ": [
+            [
+              33,
+              6
+            ],
+            [
+              57,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "D4V",
+          "visual": "D2Y",
+          "occ": [
+            [
+              35,
+              3
+            ],
+            [
+              86,
+              3
+            ]
+          ]
+        },
+        {
+          "morse": "E3B",
+          "visual": "E3O",
+          "occ": [
+            [
+              35,
+              5
+            ],
+            [
+              96,
+              2
+            ]
+          ]
+        },
+        {
+          "morse": "A5R",
+          "visual": "A3O",
+          "occ": [
+            [
+              36,
+              1
+            ],
+            [
+              50,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "E6Y",
+          "visual": "C3G",
+          "occ": [
+            [
+              37,
+              6
+            ],
+            [
+              90,
+              3
+            ]
+          ]
+        },
+        {
+          "morse": "C6G",
+          "visual": "A3I",
+          "occ": [
+            [
+              38,
+              5
+            ],
+            [
+              61,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "F5G",
+          "visual": "C5R",
+          "occ": [
+            [
+              40,
+              1
+            ],
+            [
+              96,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "C1G",
+          "visual": "D2G",
+          "occ": [
+            [
+              40,
+              4
+            ],
+            [
+              53,
+              3
+            ]
+          ]
+        },
+        {
+          "morse": "D2B",
+          "visual": "C2I",
+          "occ": [
+            [
+              42,
+              2
+            ],
+            [
+              67,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "F2R",
+          "visual": "D4I",
+          "occ": [
+            [
+              42,
+              5
+            ],
+            [
+              66,
+              1
+            ]
+          ]
+        },
+        {
+          "morse": "A2G",
+          "visual": "D5R",
+          "occ": [
+            [
+              43,
+              4
+            ],
+            [
+              49,
+              2
+            ]
+          ]
+        },
+        {
+          "morse": "F4O",
+          "visual": "A4O",
+          "occ": [
+            [
+              46,
+              3
+            ],
+            [
+              71,
+              2
+            ],
+            [
+              73,
+              2
+            ]
+          ]
+        },
+        {
+          "morse": "D5R",
+          "visual": "B2V",
+          "occ": [
+            [
+              47,
+              4
+            ],
+            [
+              76,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "A4G",
+          "visual": "C5B",
+          "occ": [
+            [
+              49,
+              1
+            ],
+            [
+              63,
+              2
+            ]
+          ]
+        },
+        {
+          "morse": "F4B",
+          "visual": "B1I",
+          "occ": [
+            [
+              49,
+              4
+            ],
+            [
+              60,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "E2B",
+          "visual": "E3B",
+          "occ": [
+            [
+              50,
+              5
+            ],
+            [
+              84,
+              2
+            ]
+          ]
+        },
+        {
+          "morse": "C4Y",
+          "visual": "B4V",
+          "occ": [
+            [
+              51,
+              4
+            ],
+            [
+              79,
+              4
+            ]
+          ]
+        },
+        {
+          "morse": "B1R",
+          "visual": "A5O",
+          "occ": [
+            [
+              53,
+              4
+            ],
+            [
+              55,
+              1
+            ]
+          ]
+        },
+        {
+          "morse": "F1G",
+          "visual": "A6V",
+          "occ": [
+            [
+              57,
+              2
+            ],
+            [
+              64,
+              6
+            ]
+          ]
+        },
+        {
+          "morse": "D1R",
+          "visual": "E3R",
+          "occ": [
+            [
+              60,
+              1
+            ],
+            [
+              80,
+              1
+            ]
+          ]
+        }
+      ],
+      "video_lag_mod_k": {
+        "2": {
+          "zero_mod_count": 38,
+          "exp": 34.0,
+          "chi2": 0.94,
+          "z_approx": -0.04
+        },
+        "3": {
+          "zero_mod_count": 21,
+          "exp": 22.67,
+          "chi2": 0.38,
+          "z_approx": -0.81
+        },
+        "4": {
+          "zero_mod_count": 13,
+          "exp": 17.0,
+          "chi2": 5.18,
+          "z_approx": 0.89
+        },
+        "5": {
+          "zero_mod_count": 16,
+          "exp": 13.6,
+          "chi2": 2.74,
+          "z_approx": -0.45
+        },
+        "6": {
+          "zero_mod_count": 14,
+          "exp": 11.33,
+          "chi2": 6.29,
+          "z_approx": 0.41
+        },
+        "7": {
+          "zero_mod_count": 7,
+          "exp": 9.71,
+          "chi2": 7.76,
+          "z_approx": 0.51
+        },
+        "8": {
+          "zero_mod_count": 9,
+          "exp": 8.5,
+          "chi2": 8.71,
+          "z_approx": 0.46
+        },
+        "9": {
+          "zero_mod_count": 3,
+          "exp": 7.56,
+          "chi2": 15.38,
+          "z_approx": 1.85
+        },
+        "10": {
+          "zero_mod_count": 7,
+          "exp": 6.8,
+          "chi2": 7.88,
+          "z_approx": -0.26
+        },
+        "11": {
+          "zero_mod_count": 2,
+          "exp": 6.18,
+          "chi2": 20.97,
+          "z_approx": 2.45
+        },
+        "12": {
+          "zero_mod_count": 4,
+          "exp": 5.67,
+          "chi2": 14.59,
+          "z_approx": 0.77
+        },
+        "13": {
+          "zero_mod_count": 2,
+          "exp": 5.23,
+          "chi2": 14.97,
+          "z_approx": 0.61
+        },
+        "14": {
+          "zero_mod_count": 4,
+          "exp": 4.86,
+          "chi2": 25.06,
+          "z_approx": 2.36
+        },
+        "15": {
+          "zero_mod_count": 2,
+          "exp": 4.53,
+          "chi2": 20.24,
+          "z_approx": 1.18
+        },
+        "16": {
+          "zero_mod_count": 1,
+          "exp": 4.25,
+          "chi2": 23.76,
+          "z_approx": 1.6
+        },
+        "17": {
+          "zero_mod_count": 2,
+          "exp": 4.0,
+          "chi2": 40.0,
+          "z_approx": 4.24
+        },
+        "18": {
+          "zero_mod_count": 2,
+          "exp": 3.78,
+          "chi2": 42.12,
+          "z_approx": 4.31
+        },
+        "19": {
+          "zero_mod_count": 2,
+          "exp": 3.58,
+          "chi2": 34.26,
+          "z_approx": 2.71
+        },
+        "20": {
+          "zero_mod_count": 2,
+          "exp": 3.4,
+          "chi2": 30.82,
+          "z_approx": 1.92
+        },
+        "21": {
+          "zero_mod_count": 0,
+          "exp": 3.24,
+          "chi2": 39.47,
+          "z_approx": 3.08
+        },
+        "22": {
+          "zero_mod_count": 0,
+          "exp": 3.09,
+          "chi2": 53.65,
+          "z_approx": 5.04
+        },
+        "23": {
+          "zero_mod_count": 4,
+          "exp": 2.96,
+          "chi2": 55.79,
+          "z_approx": 5.09
+        },
+        "24": {
+          "zero_mod_count": 3,
+          "exp": 2.83,
+          "chi2": 47.06,
+          "z_approx": 3.55
+        }
+      }
+    },
+    "C2_Vclr_OYGBIV_joint_step": {
+      "in_pair": {
+        "n": 101,
+        "sum_Vxy_manhattan": 402,
+        "same_Mrow": 17,
+        "same_Vrow": 18,
+        "Mclr_also_OYGBIV": 15,
+        "same_Mcol": 15,
+        "same_Vcol": 16,
+        "same_Mclr": 8
+      },
+      "out_pair": {
+        "n": 379,
+        "sum_Vxy_manhattan": 1468,
+        "same_Mrow": 67,
+        "same_Mclr": 44,
+        "same_Vcol": 61,
+        "same_Mcol": 67,
+        "Mclr_also_OYGBIV": 47,
+        "same_Vrow": 64
+      },
+      "in_pair_mean_Vxy_dist": 3.9802,
+      "out_pair_mean_Vxy_dist": 3.8734
+    },
+    "C3_dom_Mcol_6x6_partition": {
+      "A": [
+        "D1",
+        "B3",
+        "D4",
+        "C5",
+        "D5",
+        "F5",
+        "E6"
+      ],
+      "B": [
+        "C1",
+        "A2",
+        "B2",
+        "E2",
+        "A3",
+        "A6"
+      ],
+      "C": [
+        "A1",
+        "F1",
+        "B4",
+        "E4",
+        "A5",
+        "B5",
+        "B6"
+      ],
+      "D": [
+        "C2",
+        "D2",
+        "C3",
+        "D3",
+        "F3",
+        "C4"
+      ],
+      "E": [
+        "F2",
+        "E3",
+        "C6",
+        "D6",
+        "F6"
+      ],
+      "F": [
+        "B1",
+        "E1",
+        "A4",
+        "F4",
+        "E5"
+      ]
+    }
+  }
+}

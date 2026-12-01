@@ -150,3 +150,32 @@ Seed: 20261201, Permutationen: 2000 (Fenster: 400, Matrizen: 150).
     rank  8: obs=10.978 (null=7.974, z=+12.62)
     rank  9: obs=10.896 (null=7.618, z=+14.09)
     rank 10: obs=10.561 (null=7.304, z=+16.08)
+
+======================================================================
+PHASE 2: MODELLFAMILIEN A (SHIFTS/ROTOREN), B (SWAPS/REGIME), C (VERBORGENE KANÄLE)
+======================================================================
+
+--- FAMILIE A1: V85-96 Mcol-SHIFT / PERMUTATION (gegen dom72, n=72) ---
+  Rohtreffer V85-96 (dom24 / dom72): 16 / 27 von 72
+  Zyklische Shifts s=0..5 (dom72):  {0: 27, 1: 7, 2: 7, 3: 11, 4: 10, 5: 10}
+  Beste globale 6!-Perm auf V85-96:  27/72 (ABCDEF) | Null=21.38 (z=+3.07)
+  Pro-Video bester Mcol-Shift Summe: 31/72 | Null=28.73 (z=+1.05)
+
+--- FAMILIE A2: PRO-VIDEO (s_row, s_clr)-SHIFTS GEGEN T0 (strenge Paare) ---
+  T0=V01-12: {'t0_max_vid': 12, 'n_held': 492, 'raw_xy_hits': 59, 'best_per_vid_srow_xy_hits': 109, 'null_xy_mean': 104.96, 'null_xy_z': 1.25, 'raw_full_hits': 15, 'best_per_vid_srow_sclr_full_hits': 52, 'null_full_mean': 50.68, 'null_full_z': 1.72, 'inferred_srow_V49_72_dist': {0: 13, 1: 3, 2: 3, 3: 2, 4: 2, 5: 1}}
+  T0=V01-24: {'t0_max_vid': 24, 'n_held': 421, 'raw_xy_hits': 37, 'best_per_vid_srow_xy_hits': 91, 'null_xy_mean': 89.97, 'null_xy_z': 0.31, 'raw_full_hits': 3, 'best_per_vid_srow_sclr_full_hits': 50, 'null_full_mean': 49.68, 'null_full_z': 0.41, 'inferred_srow_V49_72_dist': {0: 11, 1: 3, 2: 2, 3: 4, 4: 3, 5: 1}}
+  Linearer Rotor (V25-96): {'unit': 'video', 'a_col': 0, 'a_row': 0, 'hits': 39, 'out_of': 432}
+
+--- FAMILIE A3: VISUELLE DIEDER-SYMMETRIE PRO VIDEO (V25-96) ---
+  {'obs_hits': 66, 'out_of': 432, 'null_mean': 52.71, 'null_z': 2.66}
+
+--- FAMILIE B: SWAPS, KONFLIKTGRAPH & REGIME-CLUSTERING ---
+  B1 Oszillationen (Rückkehr zu früherem V): {'returns_to_earlier_V': 19, 'total_V_changes': 321}
+  B2 Videokonflikt-Graph: {'agree_video_pairs': 67, 'conflict_video_pairs': 672, 'overlap_both_agree_and_conflict': 12, 'greedy_clique_size': 6, 'greedy_coloring_k': 9}
+  B2 Regime-Clustering (|v1-v2|>24 mit mind. 1 exakter Wiederholung): {'n_pairs': 18, 'other_Mxy_Vxy_matches_obs': 1, 'other_Mxy_Vxy_matches_null_mean': 1.26, 'other_M_conflicts_obs': 0, 'other_M_conflicts_null_mean': 2.43}
+
+--- FAMILIE C: WIEDERHOLUNGS-POSITIONEN, OYGBIV-KOPPLUNG & 6x6-PARTITION ---
+  C1 Gleiche Position (pos1==pos2) gesamt: {'same_pos': 15, 'total': 68, 'rate': 0.2206, 'null_mean': 11.21, 'z': 1.24}
+  C1 Gleiche Position both<=24: {'same_pos': 5, 'total': 33} | any>24: {'same_pos': 10, 'total': 35} | both>24: {'same_pos': 8, 'total': 26}
+  C2 Vclr OY/GB/IV vs Nicht-Paar: in_pair={'n': 101, 'sum_Vxy_manhattan': 402, 'same_Mrow': 17, 'same_Vrow': 18, 'Mclr_also_OYGBIV': 15, 'same_Mcol': 15, 'same_Vcol': 16, 'same_Mclr': 8}, out_pair={'n': 379, 'sum_Vxy_manhattan': 1468, 'same_Mrow': 67, 'same_Mclr': 44, 'same_Vcol': 61, 'same_Mcol': 67, 'Mclr_also_OYGBIV': 47, 'same_Vrow': 64}
+  C3 6x6-Partition nach dom_Mcol (all 576): {'A': ['D1', 'B3', 'D4', 'C5', 'D5', 'F5', 'E6'], 'B': ['C1', 'A2', 'B2', 'E2', 'A3', 'A6'], 'C': ['A1', 'F1', 'B4', 'E4', 'A5', 'B5', 'B6'], 'D': ['C2', 'D2', 'C3', 'D3', 'F3', 'C4'], 'E': ['F2', 'E3', 'C6', 'D6', 'F6'], 'F': ['B1', 'E1', 'A4', 'F4', 'E5']}
