@@ -1,0 +1,123 @@
+ARCUS GRID — FORSCHUNGSBERICHT RUNDE 15 (2026-12-01, 03:20 CET)
+=====================================================================
+Repo: /root/Projekte/Youtube (main) | Seeds: 20261239..20261242
+Quelldaten (streng schreibgeschützt):
+  - research/recording_all_validation.json (576 Events in V01..V96, pos 1..6)
+  - research/recording_all_audio_video_summary.tsv (96 Videos)
+  - research/arcus_source.csv (96 Videos)
+Teilmengen-Buchführung (Originalindizes 1..96 / 1..6 bleiben stets erhalten):
+  - Alle Events: 576 | Strict XY: 575 (ohne V95P6 timing-distorted Mrow)
+  - Strict Mclr (identified / identified_terminal_fragment): 564 (alle identified incl. cut assumption: 570; rein 'identified': 558)
+  - Jointly strict (`strictly_supported_for_constraint_tests`): 563 (V01-12: 71, V13-96: 492)
+
+---------------------------------------------------------------------
+1. TRACK 1 — MECHANISMUS DER FRÜHEN Vxy -> Mrow/Mxy-KOPPLUNG & V37-BRUCH
+   Script: research/round15/arcus_r15_track1_early_vxy_mxy_mechanism.py
+   Output: research/round15/arcus_r15_track1_results.json (Seed 20261239, 31.36s)
+---------------------------------------------------------------------
+[A] 8-Block-Verlauf (je 12 Videos / 72 Events, Strict XY = 575, 12-Fold LOVO alpha=1.0):
+  - B1 (V01-12, n=72, dedup=50): LOVO Vxy->Mrow +0.2583 Bit (acc 38.9%), CMI_full z=+6.51 (p=0.002), LOVO Mcol +0.6275 Bit
+  - B2 (V13-24, n=72, dedup=56): LOVO Vxy->Mrow +0.1129 Bit (acc 36.1%), CMI_full z=+5.18 (p=0.002), LOVO Mcol +0.4273 Bit
+  - B3 (V25-36, n=72, dedup=67): LOVO Vxy->Mrow +0.0760 Bit (acc 30.6%), CMI_full z=-0.32 (p=0.671), LOVO Mcol +0.3460 Bit
+  - B4 (V37-48, n=72): LOVO Vxy->Mrow -0.0288 Bit, CMI z=-0.02, LOVO Mcol +0.3180 Bit
+  - B5 (V49-60, n=72): LOVO Vxy->Mrow -0.0579 Bit, CMI z=+0.26, LOVO Mcol +0.2667 Bit
+  - B6 (V61-72, n=72): LOVO Vxy->Mrow -0.1173 Bit, CMI z=+0.86, LOVO Mcol +0.4560 Bit
+  - B7 (V73-84, n=72): LOVO Vxy->Mrow -0.1130 Bit, CMI z=-0.12, LOVO Mcol +0.3119 Bit
+  - B8 (V85-96, n=71): LOVO Vxy->Mrow -0.1438 Bit, CMI z=-2.07, LOVO Mcol +0.0255 Bit (auffälliger Abfall von Mcol am Ende!)
+  (Methodische Anmerkung: Innerhalb einzelner 12-Video-Blöcke erzeugt (Mxy,Vxy)-Deduplizierung ein mathematisches Artefakt z=-1.18..-2.46 gegen within-Mcol-Shuffles, weil Mcol->Vxy durch die Deduplizierung bereits ausgeglichen ist und Mrow-Shuffles wieder Mehrfachkollisionen erzeugen.)
+
+[B] Feiner 16-Block-Verlauf (je 6 Videos, Modell trainiert auf V01-36 \ Block):
+  - V01-06: Mrow +0.1763 Bit (acc 36.1%), Mcol +0.8019 Bit
+  - V07-12: Mrow +0.1145 Bit (acc 36.1%), Mcol +0.7448 Bit
+  - V13-18: Mrow +0.2153 Bit (acc 63.9%), Mcol +0.9627 Bit (Peak durch V01-12-Templates!)
+  - V19-24: Mrow -0.0292 Bit (acc 27.8%), Mcol +0.5068 Bit
+  - V25-30: Mrow -0.0645 Bit, V31-36: -0.1065 Bit (nur noch schwache intra-block Wiederholungen innerhalb V25-36: LOVO +0.0760)
+  - Ab V37-42 bis V91-96: durchgehend -0.1335..-0.6425 Bit (kompletter Zusammenbruch des V01-36-Mrow-Mappings).
+  - Sub-Regimes: V37-96 besitzt KEIN eigenes Vxy->Mrow-Regime (V37-60 LOVO -0.0309, V61-96 LOVO -0.1006). Umgekehrt liefert Mxy->Vrow (vy) in V37-96 zwar LOVO +0.1074 Bit (acc 26.5% vs 21.4%), dies folgt aber rein asymmetrisch aus dem bestehenden Vxy->Mcol-Gesetz.
+
+[C] Lineare/Modulare Scans, 36x36-Ungarische Bijektion & Symmetrien in V01-36 (konfirmatorisch kontrolliert gegen within-Mcol-Shuffles):
+  - Lineare/Modulare Gesetze mod 6: Bestes (2a+5b+2)%6 auf V01-12 trifft 27/72 (p=0.028 unkorr. über 216, aber 1296-Scan p=0.106); V01-36 max 71/216 (p=0.036 bei 216, p=0.060 bei 1296). KEIN sauberes modulares Gesetz.
+  - 36x36-Ungarische Max-Weight-Bijektion: V01-36 gesamt 82/216 (38.0%, z=+7.15 vs within-Mcol-Null), V37-96 gesamt 76/359 (21.2%, z=+0.06 vs within-Mcol-Null!). Der scheinbare Mrow-Zusammenhang in V01-36 ist somit KEINE globale Polybius-Bijektion, sondern Template-Wiederholung aus V01-18. (Auf dedup 0/1-Matrizen z=-4.54 / -7.98 wegen reiner Kombinatorik.)
+  - Symmetrie von P(Mrow|Vxy) in V01-36: KEINE Spiegel-/Rotations-/Transpositionssymmetrie (Mirror-X wcos=-0.2105 z=-1.96; Mirror-Y z=-0.46; Rot180 z=-2.67; Transpose z=-0.46; bestes 15er-Spaltenpairing AD/BF/CE nur z=+1.68 p=0.060).
+
+---------------------------------------------------------------------
+2. TRACK 2 — KLASSISCHE CHIFFREN: BIFID, GL(2, Z_6) AFFIN & DELIMITER/GAP-AUDIT
+   Script: research/round15/arcus_r15_track2_classical_ciphers_v2.py
+   Output: research/round15/arcus_r15_track2_results.json (Seed 20261240, 84.02s)
+---------------------------------------------------------------------
+[A] Bifid / Polybius-Entfraktionierung (Perioden p=2..12 auf V01-94 n=564, V01-36 n=216, V37-94 n=348; 300 within-video Positionsshuffles):
+  - Periode p=6 (exakt videoweise) ist komplett NEGATIV in allen drei Blöcken und allen 4 Modi (un_xy, un_yx, re_xy, re_yx):
+    V01-94 M/V IoC z=-0.31..-2.53, MI=1.46..1.54 Bits (< Baseline MI=2.1474 Bits; bestes p=6 z_mi=+1.07).
+    V01-36 MI=2.33..2.43 (< Baseline 3.0585); V37-94 p=6 max z_mi=+1.96 (p=0.037 unkorrigiert über 88 Tests -> Zufall).
+  - Bestes p insgesamt (p=2 M un_yx z_mi=+6.02) ist rein trivial, weil un_yx Mcol ungemischt am ersten/zweiten Koordinatenplatz konzentriert.
+  ==> FALSIFIZIERT: Videoweises Bifid / Polybius-Fraktionierung liegt nicht vor.
+
+[B] Alle 10.368 invertierbaren 2D-Affinchiffren GL(2, Z_6) (288 Matrizen mit det in {1,5} x 36 Shifts):
+  - V01-12 (n=72): Max-Mxy = 15/72 (20.8%, A=(3,1,2,5), s=(2,2)), z=+3.93 (p=0.010 vs within-Mcol).
+  - V01-36 (n=216): Max-Mxy = 29/216 (13.4%, A=(3,1,2,5), s=(2,2)), z=+4.58 (p=0.005 vs within-Mcol).
+    Nachprüfung: Die 29 Treffer stammen aus nur 10 wiederholten Zellen (A1->C3: 6x, F5->D3: 4x, D6->E4: 4x, B1->F5: 4x = 18/29 reine Template-Repeats), nicht aus einer globalen Bijektion!
+  - V37-96 (n=359): Max-Mxy = 31/359 (8.6%, A=(2,3,1,5), s=(2,5)), z=+1.41 (p=0.119 vs within-Mcol -> rein durch Vxy->Mcol getrieben).
+
+[C] Delimiter-/Inter-Arrival-Gap-CV & Entropien:
+  - Niedrigste Gap-CVs treten bei Vclr auf (R: mean=7.22 CV=0.661 z=-2.43 p=0.004; O: mean=6.12 CV=0.681 z=-2.45 p=0.002; Y: CV=0.704 z=-2.27 p=0.010) — direkte Konsequenz der bekannten videoweisen Selbstvermeidung (~5 verschiedene Farben pro 6er-Block verhindern Gap=1!). Bei Mxy/Vxy-Top12 (24 Zellen) erreicht nur Vxy=32 (F3, k=20) p=0.004 (CV=0.526, Erwartungsrauschen bei 24 Tests). Keine Worttrennzeichen-Signatur.
+  - Unigramm-Entropien H1: Vxy=5.0729, Mxy=5.1239, Vclr=2.7981, Mclr(558 identified)=2.7102, Vcol=2.5761, Mcol=2.5762, Vrow=2.5626, Mrow=2.5750. Bedingte Bigramm-Entropien innerhalb/zwischen Videos über 36 Zustände zeigen nur kleine-Stichproben-Bias (n=480 / 95 auf 1296 Zellen); über 6-7 Zustände liegt H_within bei 2.53-2.55 (Mclr 2.62, Vclr 2.68).
+
+---------------------------------------------------------------------
+3. TRACK 3 — EINHEITLICHES KAUSALES GESAMTMODELL & REST-ENTROPIE-BUDGET (V13-96)
+   Script: research/round15/arcus_r15_track3_unified_forward_model.py
+   Output: research/round15/arcus_r15_track3_results.json (Seed 20261241, 16.14s)
+---------------------------------------------------------------------
+Strikt kausal (Train nur V1..v-1, alle Hyperparameter präquentiell ohne Zukunftsleck gewählt; 2000 Video-Block-Bootstraps):
+Roh-Uniform-Entropie pro 6-Tupel = log2(36*7*36*7) = 15.9546 Bit.
+Empirische Marginal-Baseline M0 auf V13-96 (n=492 jointly strict) = 15.9646 Bit/Event.
+
+[A] Gesamt V13-96:
+  - Vxy innerhalb Video (n=504): +0.00918 Bit (z=+0.83, CI=[-0.014,+0.030]) — schwaches Signal (gegen Vclr-Null in R11 z=-2.98, log-loss-seitig klein).
+  - Vclr all6 OYGBIV vs M0 (n=504): +0.12364 Bit (z=+4.82) | pos2..6 (n=420): +0.14837 Bit (z=+4.68; excl allein +0.11393 z=+4.51; adaptiv 105er +0.12830 z=+3.83).
+  - Mcol | Vxy vs M0 (n=504): +0.51951 Bit (z=+7.60, 270/504 vs 102/504 Treffer).
+  - Mrow online vs M0 (n=503): +0.05745 Bit (z=+3.19) | +lag2+Vxy vs M0: +0.07609 Bit (z=+2.18).
+  - Mclr excl/adaptive vs M0 (n=493): -0.01863 / -0.02072 Bit (z=-2.05/-1.30) -> NEGATIV/NULL kausal!
+  - Faktorisiertes Gesamtmodell (n=492): Dir A = 15.2500 Bit (+0.71460, z=+7.77) | Dir B = 15.2477 Bit (+0.71697, z=+7.61).
+  - + Exakte Repeat-Memorisierung (elig=339/340, hits=44):
+    * Dir A (V + M|V): 15.1609 Bit/Event (**+0.80372 Bit Gewinn**, z=+7.37, CI=[+0.597,+1.019])
+    * Dir B (M + V|M): 15.1102 Bit/Event (**+0.85440 Bit Gewinn**, z=+7.34, CI=[+0.635,+1.088])
+
+[B] SCHARFER REGIME-KONTRAST V13-36 (n=142) vs V37-96 (n=350):
+  1) V13-36 (n=142):
+     - Mcol|Vxy: +0.68686 Bit (z=+4.74)
+     - Mrow_full (Lag2 + zerfallendes Vxy): +0.16780 Bit (z=+2.04; Lag2 +0.0271 z=+2.29; Vxy->Mrow +0.1787 z=+2.22 über online)
+     - Vclr pos2..6 OYGBIV: NUR +0.03559 Bit (z=+0.66, CI=[-0.071,+0.137]) — im Frühregime praktisch AUS!
+     - ExactMem (Dir B): +0.35398 Bit (z=+2.46)
+     - Gesamtgewinn Dir B = **+1.20417 Bit/Event (z=+4.38)** -> Rest-Entropie H_res = **14.6874 Bit/Event**.
+  2) V37-96 (n=350):
+     - Vclr pos2..6 OYGBIV: **+0.19349 Bit (z=+5.39)** (all6 +0.16124, z=+5.19; excl +0.14174, adaptiv +0.17770) — schaltet sich ab V37 stark AN!
+     - Mcol|Vxy: +0.45257 Bit (z=+6.06)
+     - Mrow online vs M0: +0.08487 Bit (z=+3.61); Vxy->Mrow schadet (-0.04558, z=-1.84).
+     - ExactMem (Dir B): +0.04957 Bit (z=+1.06).
+     - Gesamtgewinn Dir B = **+0.71250 Bit/Event (z=+6.25)** -> Rest-Entropie H_res = **15.2818 Bit/Event** (~95.8% der 15.95 Bit Roh-Entropie bleiben kausal unvorhersagbar!).
+
+---------------------------------------------------------------------
+4. TRACK 4 — AUFNAHME-BATCHES, QUELL-DISKREPANZEN & YOUTUBE-METADATEN-AUDIT
+   Script: research/round15/arcus_r15_track4_source_and_archive_audit.py
+   Output: research/round15/arcus_r15_track4_results.json (Seed 20261242, 0.28s)
+---------------------------------------------------------------------
+[A] Aufnahme-Dateien (file_index 1..6) vs Regime-Grenzen:
+  - Exakte Zuordnung: file 1=V01-15, file 2=V16-30, file 3=V31-45, file 4=V46-60, file 5=V61-75, file 6=V76-96 (n=21).
+  - Die Brüche V12->V13 (innerhalb file 1, source_block 12->13) und V36->V37 (innerhalb file 3, source_block 6->7) liegen NICHT auf Dateigrenzen.
+  - ANOVA über file_index: Vclr XOR==1 unverändert (z=-0.28, p=0.539). Leichter Drift bei unit_ms (23.91->23.41 ms, z=+2.27, p=0.026) und mr_lag2 (fällt in file 6 auf 0.151, z=+1.90, p=0.042). Zudem fällt glob_vxy_mcol_acc in file 6 auf 43.7% (vs 58.9..73.3% in file 1..5).
+
+[B] Validierung vs Source-Transkript & CSV:
+  - CSV vs validation.json source_visual / source_morse: 0 Abweichungen (576/576 identisch).
+  - Abweichungen validation vs source: exakt 5 Fälle, ausschließlich '?' am Pos-6-Mclr-Ende (V02 C3?->C3G, V54 E1?->E1B, V71 F4?->F4G, V72 D1?->D1I, V93 A1?->A1G), plus V27P6 B6?, wo bereits source_morse '?' hat.
+  - Explorative Mclr-Sensitivitätsprüfung (Einsetzen der 5 source_morse-Farben): praktisch unverändert (within-vid n=474->479, XOR==5: 60/474=12.66% -> 61/479=12.73%, Top-1 Pairing bleibt RY/GB/IV mit 95->96 Treffern, 20.04%).
+
+[C] YouTube Video-IDs (`arcus_source.csv`):
+  - Wichtiger Datenhygiene-Fund: Unter 96 Videos gibt es nur 95 eindeutige YouTube-Links! Arcus Grid 000010 (D4YC3YB1BE5OE3RA2Y) und Arcus Grid 000011 (D1OE4GB4VA6YD2RB3V) tragen beide denselben Link `https://www.youtube.com/watch?v=yB--1SKhFjg` (CSV-Link-Duplikat; Video-Inhalte sind verschieden).
+  - Keine Korrelation der Base64-ID-Werte mit Era (p=0.501), file_index (p=0.240), Videonummer (r=+0.123, p=0.242), Mrow-Mittel (r=-0.087) oder unit_ms (r=-0.143).
+
+---------------------------------------------------------------------
+HAUPT-SYNTHESE NACH RUNDE 15:
+Die Gesamtstruktur teilt sich sauber in drei Schichten:
+1. Stationärer (aber in V85-96 abschwächender) Kern: Vxy -> Mcol (+0.52 Bit kausal).
+2. Früh-Regime V01-36: Hohe Template-Wiederholung (V01-12 -> V13-18) treibt scheinbare Vxy->Mrow-Kopplung und exakte Memorisierung (+1.20 Bit Totalgewinn in V13-36), während Vclr OY/GB/IV praktisch aus ist (+0.036 Bit). Keine 36x36-Polybius-Bijektion, kein GL(2,Z_6)-Gesetz, keine Spiegelsymmetrie.
+3. Spät-Regime V37-96: Vxy->Mrow und Template-Memorisierung erlöschen; exakt ab hier schaltet Vclr innerhalb Videos (Selbstvermeidung + OY/GB/IV auf +0.193 Bit, z=+5.39) voll ein. Bifid p=2..12 und Delimiter-Hypothesen sind falsifiziert; in V37-96 bleiben 15.28 Bit pro 6-Tupel (95.8% der Roh-Entropie) kausal unerklärt.
