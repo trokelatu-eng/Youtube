@@ -1,0 +1,55 @@
+ARCUS GRID - RUNDE 14 BERICHT (MCLR XOR=5 AUDIT, V01-36 MROW-MODELL, ECHO-SPEKTRUM & BITSTREAM/POS-MATRIX)
+=============================================================================================================
+
+Datensatz: research/recording_all_validation.json (Commit-Basis 0665801)
+- Stichproben explizit: strict_563 = 563 | dedup_strict_506 = 506 | V01-36 = 216 (dedup=185) | V37-96 strict = 359
+- Forward-Prognose-Fenster explizit: FWD_V13_36 = 144 | FWD_V49_96 = 287 | V13-96 Memorization = 493 strikte Ziele
+
+1. TRACK 1 - MEHRSTUFIGE PRÜFUNG VON MCLR1^MCLR2==5 (R-G, O-V, Y-I) (arcus_r14_track1_mclr_xor5_audit.py, Seed 20261235)
+------------------------------------------------------------------------------------------------------------------------
+Normierte Anteile cnt(xor=5)/n_diff unter Paaren mit Mclr1 != Mclr2 (1000 Permutationen pro Ebene):
+- L1 same (Mxy, Vxy) auf strict_563 (n_diff=321): 0.0654 vs 0.1503 (z = -4.46; min105_rank = 4, p = 0.0240).
+  * Einzelpaare: R-G = 9 (z = -3.464), Y-I = 5 (z = -2.770), O-V = 7 (z = +0.392 -> keine symmetrische Triplet-Regel!).
+- L2 same_Mxy_only (3608): 0.1425 vs 0.1507 (z = -1.44) | L3 same_Vxy_only (3937): 0.1339 vs 0.1504 (z = -2.75) |
+  L4 same_Mcol_only (22189): 0.1486 vs 0.1506 (z = -0.89).
+- L5 same (Mxy, Vxy) auf dedup_506 (n_diff=260): 0.0654 vs 0.1510 (z = -3.88; min105_rank = 2, p_min105 = 0.1429).
+  * Innerhalb der Epochen: V01_36 (n_diff=81): 0.1111 vs 0.1464 (z = -1.12); V37_96 (n_diff=102): 0.0784 vs 0.1591 (z = -2.31).
+- Mclr-Kopplungsbudget: Auf dedup_506 fällt jede Einzelkopplung ins Rauschen (Mcol z=-0.98, Mrow z=+1.30, Mxy z=+1.08,
+  Vcol z=+0.52, Vrow z=-0.69, Vxy z=+0.73). Fazit: Kein echtes XOR==5-Verbot, sondern partieller R-G/Y-I-Epocheneffekt.
+
+2. TRACK 2 - V01-36 MROW-MODELL & V37-BRUCH (arcus_r14_track2_early_mrow_vcol_model.py, Seed 20261236)
+---------------------------------------------------------------------------------------------------------
+- Vxy sagt in V01-36 (n = 216) die Morsezeile Mrow signifikant voraus und bricht in V37-96 (n = 359) komplett ab:
+  * LOVO_V01_36 (36-fold): P0_marginal 70/216 (32.41%, ll = 2.43775) vs P2_Vxy 86/216 (39.81%, +16 Hits, ll = 2.16797,
+    Gain = +0.26978 bits, cluster_z = +3.81)! P4_Vxy_Mcol: 84/216, ll = 2.13854 (+0.29921 bits, z = +2.61).
+    (Strikte V13-36 Vorwärtsprognose n=144 wegen kleiner Trainingsgröße V01-12 verrauschter: P2_Vxy +0.08299 bits, z=+0.94.)
+  * LOVO_V37_96 (60-fold): P2_Vxy verliert massiv gegen Marginal (-0.17811 bits, z = -3.75), ebenso FWD_V49_96 (-0.15510 bits, z = -2.79)!
+- Koordinaten-Zerlegung in V01-36 (1000 Permutationen):
+  * V01_36_dedup185: I(Mrow; Vcol|Mcol) = +0.1919 bits (z=+3.97, p=0.001), I(Mrow; Vrow|Mcol) = +0.1384 (z=+2.95, p=0.002),
+    I(Mrow; Vxy|Mcol) = +0.2265 bits (z=+5.098, p=0.001).
+  * 15-Paarungs-Spiegeltest Vcol->Mrow in V01-36: mirror_X (AF/BE/CD) liegt nur auf Rang 13/15 (cos=0.7351 vs Top AC/BF/DE 0.8868).
+- Cross-Era Unshift V01-36 -> V37-96 (500 Epochen-Permutationen):
+  * +4 mod 6 liefert auf Mrow|Vcol nur +0.01225 bits (p=0.004); freie 720-Perm-Anpassung [6,5,1,3,4,2] spiegelt v.a. das veränderte
+    Mrow-Marginal (+0.26009 bits, p=0.002) wider.
+
+3. TRACK 3 - LAG-SPEKTRUM IN V25-96/V37-96 & KAUSALE M->V-MEMORIZATION (arcus_r14_track3_repeat_echo_spectrum.py, Seed 20261237)
+----------------------------------------------------------------------------------------------------------------------------------
+- Innerhalb V37-96 (2000 Within-Era-Videopermutationen):
+  * exact_MV (n=18 Paare): Fenster 20..30 = 8 vs 3.91 (z = +2.308, p = 0.0320); sliding-5-Maximum bei L=25 = 5 vs 5.08 (z = -0.079).
+    Kein enger Resonanzpeak — breite Wiederholung über viele Abstände. same_M (n=320), same_V (n=332), same_Mxy_Vxy (n=146): |z| <= 1.06.
+- Strikte kausale M_seen -> V_seen Memorization (252 Zielklassen, Baseline P(Vxy|Mcol)*P(Vclr)):
+  * V13-96 (n=493): Baseline = 10 Hits | full_w0.05 = 37 Hits (+0.12220 bits, z = +4.49) | full_w0.10 = 36 Hits (+0.14016 bits, z = +3.77).
+  * Auch isoliert in V37-96 gewinnt full_w0.05 +0.09043 bits (z = +3.25) und schlägt das 15..35-Fenster (win15_35_w0.10: +0.03698 bits, z = +1.21).
+
+4. TRACK 4 - BITSTREAMS, BERLEKAMP-MASSEY, DFT, ISOMORPHE & 6x6-POSITIONSMATRIX (arcus_r14_track4_bitstreams_and_running_keys.py, Seed 20261238)
+--------------------------------------------------------------------------------------------------------------------------------------------------
+- Binärströme (Vclr_3bit 1728 bit; Vclr_b0/b1/b2, Mcol_ACF, Vrow_145, Vcol_ABC je 576 bit):
+  * Berlekamp-Massey GF(2)-Komplexität L liegt bei ALLEN 7 Strömen exakt bei N/2 (865/864, 287/288, 288/288, 289/288) -> kein LFSR.
+  * DFT-Leistungsspektrum (50..120 Null-Shuffles): komplett weißes Rauschen über alle Frequenzen (p_max_dft = 0.3058..0.8017).
+  * 8-Bit-ASCII-Packing (MSB & LSB, Offset 0..7): max. printable_frac = 0.4722 (H_byte = 5.71..6.81 bits), kein Klartext.
+  * Runs-Test z: nur Vclr_b0 (+3.585) und Vclr_3bit (+6.853) als direkte Folge des bekannten XOR==1 b0-Wechsels; alle anderen |z| <= 2.264.
+- Video-Wort-Isomorphe (1000 globale Shuffles): nur Vclr sticht durch die geringe Doppelbelegung hervor (38 vs 61.55 eindeutige Muster,
+  z = -6.292; '012345' kommt 22/96-mal vor, z = +12.419); Mcol exact_6tuple_repeats = 1 (z = +2.92).
+- Vollständige 6x6-Positions-MI-Matrix I(Vxy[p_v]; Mcol[p_m]) (500 Videopermutationen):
+  * Diagonale p_v == p_m (Pos 1..6): z = [+6.98, +6.64, +5.58, +6.24, +8.87, +3.27] — Positionspaarung ist in JEDER der 6 Positionen real!
+  * Alle 30 Nebendiagonalen (p_v != p_m): maximal |z| = 1.94 (bei (3,5): z = -1.94) — null positionsübergreifende Verzahnung.

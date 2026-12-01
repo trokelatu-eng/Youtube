@@ -1,0 +1,644 @@
+{
+  "seed": 20261235,
+  "multi_level_xor5_audit": {
+    "L1_same_Mxy_Vxy_strict563": {
+      "label": "L1_same_Mxy_Vxy",
+      "n_events": 563,
+      "n_diff_pairs": 321,
+      "xor_props": {
+        "xor=1": {
+          "obs_prop": 0.1558,
+          "null_prop": 0.1307,
+          "z": 1.439,
+          "cnt": 50
+        },
+        "xor=2": {
+          "obs_prop": 0.1558,
+          "null_prop": 0.164,
+          "z": -0.416,
+          "cnt": 50
+        },
+        "xor=3": {
+          "obs_prop": 0.1371,
+          "null_prop": 0.1077,
+          "z": 1.85,
+          "cnt": 44
+        },
+        "xor=4": {
+          "obs_prop": 0.1277,
+          "null_prop": 0.1213,
+          "z": 0.362,
+          "cnt": 41
+        },
+        "xor=5": {
+          "obs_prop": 0.0654,
+          "null_prop": 0.1503,
+          "z": -4.457,
+          "cnt": 21
+        },
+        "xor=6": {
+          "obs_prop": 0.1963,
+          "null_prop": 0.1511,
+          "z": 2.351,
+          "cnt": 63
+        },
+        "xor=7": {
+          "obs_prop": 0.162,
+          "null_prop": 0.1749,
+          "z": -0.662,
+          "cnt": 52
+        }
+      },
+      "target_xor5_pairs": {
+        "R-G": {
+          "cnt": 9,
+          "obs_prop": 0.028,
+          "null_prop": 0.0833,
+          "z": -3.464
+        },
+        "O-V": {
+          "cnt": 7,
+          "obs_prop": 0.0218,
+          "null_prop": 0.019,
+          "z": 0.392
+        },
+        "Y-I": {
+          "cnt": 5,
+          "obs_prop": 0.0156,
+          "null_prop": 0.0479,
+          "z": -2.77
+        }
+      },
+      "anti_pairing_105": {
+        "lowest5": [
+          {
+            "pairing": "RG/OB/YI",
+            "prop": 0.0592
+          },
+          {
+            "pairing": "RG/YI/BV",
+            "prop": 0.0623
+          },
+          {
+            "pairing": "OG/YI/BV",
+            "prop": 0.0654
+          },
+          {
+            "pairing": "RG/OV/YI",
+            "prop": 0.0654
+          },
+          {
+            "pairing": "RG/OI/BV",
+            "prop": 0.0717
+          }
+        ],
+        "RG_OV_YI_rank_lowest": 4,
+        "RG_OV_YI_p_min105": 0.024,
+        "best_lowest_p_min105": 0.005
+      }
+    },
+    "L2_same_Mxy_only_strict563": {
+      "label": "L2_same_Mxy_only",
+      "n_events": 563,
+      "n_diff_pairs": 3608,
+      "xor_props": {
+        "xor=1": {
+          "obs_prop": 0.1217,
+          "null_prop": 0.1314,
+          "z": -1.725,
+          "cnt": 439
+        },
+        "xor=2": {
+          "obs_prop": 0.1608,
+          "null_prop": 0.1638,
+          "z": -0.507,
+          "cnt": 580
+        },
+        "xor=3": {
+          "obs_prop": 0.1142,
+          "null_prop": 0.1078,
+          "z": 1.332,
+          "cnt": 412
+        },
+        "xor=4": {
+          "obs_prop": 0.1222,
+          "null_prop": 0.1211,
+          "z": 0.209,
+          "cnt": 441
+        },
+        "xor=5": {
+          "obs_prop": 0.1425,
+          "null_prop": 0.1507,
+          "z": -1.439,
+          "cnt": 514
+        },
+        "xor=6": {
+          "obs_prop": 0.171,
+          "null_prop": 0.1513,
+          "z": 3.396,
+          "cnt": 617
+        },
+        "xor=7": {
+          "obs_prop": 0.1677,
+          "null_prop": 0.1738,
+          "z": -1.001,
+          "cnt": 605
+        }
+      },
+      "target_xor5_pairs": {
+        "R-G": {
+          "cnt": 259,
+          "obs_prop": 0.0718,
+          "null_prop": 0.0837,
+          "z": -2.659
+        },
+        "O-V": {
+          "cnt": 76,
+          "obs_prop": 0.0211,
+          "null_prop": 0.0193,
+          "z": 0.801
+        },
+        "Y-I": {
+          "cnt": 179,
+          "obs_prop": 0.0496,
+          "null_prop": 0.0478,
+          "z": 0.551
+        }
+      }
+    },
+    "L3_same_Vxy_only_strict563": {
+      "label": "L3_same_Vxy_only",
+      "n_events": 563,
+      "n_diff_pairs": 3937,
+      "xor_props": {
+        "xor=1": {
+          "obs_prop": 0.1554,
+          "null_prop": 0.1314,
+          "z": 4.237,
+          "cnt": 612
+        },
+        "xor=2": {
+          "obs_prop": 0.1595,
+          "null_prop": 0.1639,
+          "z": -0.687,
+          "cnt": 628
+        },
+        "xor=3": {
+          "obs_prop": 0.1166,
+          "null_prop": 0.1081,
+          "z": 1.61,
+          "cnt": 459
+        },
+        "xor=4": {
+          "obs_prop": 0.1151,
+          "null_prop": 0.1209,
+          "z": -1.076,
+          "cnt": 453
+        },
+        "xor=5": {
+          "obs_prop": 0.1339,
+          "null_prop": 0.1504,
+          "z": -2.754,
+          "cnt": 527
+        },
+        "xor=6": {
+          "obs_prop": 0.1565,
+          "null_prop": 0.1515,
+          "z": 0.839,
+          "cnt": 616
+        },
+        "xor=7": {
+          "obs_prop": 0.1631,
+          "null_prop": 0.1739,
+          "z": -1.698,
+          "cnt": 642
+        }
+      },
+      "target_xor5_pairs": {
+        "R-G": {
+          "cnt": 292,
+          "obs_prop": 0.0742,
+          "null_prop": 0.0833,
+          "z": -1.736
+        },
+        "O-V": {
+          "cnt": 58,
+          "obs_prop": 0.0147,
+          "null_prop": 0.0193,
+          "z": -1.853
+        },
+        "Y-I": {
+          "cnt": 177,
+          "obs_prop": 0.045,
+          "null_prop": 0.0478,
+          "z": -0.674
+        }
+      }
+    },
+    "L4_same_Mcol_only_strict563": {
+      "label": "L4_same_Mcol_only",
+      "n_events": 563,
+      "n_diff_pairs": 22189,
+      "xor_props": {
+        "xor=1": {
+          "obs_prop": 0.1301,
+          "null_prop": 0.1313,
+          "z": -0.569,
+          "cnt": 2887
+        },
+        "xor=2": {
+          "obs_prop": 0.1615,
+          "null_prop": 0.1637,
+          "z": -0.919,
+          "cnt": 3583
+        },
+        "xor=3": {
+          "obs_prop": 0.1099,
+          "null_prop": 0.1079,
+          "z": 0.997,
+          "cnt": 2438
+        },
+        "xor=4": {
+          "obs_prop": 0.1206,
+          "null_prop": 0.1212,
+          "z": -0.274,
+          "cnt": 2677
+        },
+        "xor=5": {
+          "obs_prop": 0.1486,
+          "null_prop": 0.1506,
+          "z": -0.888,
+          "cnt": 3298
+        },
+        "xor=6": {
+          "obs_prop": 0.151,
+          "null_prop": 0.1512,
+          "z": -0.098,
+          "cnt": 3351
+        },
+        "xor=7": {
+          "obs_prop": 0.1782,
+          "null_prop": 0.174,
+          "z": 1.783,
+          "cnt": 3955
+        }
+      },
+      "target_xor5_pairs": {
+        "R-G": {
+          "cnt": 1795,
+          "obs_prop": 0.0809,
+          "null_prop": 0.0835,
+          "z": -1.394
+        },
+        "O-V": {
+          "cnt": 448,
+          "obs_prop": 0.0202,
+          "null_prop": 0.0192,
+          "z": 1.099
+        },
+        "Y-I": {
+          "cnt": 1055,
+          "obs_prop": 0.0475,
+          "null_prop": 0.0479,
+          "z": -0.224
+        }
+      }
+    },
+    "L5_same_Mxy_Vxy_dedup506": {
+      "label": "L5_dedup506",
+      "n_events": 506,
+      "n_diff_pairs": 260,
+      "xor_props": {
+        "xor=1": {
+          "obs_prop": 0.1462,
+          "null_prop": 0.128,
+          "z": 0.834,
+          "cnt": 38
+        },
+        "xor=2": {
+          "obs_prop": 0.1654,
+          "null_prop": 0.1687,
+          "z": -0.141,
+          "cnt": 43
+        },
+        "xor=3": {
+          "obs_prop": 0.1231,
+          "null_prop": 0.1045,
+          "z": 0.936,
+          "cnt": 32
+        },
+        "xor=4": {
+          "obs_prop": 0.1269,
+          "null_prop": 0.1224,
+          "z": 0.21,
+          "cnt": 33
+        },
+        "xor=5": {
+          "obs_prop": 0.0654,
+          "null_prop": 0.151,
+          "z": -3.879,
+          "cnt": 17
+        },
+        "xor=6": {
+          "obs_prop": 0.2038,
+          "null_prop": 0.1491,
+          "z": 2.42,
+          "cnt": 53
+        },
+        "xor=7": {
+          "obs_prop": 0.1692,
+          "null_prop": 0.1763,
+          "z": -0.293,
+          "cnt": 44
+        }
+      },
+      "target_xor5_pairs": {
+        "R-G": {
+          "cnt": 7,
+          "obs_prop": 0.0269,
+          "null_prop": 0.0804,
+          "z": -2.997
+        },
+        "O-V": {
+          "cnt": 5,
+          "obs_prop": 0.0192,
+          "null_prop": 0.0171,
+          "z": 0.256
+        },
+        "Y-I": {
+          "cnt": 5,
+          "obs_prop": 0.0192,
+          "null_prop": 0.0536,
+          "z": -2.315
+        }
+      },
+      "anti_pairing_105": {
+        "lowest5": [
+          {
+            "pairing": "RG/OB/YI",
+            "prop": 0.0654
+          },
+          {
+            "pairing": "RG/OV/YI",
+            "prop": 0.0654
+          },
+          {
+            "pairing": "OG/YI/BV",
+            "prop": 0.0692
+          },
+          {
+            "pairing": "RG/YI/BV",
+            "prop": 0.0692
+          },
+          {
+            "pairing": "RG/OI/BV",
+            "prop": 0.0731
+          }
+        ],
+        "RG_OV_YI_rank_lowest": 2,
+        "RG_OV_YI_p_min105": 0.1429,
+        "best_lowest_p_min105": 0.1429
+      }
+    },
+    "L5e_same_Mxy_Vxy_V01_36": {
+      "label": "L5_V01_36",
+      "n_events": 213,
+      "n_diff_pairs": 81,
+      "xor_props": {
+        "xor=1": {
+          "obs_prop": 0.1852,
+          "null_prop": 0.1371,
+          "z": 1.481,
+          "cnt": 15
+        },
+        "xor=2": {
+          "obs_prop": 0.1481,
+          "null_prop": 0.1435,
+          "z": 0.151,
+          "cnt": 12
+        },
+        "xor=3": {
+          "obs_prop": 0.1235,
+          "null_prop": 0.1257,
+          "z": -0.077,
+          "cnt": 10
+        },
+        "xor=4": {
+          "obs_prop": 0.1852,
+          "null_prop": 0.126,
+          "z": 1.934,
+          "cnt": 15
+        },
+        "xor=5": {
+          "obs_prop": 0.1111,
+          "null_prop": 0.1464,
+          "z": -1.123,
+          "cnt": 9
+        },
+        "xor=6": {
+          "obs_prop": 0.1605,
+          "null_prop": 0.1678,
+          "z": -0.218,
+          "cnt": 13
+        },
+        "xor=7": {
+          "obs_prop": 0.0864,
+          "null_prop": 0.1535,
+          "z": -2.046,
+          "cnt": 7
+        }
+      },
+      "target_xor5_pairs": {
+        "R-G": {
+          "cnt": 6,
+          "obs_prop": 0.0741,
+          "null_prop": 0.0795,
+          "z": -0.207
+        },
+        "O-V": {
+          "cnt": 2,
+          "obs_prop": 0.0247,
+          "null_prop": 0.036,
+          "z": -0.644
+        },
+        "Y-I": {
+          "cnt": 1,
+          "obs_prop": 0.0123,
+          "null_prop": 0.0309,
+          "z": -1.156
+        }
+      }
+    },
+    "L5l_same_Mxy_Vxy_V37_96": {
+      "label": "L5_V37_96",
+      "n_events": 350,
+      "n_diff_pairs": 102,
+      "xor_props": {
+        "xor=1": {
+          "obs_prop": 0.1765,
+          "null_prop": 0.1256,
+          "z": 1.594,
+          "cnt": 18
+        },
+        "xor=2": {
+          "obs_prop": 0.1275,
+          "null_prop": 0.1747,
+          "z": -1.342,
+          "cnt": 13
+        },
+        "xor=3": {
+          "obs_prop": 0.1569,
+          "null_prop": 0.0973,
+          "z": 2.092,
+          "cnt": 16
+        },
+        "xor=4": {
+          "obs_prop": 0.1373,
+          "null_prop": 0.1141,
+          "z": 0.764,
+          "cnt": 14
+        },
+        "xor=5": {
+          "obs_prop": 0.0784,
+          "null_prop": 0.1591,
+          "z": -2.312,
+          "cnt": 8
+        },
+        "xor=6": {
+          "obs_prop": 0.1667,
+          "null_prop": 0.1417,
+          "z": 0.804,
+          "cnt": 17
+        },
+        "xor=7": {
+          "obs_prop": 0.1569,
+          "null_prop": 0.1875,
+          "z": -0.811,
+          "cnt": 16
+        }
+      },
+      "target_xor5_pairs": {
+        "R-G": {
+          "cnt": 2,
+          "obs_prop": 0.0196,
+          "null_prop": 0.0877,
+          "z": -2.391
+        },
+        "O-V": {
+          "cnt": 2,
+          "obs_prop": 0.0196,
+          "null_prop": 0.0113,
+          "z": 0.835
+        },
+        "Y-I": {
+          "cnt": 4,
+          "obs_prop": 0.0392,
+          "null_prop": 0.06,
+          "z": -0.881
+        }
+      }
+    }
+  },
+  "mclr_coupling_budget": {
+    "strict_563": {
+      "Mcol": {
+        "n": 563,
+        "obs": 0.0393,
+        "null": 0.0397,
+        "excess": -0.0004,
+        "z": -0.036,
+        "p": 0.4665
+      },
+      "Mrow": {
+        "n": 563,
+        "obs": 0.0655,
+        "null": 0.0393,
+        "excess": 0.0262,
+        "z": 2.538,
+        "p": 0.016
+      },
+      "Mxy": {
+        "n": 563,
+        "obs": 0.4179,
+        "null": 0.3104,
+        "excess": 0.1074,
+        "z": 3.818,
+        "p": 0.002
+      },
+      "Vcol": {
+        "n": 563,
+        "obs": 0.0607,
+        "null": 0.0395,
+        "excess": 0.0212,
+        "z": 2.022,
+        "p": 0.034
+      },
+      "Vrow": {
+        "n": 563,
+        "obs": 0.0395,
+        "null": 0.0392,
+        "excess": 0.0003,
+        "z": 0.027,
+        "p": 0.4595
+      },
+      "Vxy": {
+        "n": 563,
+        "obs": 0.4027,
+        "null": 0.3088,
+        "excess": 0.0939,
+        "z": 3.528,
+        "p": 0.001
+      }
+    },
+    "dedup_506": {
+      "Mcol": {
+        "n": 506,
+        "obs": 0.0325,
+        "null": 0.0436,
+        "excess": -0.0112,
+        "z": -0.982,
+        "p": 0.8462
+      },
+      "Mrow": {
+        "n": 506,
+        "obs": 0.0597,
+        "null": 0.0445,
+        "excess": 0.0152,
+        "z": 1.3,
+        "p": 0.0909
+      },
+      "Mxy": {
+        "n": 506,
+        "obs": 0.3814,
+        "null": 0.3485,
+        "excess": 0.0329,
+        "z": 1.081,
+        "p": 0.1319
+      },
+      "Vcol": {
+        "n": 506,
+        "obs": 0.0503,
+        "null": 0.0444,
+        "excess": 0.006,
+        "z": 0.517,
+        "p": 0.2837
+      },
+      "Vrow": {
+        "n": 506,
+        "obs": 0.0359,
+        "null": 0.0436,
+        "excess": -0.0076,
+        "z": -0.685,
+        "p": 0.7373
+      },
+      "Vxy": {
+        "n": 506,
+        "obs": 0.3688,
+        "null": 0.3468,
+        "excess": 0.022,
+        "z": 0.733,
+        "p": 0.2468
+      }
+    }
+  }
+}

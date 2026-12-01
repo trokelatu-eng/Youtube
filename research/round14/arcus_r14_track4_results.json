@@ -1,0 +1,678 @@
+{
+  "seed": 20261238,
+  "bitstreams": {
+    "Vclr_3bit_1728": {
+      "n_bits": 1728,
+      "ones": 987,
+      "bm_linear_complexity_L": 865,
+      "bm_expected_N_half": 864.0,
+      "bm_diff_from_half": 1.0,
+      "runs": {
+        "obs": 987,
+        "null_mean": 847.49,
+        "z": 6.853
+      },
+      "dft": {
+        "n_bins": 864,
+        "obs_max_norm_power": 6.23,
+        "null_mean_max": 7.155,
+        "p_max_dft": 0.7451,
+        "top3": [
+          {
+            "f": 394,
+            "period_events": 4.39,
+            "norm_power": 6.23
+          },
+          {
+            "f": 515,
+            "period_events": 3.36,
+            "norm_power": 6.131
+          },
+          {
+            "f": 612,
+            "period_events": 2.82,
+            "norm_power": 6.063
+          }
+        ]
+      },
+      "ascii_packing": {
+        "best_printable": {
+          "msb_first": true,
+          "offset": 5,
+          "n_bytes": 215,
+          "printable_frac": 0.4279,
+          "H_byte_bits": 6.8089
+        },
+        "min_byte_H_bits": 6.7834
+      }
+    },
+    "Vclr_b0": {
+      "n_bits": 576,
+      "ones": 338,
+      "bm_linear_complexity_L": 287,
+      "bm_expected_N_half": 288.0,
+      "bm_diff_from_half": -1.0,
+      "runs": {
+        "obs": 322,
+        "null_mean": 280.32,
+        "z": 3.585
+      },
+      "dft": {
+        "n_bins": 288,
+        "obs_max_norm_power": 6.205,
+        "null_mean_max": 6.311,
+        "p_max_dft": 0.4876,
+        "top3": [
+          {
+            "f": 253,
+            "period_events": 2.28,
+            "norm_power": 6.205
+          },
+          {
+            "f": 146,
+            "period_events": 3.95,
+            "norm_power": 6.019
+          },
+          {
+            "f": 121,
+            "period_events": 4.76,
+            "norm_power": 4.152
+          }
+        ]
+      },
+      "ascii_packing": {
+        "best_printable": {
+          "msb_first": true,
+          "offset": 3,
+          "n_bytes": 71,
+          "printable_frac": 0.4507,
+          "H_byte_bits": 5.9526
+        },
+        "min_byte_H_bits": 5.7059
+      }
+    },
+    "Vclr_b1": {
+      "n_bits": 576,
+      "ones": 338,
+      "bm_linear_complexity_L": 288,
+      "bm_expected_N_half": 288.0,
+      "bm_diff_from_half": 0.0,
+      "runs": {
+        "obs": 254,
+        "null_mean": 280.32,
+        "z": -2.264
+      },
+      "dft": {
+        "n_bins": 288,
+        "obs_max_norm_power": 5.426,
+        "null_mean_max": 6.327,
+        "p_max_dft": 0.7521,
+        "top3": [
+          {
+            "f": 25,
+            "period_events": 23.04,
+            "norm_power": 5.426
+          },
+          {
+            "f": 36,
+            "period_events": 16.0,
+            "norm_power": 5.043
+          },
+          {
+            "f": 169,
+            "period_events": 3.41,
+            "norm_power": 4.117
+          }
+        ]
+      },
+      "ascii_packing": {
+        "best_printable": {
+          "msb_first": true,
+          "offset": 4,
+          "n_bytes": 71,
+          "printable_frac": 0.3944,
+          "H_byte_bits": 5.8399
+        },
+        "min_byte_H_bits": 5.7905
+      }
+    },
+    "Vclr_b2": {
+      "n_bits": 576,
+      "ones": 311,
+      "bm_linear_complexity_L": 289,
+      "bm_expected_N_half": 288.0,
+      "bm_diff_from_half": 1.0,
+      "runs": {
+        "obs": 280,
+        "null_mean": 287.16,
+        "z": -0.601
+      },
+      "dft": {
+        "n_bins": 288,
+        "obs_max_norm_power": 6.475,
+        "null_mean_max": 6.279,
+        "p_max_dft": 0.3636,
+        "top3": [
+          {
+            "f": 182,
+            "period_events": 3.16,
+            "norm_power": 6.475
+          },
+          {
+            "f": 234,
+            "period_events": 2.46,
+            "norm_power": 5.444
+          },
+          {
+            "f": 96,
+            "period_events": 6.0,
+            "norm_power": 4.78
+          }
+        ]
+      },
+      "ascii_packing": {
+        "best_printable": {
+          "msb_first": true,
+          "offset": 0,
+          "n_bytes": 72,
+          "printable_frac": 0.4722,
+          "H_byte_bits": 5.9545
+        },
+        "min_byte_H_bits": 5.8856
+      }
+    },
+    "Mcol_ACF": {
+      "n_bits": 576,
+      "ones": 306,
+      "bm_linear_complexity_L": 288,
+      "bm_expected_N_half": 288.0,
+      "bm_diff_from_half": 0.0,
+      "runs": {
+        "obs": 282,
+        "null_mean": 287.88,
+        "z": -0.492
+      },
+      "dft": {
+        "n_bins": 288,
+        "obs_max_norm_power": 5.437,
+        "null_mean_max": 6.308,
+        "p_max_dft": 0.7107,
+        "top3": [
+          {
+            "f": 121,
+            "period_events": 4.76,
+            "norm_power": 5.437
+          },
+          {
+            "f": 259,
+            "period_events": 2.22,
+            "norm_power": 4.869
+          },
+          {
+            "f": 278,
+            "period_events": 2.07,
+            "norm_power": 4.743
+          }
+        ]
+      },
+      "ascii_packing": {
+        "best_printable": {
+          "msb_first": false,
+          "offset": 4,
+          "n_bytes": 71,
+          "printable_frac": 0.4366,
+          "H_byte_bits": 5.8962
+        },
+        "min_byte_H_bits": 5.8399
+      }
+    },
+    "Vrow_145": {
+      "n_bits": 576,
+      "ones": 256,
+      "bm_linear_complexity_L": 288,
+      "bm_expected_N_half": 288.0,
+      "bm_diff_from_half": 0.0,
+      "runs": {
+        "obs": 283,
+        "null_mean": 285.44,
+        "z": -0.206
+      },
+      "dft": {
+        "n_bins": 288,
+        "obs_max_norm_power": 6.513,
+        "null_mean_max": 6.189,
+        "p_max_dft": 0.3058,
+        "top3": [
+          {
+            "f": 141,
+            "period_events": 4.09,
+            "norm_power": 6.513
+          },
+          {
+            "f": 34,
+            "period_events": 16.94,
+            "norm_power": 4.597
+          },
+          {
+            "f": 177,
+            "period_events": 3.25,
+            "norm_power": 3.812
+          }
+        ]
+      },
+      "ascii_packing": {
+        "best_printable": {
+          "msb_first": false,
+          "offset": 1,
+          "n_bytes": 71,
+          "printable_frac": 0.4648,
+          "H_byte_bits": 5.8117
+        },
+        "min_byte_H_bits": 5.8117
+      }
+    },
+    "Vcol_ABC": {
+      "n_bits": 576,
+      "ones": 294,
+      "bm_linear_complexity_L": 288,
+      "bm_expected_N_half": 288.0,
+      "bm_diff_from_half": 0.0,
+      "runs": {
+        "obs": 289,
+        "null_mean": 288.88,
+        "z": 0.01
+      },
+      "dft": {
+        "n_bins": 288,
+        "obs_max_norm_power": 5.242,
+        "null_mean_max": 6.053,
+        "p_max_dft": 0.8017,
+        "top3": [
+          {
+            "f": 55,
+            "period_events": 10.47,
+            "norm_power": 5.242
+          },
+          {
+            "f": 56,
+            "period_events": 10.29,
+            "norm_power": 4.851
+          },
+          {
+            "f": 186,
+            "period_events": 3.1,
+            "norm_power": 4.7
+          }
+        ]
+      },
+      "ascii_packing": {
+        "best_printable": {
+          "msb_first": true,
+          "offset": 2,
+          "n_bytes": 71,
+          "printable_frac": 0.4507,
+          "H_byte_bits": 5.8117
+        },
+        "min_byte_H_bits": 5.7447
+      }
+    }
+  },
+  "video_isomorphs": {
+    "Mcol": {
+      "n_videos": 96,
+      "unique_isomorphs": {
+        "obs": 66,
+        "null": 68.07,
+        "z": -0.577
+      },
+      "max_isomorph_freq": {
+        "obs": 5,
+        "null": 4.11,
+        "z": 1.105
+      },
+      "exact_6tuple_repeats": {
+        "obs": 1,
+        "null": 0.1,
+        "z": 2.92
+      },
+      "top5_isomorphs": [
+        [
+          "012334",
+          5
+        ],
+        [
+          "012324",
+          4
+        ],
+        [
+          "010233",
+          4
+        ],
+        [
+          "012344",
+          3
+        ],
+        [
+          "012341",
+          3
+        ]
+      ]
+    },
+    "Vcol": {
+      "n_videos": 96,
+      "unique_isomorphs": {
+        "obs": 65,
+        "null": 68.49,
+        "z": -1.006
+      },
+      "max_isomorph_freq": {
+        "obs": 5,
+        "null": 4.1,
+        "z": 1.023
+      },
+      "exact_6tuple_repeats": {
+        "obs": 0,
+        "null": 0.09,
+        "z": -0.296
+      },
+      "top5_isomorphs": [
+        [
+          "012034",
+          5
+        ],
+        [
+          "010234",
+          4
+        ],
+        [
+          "012341",
+          4
+        ],
+        [
+          "011234",
+          3
+        ],
+        [
+          "011203",
+          3
+        ]
+      ]
+    },
+    "Vrow": {
+      "n_videos": 96,
+      "unique_isomorphs": {
+        "obs": 67,
+        "null": 68.73,
+        "z": -0.502
+      },
+      "max_isomorph_freq": {
+        "obs": 4,
+        "null": 4.08,
+        "z": -0.099
+      },
+      "exact_6tuple_repeats": {
+        "obs": 0,
+        "null": 0.1,
+        "z": -0.298
+      },
+      "top5_isomorphs": [
+        [
+          "012332",
+          4
+        ],
+        [
+          "010233",
+          3
+        ],
+        [
+          "010201",
+          3
+        ],
+        [
+          "000123",
+          3
+        ],
+        [
+          "012213",
+          3
+        ]
+      ]
+    },
+    "Mrow_95clean": {
+      "n_videos": 95,
+      "unique_isomorphs": {
+        "obs": 72,
+        "null": 67.94,
+        "z": 1.16
+      },
+      "max_isomorph_freq": {
+        "obs": 4,
+        "null": 4.09,
+        "z": -0.109
+      },
+      "exact_6tuple_repeats": {
+        "obs": 0,
+        "null": 0.09,
+        "z": -0.308
+      },
+      "top5_isomorphs": [
+        [
+          "011234",
+          4
+        ],
+        [
+          "012103",
+          4
+        ],
+        [
+          "012314",
+          3
+        ],
+        [
+          "011213",
+          3
+        ],
+        [
+          "012232",
+          3
+        ]
+      ]
+    },
+    "Vclr": {
+      "n_videos": 96,
+      "unique_isomorphs": {
+        "obs": 38,
+        "null": 61.55,
+        "z": -6.292
+      },
+      "max_isomorph_freq": {
+        "obs": 22,
+        "null": 5.48,
+        "z": 12.419
+      },
+      "exact_6tuple_repeats": {
+        "obs": 0,
+        "null": 0.04,
+        "z": -0.202
+      },
+      "top5_isomorphs": [
+        [
+          "012345",
+          22
+        ],
+        [
+          "011234",
+          8
+        ],
+        [
+          "012324",
+          5
+        ],
+        [
+          "012234",
+          5
+        ],
+        [
+          "012034",
+          4
+        ]
+      ]
+    },
+    "Mclr_90clean": {
+      "n_videos": 90,
+      "unique_isomorphs": {
+        "obs": 61,
+        "null": 63.03,
+        "z": -0.582
+      },
+      "max_isomorph_freq": {
+        "obs": 5,
+        "null": 4.54,
+        "z": 0.454
+      },
+      "exact_6tuple_repeats": {
+        "obs": 0,
+        "null": 0.08,
+        "z": -0.287
+      },
+      "top5_isomorphs": [
+        [
+          "012345",
+          5
+        ],
+        [
+          "012340",
+          5
+        ],
+        [
+          "012342",
+          5
+        ],
+        [
+          "012334",
+          4
+        ],
+        [
+          "010234",
+          3
+        ]
+      ]
+    }
+  },
+  "pos_6x6_mi_matrix": {
+    "mi_matrix": [
+      [
+        1.6922,
+        1.2758,
+        1.1961,
+        1.2989,
+        1.2372,
+        1.2586
+      ],
+      [
+        1.2541,
+        1.7439,
+        1.2786,
+        1.1966,
+        1.1608,
+        1.3855
+      ],
+      [
+        1.1276,
+        1.1772,
+        1.5641,
+        1.2396,
+        1.0709,
+        1.2669
+      ],
+      [
+        1.1988,
+        1.183,
+        1.2441,
+        1.6755,
+        1.1393,
+        1.2103
+      ],
+      [
+        1.2244,
+        1.1789,
+        1.3548,
+        1.2362,
+        1.8488,
+        1.2686
+      ],
+      [
+        1.1807,
+        1.1441,
+        1.1348,
+        1.1492,
+        1.2124,
+        1.4033
+      ]
+    ],
+    "z_matrix": [
+      [
+        6.98,
+        0.4,
+        -0.63,
+        0.97,
+        -0.07,
+        0.15
+      ],
+      [
+        0.09,
+        6.64,
+        -0.06,
+        -1.21,
+        -1.93,
+        1.47
+      ],
+      [
+        -0.68,
+        -0.63,
+        5.58,
+        0.43,
+        -1.94,
+        0.75
+      ],
+      [
+        -0.23,
+        -1.2,
+        -0.07,
+        6.24,
+        -1.66,
+        -0.71
+      ],
+      [
+        -0.03,
+        -1.32,
+        1.52,
+        -0.19,
+        8.87,
+        0.08
+      ],
+      [
+        0.56,
+        -0.41,
+        -0.45,
+        -0.15,
+        0.65,
+        3.27
+      ]
+    ],
+    "diag_zs": [
+      6.98,
+      6.64,
+      5.58,
+      6.24,
+      8.87,
+      3.27
+    ],
+    "offdiag_max": [
+      3,
+      5,
+      1.0709,
+      -1.94
+    ]
+  }
+}
