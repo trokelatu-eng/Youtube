@@ -179,3 +179,57 @@ PHASE 2: MODELLFAMILIEN A (SHIFTS/ROTOREN), B (SWAPS/REGIME), C (VERBORGENE KANÃ
   C1 Gleiche Position both<=24: {'same_pos': 5, 'total': 33} | any>24: {'same_pos': 10, 'total': 35} | both>24: {'same_pos': 8, 'total': 26}
   C2 Vclr OY/GB/IV vs Nicht-Paar: in_pair={'n': 101, 'sum_Vxy_manhattan': 402, 'same_Mrow': 17, 'same_Vrow': 18, 'Mclr_also_OYGBIV': 15, 'same_Mcol': 15, 'same_Vcol': 16, 'same_Mclr': 8}, out_pair={'n': 379, 'sum_Vxy_manhattan': 1468, 'same_Mrow': 67, 'same_Mclr': 44, 'same_Vcol': 61, 'same_Mcol': 67, 'Mclr_also_OYGBIV': 47, 'same_Vrow': 64}
   C3 6x6-Partition nach dom_Mcol (all 576): {'A': ['D1', 'B3', 'D4', 'C5', 'D5', 'F5', 'E6'], 'B': ['C1', 'A2', 'B2', 'E2', 'A3', 'A6'], 'C': ['A1', 'F1', 'B4', 'E4', 'A5', 'B5', 'B6'], 'D': ['C2', 'D2', 'C3', 'D3', 'F3', 'C4'], 'E': ['F2', 'E3', 'C6', 'D6', 'F6'], 'F': ['B1', 'E1', 'A4', 'F4', 'E5']}
+
+======================================================================
+PHASE 3: KOMBINATOREN, DEDUPLIZIERUNG, AUDIO-TIMING & K_EFF-DIAGNOSE
+======================================================================
+
+--- MODUL 1: DEDUPLIZIERTES (Vxy, Vclr) -> Mcol / Mrow ---
+  all_576       : to_Mcol z= +5.59 (p=0.00100) | to_Mrow z= +5.05
+  dedup_MV_506  : to_Mcol z= +1.62 (p=0.05594) | to_Mrow z= +0.85
+  dedup_V_205   : to_Mcol z= +0.00 (p=1.00000) | to_Mrow z= +0.00
+  V25_96_432    : to_Mcol z= +3.05 (p=0.00100) | to_Mrow z= +3.23
+  V49_96_288    : to_Mcol z= +2.72 (p=0.00200) | to_Mrow z= +2.38
+
+--- MODUL 2: ENTROPIE-/IoC-KOMBINATOREN (gegen Null innerhalb Mcol!) ---
+  [2D]  swapped_mod6_diff_vc_mr             : IoC=0.03228 (null=0.03112, z=+3.09) | H=5.0078 (z=-3.33)
+  [2D]  mod6_diff_xy                        : IoC=0.03059 (null=0.02951, z=+2.75) | H=5.0579 (z=-2.48)
+  [2D]  idx36_diff_row_major_fx0_fy0        : IoC=0.03059 (null=0.02955, z=+2.68) | H=5.0586 (z=-2.64)
+  [2D]  idx36_diff_row_major_fx1_fy1        : IoC=0.03059 (null=0.02955, z=+2.69) | H=5.0586 (z=-2.52)
+  [2D]  idx36_sum_row_major_fx0_fy1         : IoC=0.03052 (null=0.02895, z=+4.08) | H=5.0573 (z=-3.63)
+  [252] canonical_rck_fx0_fy1_diff252       : IoC=0.00501 (null=0.00420, z=+5.37) | early=0.01368 late=0.00432
+  [252] canonical_rck_fx0_fy0_diff252       : IoC=0.00496 (null=0.00421, z=+4.29) | early=0.01207 late=0.00450
+  [252] peak_vrow_FBDCAE_ckr_fx0_fy0_sum256 : IoC=0.00487 (null=0.00400, z=+5.39) | early=0.01328 late=0.00445
+  [252] peak_vrow_FBDCAE_crk_fx0_fy0_sum252 : IoC=0.00485 (null=0.00406, z=+4.36) | early=0.01006 late=0.00442
+  [252] canonical_rck_fx0_fy1_sum252        : IoC=0.00485 (null=0.00408, z=+5.01) | early=0.01046 late=0.00431
+
+--- MODUL 3: EINZELKANAL, Mrow-CHANGEPOINT & AUDIO/TIMING ---
+  Mrow Changepoint Top 3 Splits: [{'split_at_video': 37, 'delta_ll': 31.936}, {'split_at_video': 35, 'delta_ll': 31.411}, {'split_at_video': 38, 'delta_ll': 31.341}]
+  Within-video Mfull repeats: [28, 53, 64] | Vfull repeats: [48]
+  Vclr 7x7 Top Residuen: [{'from': 'I', 'to': 'V', 'obs': 21, 'exp': 9.33, 'z': 3.82}, {'from': 'G', 'to': 'B', 'obs': 21, 'exp': 11.0, 'z': 3.02}]
+  Mclr 7x7 Top Residuen: [{'from': 'Y', 'to': 'Y', 'obs': 12, 'exp': 21.33, 'z': -2.02}]
+  Audio-Timing Korrelationen: {'unit_ms': {'video': -0.357, 'acc24': 0.2618, 'mrow_mean': 0.4423, 'has_repeat': 0.1435}, 'fit_rms_ms': {'video': 0.1655, 'acc24': -0.0525, 'mrow_mean': -0.3649, 'has_repeat': 0.0076}, 'audio_dur': {'video': 0.1635, 'acc24': -0.0811, 'mrow_mean': -0.364, 'has_repeat': -0.0167}, 'img_morse_offset': {'video': 0.1414, 'acc24': -0.0504, 'mrow_mean': -0.2286, 'has_repeat': 0.0013}, 'file_index': {'video': 0.9847, 'acc24': -0.5435, 'mrow_mean': -0.2574, 'has_repeat': -0.3248}}
+  Audio nach Aufnahmedatei: {'1': {'videos': '1-15', 'mean_unit_ms': 23.91, 'mean_audio_dur': 5.804, 'mean_acc24': 0.8}, '2': {'videos': '16-30', 'mean_unit_ms': 23.751, 'mean_audio_dur': 5.752, 'mean_acc24': 0.611}, '3': {'videos': '31-45', 'mean_unit_ms': 23.868, 'mean_audio_dur': 5.694, 'mean_acc24': 0.511}, '4': {'videos': '46-60', 'mean_unit_ms': 23.634, 'mean_audio_dur': 5.781, 'mean_acc24': 0.5}, '5': {'videos': '61-75', 'mean_unit_ms': 23.564, 'mean_audio_dur': 5.84, 'mean_acc24': 0.567}, '6': {'videos': '76-96', 'mean_unit_ms': 23.409, 'mean_audio_dur': 5.814, 'mean_acc24': 0.302}}
+
+--- MODUL 4: HOMOPHONES / HIDDEN-STATE K_EFF (V = F(M, P)) ---
+  V01_24 : sameV=33/86 (0.3837), max_deg=4, mean_uniq(n>=2)=1.865
+    vs English_26 : sim_rate=0.0655 (z=+12.05), sim_max_deg=4.5
+    vs Uniform_K8 : sim_rate=0.1237 (z= +7.80), sim_max_deg=4.14
+    vs Uniform_K16: sim_rate=0.0635 (z=+12.01), sim_max_deg=4.52
+    vs Uniform_K20: sim_rate=0.0503 (z=+15.18), sim_max_deg=4.57
+    vs Uniform_K26: sim_rate=0.0381 (z=+17.37), sim_max_deg=4.65
+    vs Uniform_K36: sim_rate=0.0275 (z=+19.75), sim_max_deg=4.79
+  V25_96 : sameV=26/447 (0.0582), max_deg=6, mean_uniq(n>=2)=2.828
+    vs English_26 : sim_rate=0.0654 (z= -0.62), sim_max_deg=6.21
+    vs Uniform_K8 : sim_rate=0.1254 (z= -4.28), sim_max_deg=5.52
+    vs Uniform_K16: sim_rate=0.0637 (z= -0.51), sim_max_deg=6.17
+    vs Uniform_K20: sim_rate=0.0493 (z= +0.91), sim_max_deg=6.27
+    vs Uniform_K26: sim_rate=0.0382 (z= +2.26), sim_max_deg=6.44
+    vs Uniform_K36: sim_rate=0.0282 (z= +4.05), sim_max_deg=6.5
+  ALL_563: sameV=68/788 (0.0863), max_deg=7, mean_uniq(n>=2)=3.068
+    vs English_26 : sim_rate=0.0661 (z= +2.13), sim_max_deg=6.88
+    vs Uniform_K8 : sim_rate=0.1244 (z= -3.45), sim_max_deg=6.09
+    vs Uniform_K16: sim_rate=0.0622 (z= +2.80), sim_max_deg=6.84
+    vs Uniform_K20: sim_rate=0.0506 (z= +4.95), sim_max_deg=6.96
+    vs Uniform_K26: sim_rate=0.0389 (z= +6.85), sim_max_deg=6.99
+    vs Uniform_K36: sim_rate=0.0277 (z= +9.48), sim_max_deg=7.0
