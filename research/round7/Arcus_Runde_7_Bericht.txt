@@ -288,3 +288,34 @@ PHASE 4: TIEFENPRÜFUNG (KOMBINATOR-DEDUP, FWHT-LINEAR, V37, ÜBERDISPERSION, Mc
   Mclr V01-36: {'R': 36, 'O': 27, 'Y': 41, 'G': 42, 'B': 27, 'I': 15, 'V': 26}
   Mclr V37-96: {'R': 62, 'O': 25, 'Y': 86, 'G': 73, 'B': 47, 'I': 39, 'V': 24}
   YGRB vs IOV dom_Mcol hit: {'YGRB_rate': 0.5652, 'n_YGRB': 414, 'IOV_rate': 0.6987, 'n_IOV': 156}
+
+======================================================================
+PHASE 5: L=23 KREUZ-HALB-LITMUSTEST, I/O/V-KONTROLLE & HUNGARIAN
+======================================================================
+
+--- TEST 1a: L=23 KREUZ-HALB-SPALTENABGLEICH (H1: V01-48 vs H2: V49-96) ---
+  Vfull: obs=24 | col_perm null=17.14 (z=+1.61, p=0.0695) | H2_event null=17.21 (z=+1.62)
+  Vxy  : obs=108 | col_perm null=104.36 (z=+0.29, p=0.3863) | H2_event null=104.81 (z=+0.29)
+  Vclr : obs=501 | col_perm null=517.5 (z=-0.74, p=0.7816) | H2_event null=518.2 (z=-0.82)
+  Mfull: obs=11 | col_perm null=15.47 (z=-1.15, p=0.8991) | H2_event null=15.5 (z=-1.18)
+  Mxy  : obs=87 | col_perm null=91.64 (z=-0.51, p=0.7087) | H2_event null=91.52 (z=-0.49)
+
+--- TEST 1b/c/d: MAX-OVER-L (2..60), MOD-23 MI-GEWINN & BREITENSCAN ---
+  Max-over-L Vfull: {'obs_L23': 0.00883, 'obs_max_L_2_60': {'L': 23, 'IoC': 0.00883}, 'global_max_null_mean': 0.00786, 'p_L23_vs_global_max': 0.1229, 'vidblock_max_null_mean': 0.00802, 'p_L23_vs_vidblock_max': 0.1329}
+  Max-over-L Vxy  : {'obs_L23': 0.03768, 'obs_max_L_2_60': {'L': 23, 'IoC': 0.03768}, 'global_max_null_mean': 0.0366, 'p_L23_vs_global_max': 0.206, 'vidblock_max_null_mean': 0.03635, 'p_L23_vs_vidblock_max': 0.1993}
+  Cond mod-23 MI  : [{'label': '(Vxy, i%23)->Mcol', 'obs_gain': 1.09575, 'null_mean': 1.14301, 'z': -2.49}, {'label': '(Mcol, i%23)->Vxy', 'obs_gain': 2.12332, 'null_mean': 2.10961, 'z': 0.56}, {'label': '(Mfull, i%23)->Vfull', 'obs_gain': 1.37263, 'null_mean': 1.37237, 'z': 0.04}]
+  Width scan Vfull top5: [{'W': 14, 'rate': 0.01601, 'null': 0.0052, 'z': 3.66}, {'W': 34, 'rate': 0.01107, 'null': 0.00503, 'z': 1.91}, {'W': 23, 'rate': 0.01085, 'null': 0.00521, 'z': 2.0}, {'W': 46, 'rate': 0.00943, 'null': 0.0053, 'z': 1.33}, {'W': 43, 'rate': 0.00938, 'null': 0.00508, 'z': 1.4}]
+  Width scan Vxy   top5: [{'W': 33, 'rate': 0.04972, 'null': 0.02947, 'z': 2.87}, {'W': 19, 'rate': 0.04668, 'null': 0.0307, 'z': 2.2}, {'W': 25, 'rate': 0.04537, 'null': 0.03023, 'z': 2.0}, {'W': 46, 'rate': 0.0434, 'null': 0.02948, 'z': 2.07}, {'W': 23, 'rate': 0.04159, 'null': 0.03045, 'z': 1.55}]
+
+--- TEST 2: I/O/V vs Y/G/R/B KONTROLLE NACH 12er-/24er-VIDEOBLÖCKEN ---
+  Je Farbe: {'R': {'n': 98, 'hits': 49, 'rate': 0.5}, 'O': {'n': 52, 'hits': 38, 'rate': 0.7308}, 'Y': {'n': 127, 'hits': 78, 'rate': 0.6142}, 'G': {'n': 115, 'hits': 64, 'rate': 0.5565}, 'B': {'n': 74, 'hits': 43, 'rate': 0.5811}, 'I': {'n': 54, 'hits': 36, 'rate': 0.6667}, 'V': {'n': 50, 'hits': 35, 'rate': 0.7}}
+  Je 24er-Block: {'V01_24': {'n_IOV': 52, 'IOV_rate': 0.7308, 'n_YGRB': 91, 'YGRB_rate': 0.6923, 'diff': 0.0385}, 'V25_48': {'n_IOV': 30, 'IOV_rate': 0.7667, 'n_YGRB': 113, 'YGRB_rate': 0.5221, 'diff': 0.2445}, 'V49_72': {'n_IOV': 43, 'IOV_rate': 0.6512, 'n_YGRB': 98, 'YGRB_rate': 0.6735, 'diff': -0.0223}, 'V73_96': {'n_IOV': 31, 'IOV_rate': 0.6452, 'n_YGRB': 112, 'YGRB_rate': 0.4107, 'diff': 0.2344}}
+  Stratifizierte 12er-Block-Permutation: {'obs_diff_IOV_minus_YGRB': 0.1335, 'null_mean': 0.0335, 'z': 2.18, 'p_ge': 0.02098}
+
+--- TEST 3: BALANCIERTE 6x6-ZUORDNUNG & 36x36-BIJEKTION (HUNGARIAN) ---
+  Treffer dom_all=346/576 vs balanciert (6 je Spalte)=339/576
+  Balancierte Gruppen: {'A': ['C5', 'F5', 'B3', 'E6', 'D5', 'D1'], 'B': ['A6', 'B2', 'A3', 'C1', 'A2', 'E2'], 'C': ['B6', 'B5', 'F1', 'B4', 'A5', 'E4'], 'D': ['F3', 'C2', 'D3', 'C3', 'C4', 'D2'], 'E': ['E3', 'D6', 'F2', 'C6', 'D4', 'F6'], 'F': ['B1', 'E1', 'A4', 'E5', 'A1', 'F4']}
+  36x36 Bijektion (Train V1-24, Test V25-96): {'train_V1_24_hits': 69, 'held_V25_96_hits': 36, 'held_out_of': 432, 'within_Mcol_null_mean': 26.3, 'z': 2.15}
+
+--- TEST 4: METADATEN-AUDIT ---
+  {'arcus_source_csv_rows': 96, 'arcus_source_csv_columns': ['Video', 'Link', 'Full Decoded Morse String', 'Position 1 coords', 'Position 1 Colour', 'Position 1 morse', 'Position 2 coords', 'Position 2 Colour', 'Position 2 morse', 'Position 3 coords', 'Position 3 Colour', 'Position 3 morse', 'Position 4 coords', 'Position 4 Colour', 'Position 4 morse', 'Position 5 coords', 'Position 5 Colour', 'Position 5 morse', 'Position 6 coords', 'Position 6 Colour', 'Position 6 morse'], 'sourcecheck_verified_count': 36, 'verified_lengths_s': {'6': 36}, 'verified_statuses': {'OK': 36}, 'verified_authors': {'Arcus Grid': 36}}
