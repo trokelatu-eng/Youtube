@@ -1,0 +1,88 @@
+ARCUS GRID — FORSCHUNGSBERICHT RUNDE 19 & GESAMTSYNTHESE RUNDEN 7-19
+Stand: 2026-12-01, 03:50 CET | Repo: /root/Projekte/Youtube (main)
+Seeds: 20261255..20261258
+Quelldaten (streng schreibgeschützt):
+  - research/recording_all_validation.json (576 Events in V01..V96, Pos 1..6)
+  - research/recording_all_audio_video_summary.tsv (96 Videos)
+Teilmengen-Buchführung (Originalindizes 1..96 / 1..6 bleiben stets erhalten):
+  - Alle Events: 576 | Strict XY: 575 (ohne V95P6 timing-distorted Mrow)
+  - Strict Mclr (identified / identified_terminal_fragment): 564 (alle identified: 570)
+  - Jointly strict (`strictly_supported_for_constraint_tests`): 563 (83 komplett strenge Videos)
+
+=====================================================================
+TEIL I: ERGEBNISSE RUNDE 19 (TRACKS 1-4)
+=====================================================================
+
+---------------------------------------------------------------------
+1. TRACK 1 — MORSE-PHYSIK (DIT/DAH-LÄNGEN, CLIP-BUDGET & ROH-BITSTREAM)
+   Script: research/round19/arcus_r19_track1_morse_code_and_physics.py
+   Output: research/round19/arcus_r19_track1_results.json (Seed 20261255, 37.75s)
+---------------------------------------------------------------------
+- Video-Längenbudget (nv=83 streng vollständige Videos):
+  * Mittelwert = 207.8 Einheiten/Video; Varianz = 123.1 vs Permutations-Null 141.1 (**z=-0.89, p_low=0.193**) -> KEIN künstlich gedeckeltes Video-Budget.
+  * Korrelation Pos 1..5-Länge vs Pos 6-Länge: r = -0.049 (z=-0.37).
+- **Physikalische Erklärung der 12 abgebrochenen Pos-6-Morsefarben**:
+  * Die 12 Pos-6-Problemvideos (ohne V95) haben an Position 1..5 im Mittel **185.8 Einheiten** gegenüber **173.3 Einheiten** bei den 83 strengen Videos (**z = +3.75, p = 0.001**)!
+  * Zugleich korreliert die Gesamt-Morse-Einheitenlänge mit der Audio-Einheitsdauer `unit_ms` extrem negativ (**r = -0.812, z = -7.09**): Im fixen ~6s-YouTube-Clip wurde bei langen Codeworten die Zeitskala gestaucht und das letzte Farbzeichen abgeschnitten.
+- Mcol-Länge vs Vxy: Korrelation zu vx (z=-6.25) und vy (z=-3.55) folgt direkt aus Vxy->Mcol (rechte Spalten -> kurzes 'E'/'A'); zu Vclr-Länge Null (z=-0.85).
+- Roher Dit/Dah-Bitstream (1689 strenge Zeichen -> 6386 Bits, Dash-Anteil 0.407):
+  * Gegen 500 zeichenweise Permutationen zeigt sich ein Lag-5-Peak (z=7.90) und niedrigere 8-Bit-Entropie (7.140 vs 7.408); dies ist erwartete Konsequenz der starren 3er-Feld-Grammatik `[Mcol(1-4u), Mrow(5 Ziffernzeichen), Mclr(2-4u)]`, nicht eines freien ASCII-Klartextes.
+
+---------------------------------------------------------------------
+2. TRACK 2 — POSITION-ZU-POSITION ANATOMIE (POS 1..6 & TRANSITION-SLOTS)
+   Script: research/round19/arcus_r19_track2_position_1to6_anatomy.py
+   Output: research/round19/arcus_r19_track2_results.json (Seed 20261256, 5.19s)
+---------------------------------------------------------------------
+- Vxy -> Mcol LOVO-Trefferquote nach Position 1..6:
+  * V01-96: [0.542, 0.604, 0.552, 0.573, 0.667, 0.510] (hetero p=0.287; p6-p15=-0.077 z=-1.36).
+  * **V01-77**: [0.584, 0.675, 0.584, 0.636, 0.727, **0.506**] -> **Pos 6 fällt signifikant um -13.5% unter Pos 1..5 ab (z=-2.35, p_low=0.019)**; isoliert in V37-77 sogar **-17.1%** (46.3% vs 63.4%, **z=-1.99, p_low=0.028**). In V78-96 dreht es um (+15.8%, p6=52.6% vs p1..5=31.6..42.1%).
+- Position-Marginalverteilungen (pos 1..6, 1000 within-vid Perms): alle 6 Kanäle unauffällig (p=0.084..0.636; Mclr strict564 p=0.210, allid570 p=0.161).
+- Transitions-Slots (1->2, 2->3, 3->4, 4->5, 5->6) für Vclr XOR==1:
+  * Anzahlen = **[24, 15, 16, 29, 17]** (Raten [0.250, 0.156, 0.167, 0.302, 0.177]).
+  * Ungerade Slots (1->2, 3->4, 5->6) vs Gerade (2->3, 4->5): Diff = -0.031 (**z=-0.87, p=0.395**) -> KEINE Beschränkung auf disjunkte 2er-Paare (Slot 4->5 ist am stärksten!).
+
+---------------------------------------------------------------------
+3. TRACK 3 — FARB-SCHLÜSSEL-SHIFTS, 2D-VEKTORFELD (M-V) & 3D-FARBDIFFERENZ
+   Script: research/round19/arcus_r19_track3_vector_field_and_3d_invariants.py
+   Output: research/round19/arcus_r19_track3_results.json (Seed 20261257, 15.53s)
+---------------------------------------------------------------------
+- Farb-gestützte Koordinaten-Shifts `(mx+-vx, my+-vy) mod 6` gegen `{Vclr, Mclr, Mclr-Vclr, Vclr^Mclr}` (16 Paare):
+  * In V01-36 (n=215) entsteht durch exakte (M,V)-Template-Repeats ein scheinbares dcol_sub~Mclr (z=+4.24, p_max16=0.004).
+  * In **V37-96 (n=348)** und **V25-96_dedup (n=396)** sind **ALLE 16 Paare Null** (min p_max16 = **0.246** bzw. **0.465**)!
+- 2D-Verschiebungsvektorfeld `v = (mx-vx, my-vy)` vs 500 G_R15-Simulationen (V01-96 & V37-96 ohne V95):
+  * Alle Geometrie-/Erhaltungsgrößen (mean_dx/dy, Manhattan/Euklid-Länge, konsekutives Skalarprodukt, Varianz & mod-6-Verteilung der Video-Vektorsummen) liegen voll im G_R15-Nullbereich (**alle |z| <= 1.13, p >= 0.283**, mod-6 sum_dy in V37-96 p=0.074).
+- 3D-Farbdifferenz `(mclr - vclr) mod 7`: uniform (V01-96 chi2 z=+0.72, same_clr=80 vs 80.4 erw.).
+
+---------------------------------------------------------------------
+4. TRACK 4 — KONSOLIDIERTER KAUSALER MASTER-BENCHMARK ÜBER ALLE 4 REGIME (V13-96)
+   Script: research/round19/arcus_r19_track4_final_master_benchmark.py
+   Output: research/round19/arcus_r19_track4_results.json (Seed 20261258, 3.44s)
+---------------------------------------------------------------------
+Strikte Vorwärts-Vorhersage ohne Zukunftsleck (Uniform-6-Tupel = 15.9546 Bit; 2000 Video-Bootstraps):
+  1) **Gesamt V13-96 (n=492 strict)**:
+     - M0 = 15.9646 -> **DirB_mem = 15.0903 Bit** (**+0.8744 Bit Gewinn, z=+7.50, CI=[+0.646,+1.102]**)
+       [DirA_mem = 15.1467, +0.8179 Bit, z=+7.63]
+     - Einzelbeiträge: Mcol_decay **+0.5195** (z=+7.79) | Vclr_G2 **+0.1236** (z=+4.68) | Mrow_full **+0.0761** (z=+2.22) | Mclr_lag1 +0.0022 (z=+0.24).
+  2) **Regime I (V13-36, n=142 strict)**:
+     - M0 = 15.8916 -> **DirB_mem = 14.6636 Bit** (**+1.2280 Bit, z=+4.46, CI=[+0.690,+1.741]**; 91.9% Roh-Restentropie)
+     - Treiber: Mcol (+0.6869, z=+4.92), Mrow_full Vxy+Lag2 (+0.1678, z=+2.05), ExactMem (+0.3493). Vclr_G2 schwach (+0.0297, z=+0.66).
+  3) **Regime II (V37-77, n=240 strict)**:
+     - M0 = 16.1167 -> **DirB_mem = 15.1764 Bit** (**+0.9403 Bit, z=+7.29, CI=[+0.687,+1.189]**; 95.1% Roh-Restentropie)
+     - Treiber: Mcol (+0.5961, z=+7.11), Vclr_G2 (+0.1614, z=+4.64), Mrow (+0.1029, z=+2.55), Mclr_lag1 (+0.0229, z=+2.09).
+  4) **Regime III (V78-96, n=110 strict)**:
+     - M0 = 15.7273 -> **DirB_mem = 15.4531 Bit** (**+0.2742 Bit, z=+1.79, CI=[-0.029,+0.578]**; **96.9% der Roh-Entropie unerklärt**)
+     - Treiber: Mcol kollabiert auf +0.1428 (z=+1.18), Vclr_G2 bleibt konstant stark (+0.1610, z=+2.78).
+
+=====================================================================
+TEIL II: KOMPAKTE GESAMT-SYNTHESE (RUNDEN 7 - 19)
+=====================================================================
+1. **Bestätigte kausale Strukturgesetze**:
+   - Exakte 1:1-Positionsausrichtung Pos 1..6 (Diagonale z=+3.27..+8.87, alle 30 Off-Diagonals |z|<=1.94).
+   - Diskretes, zu ~75-78% Mirror-X-gepaartes 36->6-Schlüsselgesetz `Vxy -> Mcol` (~33% glatte 2D-Geometrie, ~55% 2D-Interaktionssynergie, kein Polynom mod 6 und kein GL(2,Z_6)), mit signifikantem Einbruch nach **V77** (59.6% -> 41.2%, z=-4.38, aber ohne Schlüsselpermutation).
+   - Video-interne `Vclr`-Selbstvermeidung + ungerichtetes `OY/GB/IV` (`XOR==1`) an Pos 2..6 (+0.161 Bit ab V37, z=+5.47; streng entkoppelt von Bildkoordinaten und Morse).
+   - Starke exakte `(M,V)`-Template-Wiederholung in `V01-12` (-> `V13-18`), scheinbare `Vxy->Mrow`-Kopplung im Frühregime V01-36 und synchroner Abbruch von `Mrow`/`Vcol`/`Vxy->Mrow` nach **V36**.
+   - Kleinere Residuen: lokales `Mrow` `v<->v-2`-Echo (`z=+3.34, p_max24=0.018`, kein `v mod 2`), isolierte `Mclr` Lag-1-Vermeidung (`R->R, Y->Y`, z=-2.79/-3.30) sowie unerklärt hohe `Mxy`-3-/4-Gramm-Wiederholung ab `V37` (`p=0.001..0.003` ohne Bild/Farb-Co-Ausrichtung).
+2. **Sauber falsifizierte Hypothesen**:
+   - Chaff/Signal-Videotrennung (Poisson-Binomial Overdisp `z=-0.17`), ADFGVX, Bifid (p=2..12), GL(2,Z_6) global, quadratische mod-6 Polynome (46.656), direkte EN/DE monoalphabetische/homophone Substitutionen (36->26 / Paare), 26-Louvain-Geheimalphabet, globale CBC/Autokey-Ketten (alle 36 Lag-1-Paare), Modulo-Perioden `v mod 2..16`, `zlib`-Überkomprimierbarkeit, Nachbar-/Top2-Mcol-Fehltreffer (auf dedup), farb-gestützte Shifts, Vektor-Erhaltung sowie Timing-Seitenkanäle (reine Clip-Stauchung `r=-0.812`).
+3. **Untere Schranke der offenen Information**:
+   - Alle verifizierten statistischen Gesetze zusammen schöpfen in `V13-96` kausal **0.874 Bit pro 6-Tupel** aus (`V13-36: 1.228 Bit`, `V37-77: 0.940 Bit`, `V78-96: 0.274 Bit`); über **15.09 Bit pro Event (~94.5% Gesamt, ~96.9% in V78-96)** bleiben statistisch frei bzw. einem bislang unidentifizierten höheren Schlüssel-/Zustandsschritt vorbehalten.
