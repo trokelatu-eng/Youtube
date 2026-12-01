@@ -1,0 +1,110 @@
+ARCUS GRID — FORSCHUNGSBERICHT RUNDE 16 (2026-12-01, 03:30 CET)
+=====================================================================
+Repo: /root/Projekte/Youtube (main) | Seeds: 20261243..20261246
+Quelldaten (streng schreibgeschützt):
+  - research/recording_all_validation.json (576 Events in V01..V96, Pos 1..6)
+Teilmengen-Buchführung (Originalindizes 1..96 / 1..6 stets erhalten):
+  - Alle Events: 576 | Strict XY: 575 (ohne V95P6 timing-distorted Mrow)
+  - Strict Mclr (identified / identified_terminal_fragment): 564
+  - Jointly strict (`strictly_supported_for_constraint_tests`): 563
+
+---------------------------------------------------------------------
+1. TRACK 1 — V85-96 Vxy->Mcol-ANOMALIE, BRUCHPUNKT #3 & OVERDISPERSION
+   Script: research/round16/arcus_r16_track1_mcol_drift_and_v85_break.py
+   Output: research/round16/arcus_r16_track1_results.json (Seed 20261243, 11.15s)
+---------------------------------------------------------------------
+[A] Exakter Changepoint-Scan auf LOVO Vxy -> Mcol Trefferquote (n=576):
+  - Gesamt V01-96 (s=6..90, 1000 Perms):
+    * Maximaler Bruch nach **V77** (`2*dLL = 18.646`, **z=+5.20, max_p=0.001**):
+      V01-77 = **61.90%** vs V78-96 = **39.47%**.
+    * Maximaler prozentualer Abfall nach V84 (V01-84 vs V85-96: Drop -0.244, z=+2.83, max_p=0.009).
+  - Auch isoliert innerhalb V37-96 (s=42..90): Max 2*dLL wieder nach **V77** (`2*dLL = 13.986`, **z=+3.92, max_p=0.004**: V37-77 = 60.57% vs V78-96 = 39.47%).
+
+[B] Suche nach Schlüsselwechsel in V85-96 (Train V01-72 conc=4.0, 500 Perms):
+  - Alle 720 Mcol-Permutationen & alle 288 D4*Shift-Gittertransformationen getestet:
+    * **KEIN Schlüsselwechsel!** In V85-96 (n=72) ist weiterhin die **Identität (`ABCDEF`) #1 von allen 720 Mcol-Permutationen und #1 von allen 288 D4*Shifts** (`28/72 = 38.89%`, ll=2.557, z=+3.47 p=0.004 bzw. z=+3.88 p=0.002). In V85-94 (n=60): Identität 20/60 (33.3%), beste 720er `ABDCEF` nur 21/60 (p=0.116).
+    * Keine Umleitung von Vxy auf Mrow (z=-1.44, p=0.938), Mclr (z=+0.63) oder Vclr (z=+1.30) in V85-96.
+  - Per-Cell-Drift über 36 Zellen: V01-72 vs V73-96 Chi2 z=+3.19 (p=0.006), wJSD z=+2.34 (p=0.012); V01-84 vs V85-96 Chi2 z=+2.63 (p=0.010), wJSD z=+2.93 (p=0.008). Die bestehende Zuordnung schwächt im letzten Fünftel graduell/abrupt ab, statt den Schlüssel zu tauschen.
+
+[C] Per-Video Overdispersion (Binär-Mischung "Regel-Videos vs Chaff-Videos"?):
+  - FALSIFIZIERT: Die Varianz der Video-Trefferzahlen H_v in 0..6 entspricht exakt der Poisson-Binomial-Erwartung (1000 Sim.):
+    * V01-96: Var=1.685 vs PB=1.477 (z=+1.06, p=0.147); Videos mit H_v<=1: 8 (erw. 12.14, p=0.936).
+    * V01-72: Var=1.423 vs PB=1.461 (z=-0.17, p=0.555); H_v<=1: 4 (erw. 8.64, p=0.987).
+    * V37-72: Var=1.342 vs PB=1.464 (z=-0.39, p=0.636); H_v<=1: 2 (erw. 4.46, p=0.948).
+    ==> Kein Aus/An-Schalter pro Video; alle Videos vor V78 folgen demselben stochastischen Gesetz.
+
+---------------------------------------------------------------------
+2. TRACK 2 — 6x6-RAUMGEOMETRIE VON Mcol, FEHLERTYPEN & INNER-4x4-SELBSTTREFFER
+   Script: research/round16/arcus_r16_track2_mcol_geometry_and_misses.py
+   Output: research/round16/arcus_r16_track2_results.json (Seed 20261244, 17.00s)
+---------------------------------------------------------------------
+[A] Räumliche Autokorrelation der 36 P(Mcol | Vxy)-Profile (1000 Zell-Perm.):
+  - Mirror-X (A<->F, B<->E, C<->D) bleibt robust über alle Schnitte:
+    all_576: ccos=+0.316 (z=+3.33) | V37-96 (n=360): ccos=+0.290 (z=+2.98) | V25-96_dedup (n=396): ccos=+0.254 (z=+2.69).
+  - Schwache Queen-8-Nachbarschaft: all_576 ccos=+0.077 (z=+2.44), V25-96_dedup +0.066 (z=+2.13); Rook-4 +0.089/+0.073 (z=+1.97/+1.70); Diagonal/Schritt-2 Null (z=+1.03..+1.33).
+
+[B] Anatomie der Mcol-Fehltreffer (Mcol != LOVO-Top1, n_miss = 245/576):
+  - Nachbar-Fehltreffer-Hypothesen sind **FALSIFIZIERT**:
+    * Rook-4-Nachbar: obs=0.461 (z=+0.02), V25-96_dedup z=+0.61
+    * Queen-8-Nachbar: obs=0.657 (z=-0.33), dedup z=-0.18
+    * Mirror-X-Zelle: obs=0.114 (z=-1.69), dedup 0.086 (z=-2.87)
+    * Adjazente Video-Position (p-1/p+1): 0.298..0.339 (Zufallserwartung 2/6-Rest ~0.31).
+  - **Top-2-Konzentration bei Fehltreffern**:
+    * Gesamt all_576: top2 = 72/245 (29.4%, z=+3.67 vs 20%, miss_ll_gain=+0.0963 Bit).
+    * **VOLLSTÄNDIG durch V01-36-Repeats getrieben!** V01-36 (n_miss=80): 41/80 = 51.2% (z=+6.99, +0.3331 Bit) vs **V25-96_dedup (n_miss=186): 40/186 = 21.5% (z=+0.51, miss_ll_gain=-0.0012 Bit)** und V37-96 (n_miss=175): 44/175 = 25.1% (z=+1.70, +0.0089 Bit).
+    ==> Bei nicht-wiederholten Ereignissen streuen Mcol-Fehltreffer gleichmäßig (~20%) über die übrigen 5 Spalten.
+
+[C] Innere 4x4-Selbsttreffer (Vxy == Mxy, n=575 strict XY):
+  - Exakt 12 Events (alle im inneren 4x4 B..E x 2..5, alle 12 mit Vclr != Mclr).
+  - Unter dem faktorisierten empirischen Modell (P(Mcol|Vxy)*P(Mrow)*P(Mclr)) erwartet: 13.65 Gesamt-Selbsttreffer (p=0.704), davon 9.63 (70.6%) im inneren 4x4 (bedingt (0.706)^12 -> p=0.015) und 11.64 mit Vclr != Mclr (p=0.149). Die Konzentration auf das innere 4x4 folgt großteils daraus, dass Randspalten A, B, F meist auf innere Mcol-Spalten abbilden.
+
+---------------------------------------------------------------------
+3. TRACK 3 — Vclr-GENERATOR-VERGLEICH, ERA-TESTS & KANAL-ENTKOPPLUNG
+   Script: research/round16/arcus_r16_track3_vclr_generator_and_eras.py
+   Output: research/round16/arcus_r16_track3_results.json (Seed 20261245, 5.81s)
+---------------------------------------------------------------------
+[A] Stationarität / Heterogenität von Vclr (576 Events):
+  - XOR==1-Raten: V01-12 = 13/60 (21.7%), V13-36 = 17/120 (14.2%), V37-96 = 71/300 (23.7%).
+  - Im globalen Video-Permutationsscan über V01-96 ist der V13-36-Einbruch mit Stichprobenrauschen vereinbar (Changepoint nach V38: max 2*dLL=3.41, **max_p=0.344**; 8-Block 7df Heterogenität: 2*dLL=8.49, **p=0.111**).
+
+[B] Strikter präquentieller Vergleich G0..G4 (V13-96, n=504 alle 6 Pos; 2000 Bootstraps):
+  - G1 (Exklusion allein vs G0): +0.09494 Bit (z=+4.29)
+  - **G2 (Exklusion + OY/GB/IV auf Pos 2..6 vs G1): +0.02870 Bit (z=+3.00)** -> vs G0 **+0.12364 Bit (z=+4.89)** [V37-96: +0.16124 Bit, z=+5.20].
+  - G3 (+ Video-Grenze Pos6->Pos1 OY/GB/IV vs G2): +0.00209 Bit (z=+0.23); Pos 1 allein (n=84): +0.01251 Bit (z=+0.24) -> Videogrenze kausal Null.
+  - G4 (gerichtete Asymmetrie O->Y/G->B/I->V vs Rückrichtung): obwohl Rohanzahl 57 vs 44 (z=+1.80, p=0.045 vs within-vid perm), schadet eine Zusatzparametrisierung kausal (**-0.00437 Bit**, z=-0.65).
+  - Lag>=2 Partner-Memory (Partner früher im selben Video, nicht an t-1): Rate 0.1908 (66/346) vs within-vid null 0.2198 (**z=-2.49, p_low=0.008** -> leichte Unterdrückung durch Selbstvermeidung/Lag-1-Paarung).
+
+[C] Vollständige Entkopplung von Vclr XOR==1 gegenüber allen anderen Kanälen (101 XOR==1 vs 379 non-XOR1):
+  - KEIN einziger Unterschied in Vxy Manhattan-Distanz (3.98 vs 3.87, z=+0.48), Euklid-Distanz (z=+0.59), same Vcol (z=-0.06), same Vrow (z=+0.21), Mcol LOVO Acc (0.584 vs 0.581, z=+0.04), same Mcol (z=-0.62), same Mrow (z=-0.13), same Mclr (z=-1.01) oder Mclr XOR==1 (z=+0.90) — **alle |z| <= 1.01, p >= 0.358**.
+
+---------------------------------------------------------------------
+4. TRACK 4 — LAG-1 FEEDBACK (36 PAARE), 8-KOMPONENTEN-SELBSTVERMEIDUNG & ZLIB/N-GRAMME
+   Script: research/round16/arcus_r16_track4_residual_and_legacy_audit.py
+   Output: research/round16/arcus_r16_track4_results.json (Seed 20261246, 25.35s)
+---------------------------------------------------------------------
+[A] Vollständige 6x6 = 36 Lag-1 MI-Matrix X_t -> Y_{t+1} (CBC/Autokey-Test, 500 Perms):
+  - **KEIN einziger Cross-Channel-Link übersteht Mehrfachkorrektur**:
+    * within V01-96: Top = Mclr->Vclr (n=480, mi=0.0977, z=+2.58, **p_max36=0.325**).
+    * within V01-36: alle **p_max36 >= 0.920**.
+    * within V37-96: Top = Vclr->Vclr (n=300, mi=0.1994, z=+2.88, **p_max36=0.222**).
+    * cross V01-96 (Pos6->Pos1): alle **p_max36 >= 0.575**.
+
+[B] Selbstvermeidung aller 8 Komponenten innerhalb von Videos (500 globale Perms):
+  - Vclr: z_uniq=+8.87 (4.938 vs 4.229), lag1=0.083 (z=-3.76).
+  - Vxy: z_uniq=+2.96 (5.750 vs 5.569), lag1=0.010 (z=-2.51).
+  - Mcol: z_uniq=+2.11 in V01-96 (+2.87 in V01-36, **+0.65 in V37-96** — rein vererbt von Vxy).
+  - **Neuer Hinweis bei Mclr (nv=84 komplette Videos / V37-96 nv=51)**: lag1_same = **0.112 (z=-2.92)** bzw. **0.106 (z=-2.88)** in V37-96, uniq/vid z=+1.98/+1.75 (leichte Mclr-Konsekutiv-Vermeidung!).
+  - Mrow & Mxy: KEINE Selbstvermeidung (Mxy lag1=0.038, z=+1.31; Mrow z=-0.74).
+
+[C] Globale LZ77/zlib-Komprimierbarkeit & N-Gramm-Repeats vs 500 G_R15-Simulationen:
+  - `zlib`-Größen auf `vxy_all/late`, `vc_all/late`, `mxy_all/late`, `mv2_all/late`: **KEINE Überkomprimierbarkeit** (alle z=-0.53..+2.22, p >= 0.421 — keine globale Wörterbuch-/LFSR-Kompression).
+  - **AUFFÄLLIGKEIT bei Mxy-3-Grammen (`rep_3grams`)**:
+    * `mxy_all` (n=575): **11 wiederholte Mxy-3-Gramme** vs G_R15-Erwartung **3.76 (z=+3.50, p=0.0020)**!
+    * `mxy_late` (V37-96, n=359): **7 wiederholte Mxy-3-Gramme** vs G_R15-Erwartung **1.53 (z=+4.41, p=0.0020)**!
+    * Inspektion der 11 Paare zeigt u. a. zwei **4-Gramm-Ketten** (`C2-F4-B5-B3` in V46P2-5 & V92P4-V93P1 sowie `C1-C2-D5-C1` in V70P4-V71P1 & V76P5-V77P2) und zwei A-B-A-Motive (`E1-F6-E1`, `A3-D6-A3`). Genauere Strukturprüfung in Runde 17 sinnvoll!
+
+---------------------------------------------------------------------
+HAUPT-SYNTHESE NACH RUNDE 16:
+1. Mit **Bruchpunkt #3 nach V77** (61.9% -> 39.5%, z=+5.20, p=0.001) steht fest, dass selbst Vxy->Mcol über die 96 Videos nicht konstant stark bleibt, sondern ab ~V78 einbricht — ohne Schlüsselwechsel (Identität bleibt #1 aus 720 und 288). Innerhalb V01-72 folgt jedes einzelne Video derselben Poisson-Binomial-Statistik.
+2. Fehltreffer von Mcol im späten Bereich streuen gleichmäßig (~20%) ohne Nachbar- oder Top-2-Struktur; `Vclr` ist kausal sauber durch ungerichtete Exklusion + OY/GB/IV beschrieben und komplett vom Restsystem entkoppelt.
+3. Bis auf die neu entdeckte **Mxy-3-Gramm-/4-Gramm-Häufung (z=+4.41)** und die leichte **Mclr-Lag1-Vermeidung (z=-2.92)** sind im späten Bereich keine globalen Autokey-/CBC-/zlib-Muster mehr auffindbar.
