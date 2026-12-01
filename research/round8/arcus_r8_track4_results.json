@@ -1,0 +1,260 @@
+{
+  "seed": 20261211,
+  "Vclr_within_XOR_1_to_7_z": {
+    "0": {
+      "obs": 40,
+      "null_mean": 35.77,
+      "z": 0.87
+    },
+    "1": {
+      "obs": 101,
+      "null_mean": 67.84,
+      "z": 5.05
+    },
+    "2": {
+      "obs": 51,
+      "null_mean": 57.12,
+      "z": -1.04
+    },
+    "3": {
+      "obs": 52,
+      "null_mean": 59.52,
+      "z": -1.21
+    },
+    "4": {
+      "obs": 62,
+      "null_mean": 70.85,
+      "z": -1.3
+    },
+    "5": {
+      "obs": 61,
+      "null_mean": 62.99,
+      "z": -0.31
+    },
+    "6": {
+      "obs": 62,
+      "null_mean": 65.57,
+      "z": -0.56
+    },
+    "7": {
+      "obs": 51,
+      "null_mean": 60.34,
+      "z": -1.5
+    }
+  },
+  "Vclr_across_XOR_1_to_7": {
+    "0": 12,
+    "1": 19,
+    "2": 8,
+    "3": 13,
+    "4": 14,
+    "5": 13,
+    "6": 5,
+    "7": 11
+  },
+  "Vclr_bit_flips_1to7": {
+    "n": 480,
+    "bit_flips_b0_b1_b2": [
+      265,
+      216,
+      236
+    ],
+    "hamming_dist": {
+      "0": 40,
+      "1": 214,
+      "2": 175,
+      "3": 51
+    }
+  },
+  "Vclr_bit_flips_0to6": {
+    "n": 480,
+    "bit_flips_b0_b1_b2": [
+      265,
+      275,
+      242
+    ],
+    "hamming_dist": {
+      "0": 40,
+      "1": 180,
+      "2": 178,
+      "3": 82
+    }
+  },
+  "Vclr_bit_flips_gray3": {
+    "n": 480,
+    "bit_flips_b0_b1_b2": [
+      216,
+      235,
+      242
+    ],
+    "hamming_dist": {
+      "0": 40,
+      "1": 226,
+      "2": 175,
+      "3": 39
+    }
+  },
+  "all_5040_xor1_top10": [
+    [
+      101,
+      "RYOVIGB"
+    ],
+    [
+      101,
+      "RYOVIBG"
+    ],
+    [
+      101,
+      "RYOIVGB"
+    ],
+    [
+      101,
+      "RYOIVBG"
+    ],
+    [
+      101,
+      "RYOGBVI"
+    ],
+    [
+      101,
+      "RYOGBIV"
+    ],
+    [
+      101,
+      "RYOBGVI"
+    ],
+    [
+      101,
+      "RYOBGIV"
+    ],
+    [
+      101,
+      "RVIYOGB"
+    ],
+    [
+      101,
+      "RVIYOBG"
+    ]
+  ],
+  "canonical_ROYGBIV_rank_in_5040_xor1": 22,
+  "all_5040_min_hamming_top10": [
+    [
+      692,
+      "GRBVIOY"
+    ],
+    [
+      692,
+      "GVIRBOY"
+    ],
+    [
+      692,
+      "RGBVOIY"
+    ],
+    [
+      692,
+      "RVOGBIY"
+    ],
+    [
+      692,
+      "VGIROBY"
+    ],
+    [
+      692,
+      "VROGIBY"
+    ],
+    [
+      693,
+      "BRGVIOY"
+    ],
+    [
+      693,
+      "BVIRGOY"
+    ],
+    [
+      693,
+      "RBGVOIY"
+    ],
+    [
+      693,
+      "RVOBGIY"
+    ]
+  ],
+  "canonical_ROYGBIV_rank_in_5040_hamming": 352,
+  "bitstream_tests": [
+    {
+      "label": "Vclr_1..7_bit0_all576",
+      "n_bits": 576,
+      "ones": 338,
+      "best_8bit_ascii": {
+        "printable_frac": 0.4507,
+        "printable": "32/71",
+        "msb_first": true,
+        "offset": 3,
+        "sample": "....l..!Ymz.U|}Y..H....=.......;.s].!{.W"
+      },
+      "h_5bit": 4.5071
+    },
+    {
+      "label": "Vclr_1..7_bit1_all576",
+      "n_bits": 576,
+      "ones": 338,
+      "best_8bit_ascii": {
+        "printable_frac": 0.4085,
+        "printable": "29/71",
+        "msb_first": true,
+        "offset": 4,
+        "sample": "M....G.,dM.jswe..D}.~...^....9s......{.."
+      },
+      "h_5bit": 4.6629
+    },
+    {
+      "label": "Vclr_1..7_bit2_all576",
+      "n_bits": 576,
+      "ones": 311,
+      "best_8bit_ascii": {
+        "printable_frac": 0.4722,
+        "printable": "34/72",
+        "msb_first": true,
+        "offset": 0,
+        "sample": "om..gG.?....^.9>qz.%.).lS...?./..|3....."
+      },
+      "h_5bit": 4.8385
+    },
+    {
+      "label": "Vclr_within_is_XOR1_480",
+      "n_bits": 480,
+      "ones": 101,
+      "best_8bit_ascii": {
+        "printable_frac": 0.4915,
+        "printable": "29/59",
+        "msb_first": true,
+        "offset": 3,
+        "sample": ".(.L.........@...A. . @4()...0.$...E!..."
+      },
+      "h_5bit": 3.4336
+    },
+    {
+      "label": "Vclr_within_fwd_step_480",
+      "n_bits": 480,
+      "ones": 238,
+      "best_8bit_ascii": {
+        "printable_frac": 0.4237,
+        "printable": "25/59",
+        "msb_first": false,
+        "offset": 1,
+        "sample": ".~7....~g.>)|\\f.....^.l0...#...C..c..K.."
+      },
+      "h_5bit": 4.6147
+    }
+  ],
+  "Mclr_within_XOR_1_to_7": {
+    "0": 52,
+    "1": 62,
+    "2": 87,
+    "3": 37,
+    "4": 42,
+    "5": 60,
+    "6": 64,
+    "7": 70
+  }
+}
