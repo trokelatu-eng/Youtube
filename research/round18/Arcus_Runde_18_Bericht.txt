@@ -1,0 +1,84 @@
+ARCUS GRID — FORSCHUNGSBERICHT RUNDE 18 (2026-12-01, 03:44 CET)
+=====================================================================
+Repo: /root/Projekte/Youtube (main) | Seeds: 20261251..20261254
+Quelldaten (streng schreibgeschützt):
+  - research/recording_all_validation.json (576 Events in V01..V96, Pos 1..6)
+Teilmengen-Buchführung (Originalindizes 1..96 / 1..6 bleiben stets erhalten):
+  - Alle Events: 576 | Strict XY: 575 (ohne V95P6 timing-distorted Mrow)
+  - Strict Mclr (identified / identified_terminal_fragment): 564
+  - Jointly strict (`strictly_supported_for_constraint_tests`): 563
+
+---------------------------------------------------------------------
+1. TRACK 1 — FORENSIK DER Mxy 3-/4-GRAMM-WIEDERHOLUNGEN & CO-AUSRICHTUNG
+   Script: research/round18/arcus_r18_track1_mxy_substrings_and_alignments.py
+   Output: research/round18/arcus_r18_track1_results.json (Seed 20261251, 23.34s)
+---------------------------------------------------------------------
+[A] Maximale wiederholte Substrings (L >= 3, keine Überlappungszählung, nie über Lücken):
+  - V37-96_strict_masked (359 valid): n_maximal_ge3 = **5**, max_LCS = **4**, sum_excess(L-2) = **7**:
+    * Null A (Era-Shuffle): n_max z=+2.86 (p=0.015) | LCS z=+1.24 (p=0.052) | excess z=+4.30 (**p=0.001**)
+    * Null B (12-Block):    n_max z=+2.92 (p=0.018) | LCS z=+1.27 (p=0.041) | excess z=+4.36 (**p=0.003**)
+    * Null C (Video-Pos):   n_max z=+2.85 (p=0.025) | LCS z=+1.25 (p=0.047) | excess z=+4.20 (**p=0.003**)
+  - V37-94_gapless (348 valid): exakt identisch (n_max=5, excess=7, z=+4.05..+4.39, p=0.001..0.002).
+  - Vxy zeigt denselben Effekt NICHT (V01-96 excess z=+0.66..+0.74 p=0.28..0.32; V37-96 n_max=1 z=-0.70).
+  - Keine nicht-palindromischen Umkehrungen (rev3 z=-0.07..+1.17), Stride-2 im Video unauffällig (1/119 Mxy).
+
+[B] Co-Ausrichtung der 9 maximalen Mxy-Paare (29 Positionen gesamt, konditioniert auf gleiches Mcol):
+  - Entlang dieser Mxy-Ketten liegen ALLE anderen Kanäle auf reinem Zufallsniveau:
+    Vxy: 3/29 vs 2.43 erw. (z=+0.39) | Vcol: 3/29 vs 6.12 (z=-1.41) | Vrow: 8/29 vs 7.02 (z=+0.44)
+    Vclr: 1/29 vs 4.61 (z=-1.77) | Mclr: 4/29 vs 4.84 (z=-0.42).
+  - Beispiel 4-Gramme: V46P2-5 vs V92P4-V93P1 (`C2-F4-B5-B3`, Bild völlig verschieden `E4O/A4O/E6Y/E2V` vs `F5Y/E1G/E6V/F6Y`), und V70P4-V71P1 vs V76P5-V77P2 (`C1-C2-D5-C1`, Bild `A6V/A5I/C4G/B6I` vs `F1I/B6B/F3B/D4I`).
+  - Video-Paar-Ausrichtungsscan (4560 bzw. 1770 Paare): maximal 3/6 Positionen identisch (`ge3 p=0.543..0.579`).
+
+---------------------------------------------------------------------
+2. TRACK 2 — 720-PERMUTATIONS-SYMMETRIETEST & Vcol+Vrow-SYNERGIE
+   Script: research/round18/arcus_r18_track2_mirror_asymmetry_and_structure.py
+   Output: research/round18/arcus_r18_track2_results.json (Seed 20261252, 14.06s)
+---------------------------------------------------------------------
+[A] Alle 720 Mcol-Permutationen (und 76 Involutionen) unter geometrischen Spiegelungen (500 Zell-Perms):
+  - Auf V01-77 (n=462): Bei Mirror-X ist die **Identität (`ABCDEF`) selbst #1 aus allen 720 Permutationen** (id=+0.263, z=+2.51). Unter Mirror-Y (p=0.158), Rot-180 (p=0.261) und Transpose (p=0.677) schlägt KEINE Mcol-Permutation den Zufall. Identisches Bild auf V01-96 und V25-96_dedup (396).
+  - Im Einzeltest der 18 Mirror-X-Paare auf V01-77 weichen exakt **8/18 Paare** signifikant (p<0.05) ab, davon 6 mit p<=0.004 (`A2<->F2` B vs E, `A3<->F3` B vs D, `A5<->F5` B vs A, `B3<->E3` A vs E, `B6<->E6` C vs A, `C4<->D4` D vs A).
+
+[B] Informationstheoretische Synergie-Zerlegung von I(Mcol; Vxy):
+  - V01-77 (n=462): I(Mcol; Vcol)=0.2107 Bit (z=+15.03) + I(Mcol; Vrow)=0.3444 Bit (z=+25.17) vs I(Mcol; Vxy)=1.2298 Bit ==> echte **2D-Interaktionssynergie = +0.6747 Bit** (54.9% der gesamten MI)!
+  - V01-96 (n=576): 0.1609 (z=+14.27) + 0.2945 (z=+29.49) vs 1.0291 ==> **Synergie = +0.5737 Bit** (55.7%).
+  - Im 11-Fold / 12-Fold Softmax-CV erreicht das rein additive Haupteffekt-Modell `Vcol + Vrow` nur **54.7%** (V01-77, acc 39.0% vs 61.9%) bzw. **51.7%** (V01-96, acc 40.8% vs 56.8%) des Gewinns der vollen 36er-Tabelle.
+
+---------------------------------------------------------------------
+3. TRACK 3 — NULL-KALIBRIERTER EN/DE-KRYPTOGRAMM-LÖSER & RANK-FREQUENZ-L1
+   Script: research/round18/arcus_r18_track3_cipher_cracker_and_language.py
+   Output: research/round18/arcus_r18_track3_results.json (Seed 20261253, 18.07s)
+---------------------------------------------------------------------
+[A] Unigramm Rank-Frequenz L1-Distanz:
+  - Vxy_576: L1 vs EN26 = 0.689 (Uniform-36 Erwartung 0.771, echtes EN 0.094), vs DE26 = 0.695.
+  - Mxy_575: L1 vs EN26 = 0.771 (exakt identisch zu Uniform-36 = 0.770!), vs DE26 = 0.776.
+  - Mcol_pairs_288: L1 vs EN26 = 0.709 (Uniform-36 = 0.698).
+
+[B] Null-kalibrierter Bigramm-SA-Löser (5 Restarts x 1000 Swaps, gegen 25 unigrammgleiche Zufallsshuffles):
+  - **Alle 10 getesteten Streams liegen voll im Rauschen (z = -1.01 bis +0.43, p = 0.423 bis 0.808)**:
+    * Vxy_576 collapse26 EN: obs=-7.053 vs null=-7.040 (z=-1.01, p=0.808)
+    * Vxy_576 homophonic 36->26 EN: obs=-4.446 vs null=-4.443 (z=-0.11, p=0.615) | DE: z=+0.24 (p=0.500)
+    * Vxy_V01_36 EN: z=-0.12 (p=0.500)
+    * Mxy_575 collapse26 EN: z=-0.53 (p=0.731) | homophonic EN: z=-0.31 (p=0.615)
+    * Mxy_V37_96 homophonic EN: z=-0.07 (p=0.462) | DE: z=-0.44 (p=0.654)
+    * Mcol_pairs_288 EN: z=+0.43 (p=0.423) | Vcol_pairs_288 EN: z=-0.69 (p=0.769).
+  ==> Weder Bild noch Morse enthält auf Token- oder Doppelspaltenebene direkte englische/deutsche Bigramm-Statistik.
+
+---------------------------------------------------------------------
+4. TRACK 4 — VIDEO-INDEX-PERIODEN (v mod K, K=2..16) & LAG-P-SCAN (P=1..24)
+   Script: research/round18/arcus_r18_track4_video_index_and_periods.py
+   Output: research/round18/arcus_r18_track4_results.json (Seed 20261254, 20.88s)
+---------------------------------------------------------------------
+[A] Modulo-Periodizität v mod K (K=2..16 über 8 Observablen, 500 Video-Perms):
+  - Komplett NEGATIV auf V01-96 (alle **p_max15 = 0.279..1.000**, alle K=2 |z| <= 1.19) und auf V37-96 (alle **p_max15 >= 0.088**; kleinster Einzelwert Mcol K=7 z=+2.79, korrigiert p_max15=0.088).
+
+[B] Positionsgleicher Video-Lag-Scan innerhalb der Epochen (P=1..24 über alle 8 Komponenten, 500 Perms):
+  - Einziger Treffer mit p_max24 < 0.05 über alle 8 x 24 = 192 Tests:
+    **`Mrow` bei Lag `P = 2`**: gepoolt innerhalb Epochen **131/551 (23.77%), z = +3.34, p_max24 = 0.018**!
+    Gleichzeitig ist `Mrow v mod 2` (`K=2`) Null (z=-0.14 / -0.51) -> der Lag-2-Effekt bei Mrow ist ein echtes lokales v<->v-2-Echo und KEIN gerades/ungerades Alternieren.
+  - Alle anderen 7 Komponenten sind über alle P=1..24 flach (p_max24 = 0.365..0.996).
+
+---------------------------------------------------------------------
+HAUPT-SYNTHESE NACH RUNDE 18:
+1. Selbst unter maximal strenger Entduplizierung bestätigt sich: Die wiederholten Mxy-3-/4-Gramme in V37-96 überleben Era-, Block- und Video-Nulls (p=0.001..0.003), tragen aber keinerlei Co-Ausrichtung zu Bild oder Farben — die beiden Seiten bleiben bis auf Vxy->Mcol und die Mxy<->Vxy-Wiederholungen entkoppelt.
+2. Vxy->Mcol trägt rund 55% echte 2D-Zellinteraktions-Synergie (+0.675 Bit in V01-77), und keine S_6-Spaltenpermutation erklärt die 8 Mirror-X-Asymmetrien.
+3. Direkte EN/DE monoalphabetische/homophone Chiffren (36->26, 26, Paare) sowie Video-Modulo-Perioden (mod 2..16) sind sauber ausgeschlossen; der lokale Mrow-Lag-2-Echo-Effekt (z=+3.34, p_max24=0.018) bleibt als eigenständiges, nicht-alternierendes Residuum bestätigt.
