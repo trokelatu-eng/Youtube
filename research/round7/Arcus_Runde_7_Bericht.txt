@@ -1,0 +1,152 @@
+ARCUS GRID – RUNDE 7: STRUKTURANATOMIE & HYPOTHESENPRÜFUNG
+Stand: 1. Dezember 2026
+Datenbasis: research/recording_all_validation.json (576 Events gesamt, 563 streng gestützte Paare).
+Seed: 20261201, Permutationen: 2000 (Fenster: 400, Matrizen: 150).
+
+=== 1. PAARWEISE MUTUAL INFORMATION (ALL 576 / STRICT 563) ===
+  [576] Mcol<->Vcol   : MI=0.1609 (null=0.0321, z=+13.88, p=0.00050)
+  [576] Mcol<->Vrow   : MI=0.2945 (null=0.0318, z=+29.67, p=0.00050)
+  [576] Mcol<->Vclr   : MI=0.0458 (null=0.0384, z= +0.74, p=0.21889)
+  [576] Mcol<->Vxy    : MI=1.0291 (null=0.2491, z=+30.96, p=0.00050)
+  [576] Mrow<->Vcol   : MI=0.0743 (null=0.0317, z= +4.77, p=0.00050)
+  [576] Mrow<->Vrow   : MI=0.0356 (null=0.0319, z= +0.41, p=0.30934)
+  [576] Mrow<->Vclr   : MI=0.0335 (null=0.0385, z= -0.51, p=0.67666)
+  [576] Mrow<->Vxy    : MI=0.3950 (null=0.2489, z= +5.62, p=0.00050)
+  [576] Mxy<->Vcol    : MI=0.5219 (null=0.2488, z=+10.55, p=0.00050)
+  [576] Mxy<->Vrow    : MI=0.5820 (null=0.2488, z=+12.81, p=0.00050)
+  [576] Mxy<->Vclr    : MI=0.3249 (null=0.3011, z= +0.85, p=0.19890)
+  [576] Mxy<->Vxy     : MI=2.1279 (null=1.4618, z=+21.73, p=0.00050)
+  [576] Vcol<->Vrow   : MI=0.0658 (null=0.0319, z= +3.74, p=0.00100)
+  [576] Vxy<->Vclr    : MI=0.4602 (null=0.3025, z= +5.69, p=0.00050)
+  [576] Mrow<->blk16  : MI=0.1162 (null=0.0318, z= +9.21, p=0.00050)
+  [576] Mcol<->blk16  : MI=0.0295 (null=0.0316, z= -0.23, p=0.55472)
+  [576] Vrow<->blk16  : MI=0.0293 (null=0.0315, z= -0.25, p=0.57371)
+  [576] Vcol<->blk16  : MI=0.0385 (null=0.0317, z= +0.76, p=0.20590)
+  [576] Mcol<->pos    : MI=0.0360 (null=0.0316, z= +0.50, p=0.28536)
+  [576] Mrow<->pos    : MI=0.0438 (null=0.0317, z= +1.42, p=0.08296)
+  [576] Vcol<->pos    : MI=0.0282 (null=0.0320, z= -0.42, p=0.63568)
+  [576] Vrow<->pos    : MI=0.0408 (null=0.0320, z= +0.98, p=0.16142)
+  [576] Vclr<->pos    : MI=0.0580 (null=0.0380, z= +2.00, p=0.03498)
+  [563] Mclr<->Vcol   : MI=0.0607 (null=0.0392, z= +2.15, p=0.02649)
+  [563] Mclr<->Vrow   : MI=0.0395 (null=0.0393, z= +0.02, p=0.46926)
+  [563] Mclr<->Vclr   : MI=0.0508 (null=0.0471, z= +0.33, p=0.34083)
+  [563] Mclr<->Vxy    : MI=0.4027 (null=0.3086, z= +3.48, p=0.00100)
+  [563] Mclr<->Mcol   : MI=0.0393 (null=0.0388, z= +0.05, p=0.45627)
+  [563] Mclr<->Mrow   : MI=0.0655 (null=0.0391, z= +2.66, p=0.01099)
+  [563] Mclr<->pos    : MI=0.0462 (null=0.0390, z= +0.71, p=0.22839)
+  [563] Mclr<->blk16  : MI=0.0613 (null=0.0392, z= +2.23, p=0.02699)
+  [563] Mfull<->Vfull : MI=5.8997 (null=5.6977, z=+28.70, p=0.00050)
+  [563] Mcol<->Vxy    : MI=1.0532 (null=0.2554, z=+30.57, p=0.00050)
+  [563] Mrow<->Vxy    : MI=0.3930 (null=0.2544, z= +5.34, p=0.00050)
+  [563] Mxy<->Vxy     : MI=2.1508 (null=1.4856, z=+21.45, p=0.00050)
+
+=== 2. CROSS-LAG MI: M[i] <-> V[i+lag] (ALL 576) ===
+  lag=-6: Mcol<->Vxy=0.2691 (z=+0.71) | Mxy<->Vxy=1.4532 (z=-0.68)
+  lag=-5: Mcol<->Vxy=0.2362 (z=-0.64) | Mxy<->Vxy=1.4646 (z=-0.24)
+  lag=-4: Mcol<->Vxy=0.3040 (z=+2.15) | Mxy<->Vxy=1.4337 (z=-1.27)
+  lag=-3: Mcol<->Vxy=0.2443 (z=-0.19) | Mxy<->Vxy=1.4904 (z=+0.68)
+  lag=-2: Mcol<->Vxy=0.2505 (z=+0.02) | Mxy<->Vxy=1.5081 (z=+1.40)
+  lag=-1: Mcol<->Vxy=0.2345 (z=-0.56) | Mxy<->Vxy=1.4496 (z=-0.48)
+  lag=+0: Mcol<->Vxy=1.0291 (z=+29.97) | Mxy<->Vxy=2.1279 (z=+22.26)
+  lag=+1: Mcol<->Vxy=0.2840 (z=+1.33) | Mxy<->Vxy=1.4648 (z=-0.03)
+  lag=+2: Mcol<->Vxy=0.2316 (z=-0.70) | Mxy<->Vxy=1.4547 (z=-0.39)
+  lag=+3: Mcol<->Vxy=0.2147 (z=-1.31) | Mxy<->Vxy=1.4517 (z=-0.59)
+  lag=+4: Mcol<->Vxy=0.3036 (z=+2.06) | Mxy<->Vxy=1.4923 (z=+0.76)
+  lag=+5: Mcol<->Vxy=0.2377 (z=-0.55) | Mxy<->Vxy=1.4645 (z=-0.21)
+  lag=+6: Mcol<->Vxy=0.2410 (z=-0.53) | Mxy<->Vxy=1.4820 (z=+0.41)
+
+=== 3. SPLIT-HALF Vxy -> dom_Mcol (V1-48 vs V49-96): 27/35 MATCH ===
+
+=== 4. DREI-ZEITSKALEN-ZERFALL (8-VIDEO-BLÖCKE) ===
+  V01-08: z(Mcol->Vxy)= +6.28 | z(Mrow->Vxy)= +4.92 | z(Mclr->Vxy)= +4.15 | dom24_acc=0.771
+  V09-16: z(Mcol->Vxy)= +8.07 | z(Mrow->Vxy)= +4.07 | z(Mclr->Vxy)= +0.72 | dom24_acc=0.833
+  V17-24: z(Mcol->Vxy)= +4.05 | z(Mrow->Vxy)= +0.94 | z(Mclr->Vxy)= -0.50 | dom24_acc=0.708
+  V25-32: z(Mcol->Vxy)= +2.07 | z(Mrow->Vxy)= +2.71 | z(Mclr->Vxy)= +0.39 | dom24_acc=0.438
+  V33-40: z(Mcol->Vxy)= +4.83 | z(Mrow->Vxy)= -0.80 | z(Mclr->Vxy)= -0.22 | dom24_acc=0.562
+  V41-48: z(Mcol->Vxy)= +1.10 | z(Mrow->Vxy)= +0.88 | z(Mclr->Vxy)= -0.53 | dom24_acc=0.396
+  V49-56: z(Mcol->Vxy)= +4.54 | z(Mrow->Vxy)= -1.38 | z(Mclr->Vxy)= -0.10 | dom24_acc=0.562
+  V57-64: z(Mcol->Vxy)= +3.21 | z(Mrow->Vxy)= -0.28 | z(Mclr->Vxy)= -0.49 | dom24_acc=0.521
+  V65-72: z(Mcol->Vxy)= +3.82 | z(Mrow->Vxy)= +0.51 | z(Mclr->Vxy)= +0.33 | dom24_acc=0.604
+  V73-80: z(Mcol->Vxy)= +1.88 | z(Mrow->Vxy)= -0.56 | z(Mclr->Vxy)= -0.46 | dom24_acc=0.438
+  V81-88: z(Mcol->Vxy)= +2.04 | z(Mrow->Vxy)= -0.18 | z(Mclr->Vxy)= -0.07 | dom24_acc=0.312
+  V89-96: z(Mcol->Vxy)= +1.85 | z(Mrow->Vxy)= -1.85 | z(Mclr->Vxy)= +1.84 | dom24_acc=0.250
+
+=== 4b. ÜBERLAPPENDE 8-VIDEO-FENSTER (SCHRITT 2) FÜR ÜBERGANGSPUNKTE ===
+  V01-08: z(Mcol)=+6.90, z(Mrow)=+4.90, z(Mclr)=+4.00, dom24_acc=0.771
+  V03-10: z(Mcol)=+6.63, z(Mrow)=+3.57, z(Mclr)=+3.49, dom24_acc=0.771
+  V05-12: z(Mcol)=+6.00, z(Mrow)=+2.51, z(Mclr)=+2.93, dom24_acc=0.792
+  V07-14: z(Mcol)=+8.55, z(Mrow)=+4.83, z(Mclr)=+2.65, dom24_acc=0.792
+  V09-16: z(Mcol)=+8.16, z(Mrow)=+3.82, z(Mclr)=+0.66, dom24_acc=0.833
+  V11-18: z(Mcol)=+7.96, z(Mrow)=+4.48, z(Mclr)=+0.51, dom24_acc=0.875
+  V13-20: z(Mcol)=+6.40, z(Mrow)=+4.20, z(Mclr)=+0.63, dom24_acc=0.771
+  V15-22: z(Mcol)=+3.65, z(Mrow)=+3.18, z(Mclr)=+1.66, dom24_acc=0.708
+  V17-24: z(Mcol)=+4.04, z(Mrow)=+0.97, z(Mclr)=-0.61, dom24_acc=0.708
+  V19-26: z(Mcol)=+0.97, z(Mrow)=+0.38, z(Mclr)=-0.96, dom24_acc=0.521
+  V21-28: z(Mcol)=+3.46, z(Mrow)=-0.11, z(Mclr)=+0.01, dom24_acc=0.542
+  V23-30: z(Mcol)=+2.75, z(Mrow)=+0.00, z(Mclr)=-0.19, dom24_acc=0.542
+  V25-32: z(Mcol)=+2.02, z(Mrow)=+2.85, z(Mclr)=+0.35, dom24_acc=0.438
+  V27-34: z(Mcol)=+2.21, z(Mrow)=+0.91, z(Mclr)=+0.21, dom24_acc=0.562
+  V29-36: z(Mcol)=+4.28, z(Mrow)=+0.77, z(Mclr)=+0.39, dom24_acc=0.542
+  V31-38: z(Mcol)=+5.57, z(Mrow)=-0.33, z(Mclr)=+0.77, dom24_acc=0.542
+  V33-40: z(Mcol)=+5.04, z(Mrow)=-0.71, z(Mclr)=-0.27, dom24_acc=0.562
+  V35-42: z(Mcol)=+4.32, z(Mrow)=-0.06, z(Mclr)=-1.54, dom24_acc=0.479
+  V37-44: z(Mcol)=+5.56, z(Mrow)=-0.56, z(Mclr)=-0.24, dom24_acc=0.479
+  V39-46: z(Mcol)=+3.23, z(Mrow)=-0.06, z(Mclr)=-0.56, dom24_acc=0.479
+  V41-48: z(Mcol)=+1.14, z(Mrow)=+0.79, z(Mclr)=-0.52, dom24_acc=0.396
+  V43-50: z(Mcol)=+2.27, z(Mrow)=+1.01, z(Mclr)=+0.79, dom24_acc=0.458
+  V45-52: z(Mcol)=+3.25, z(Mrow)=+0.07, z(Mclr)=-0.48, dom24_acc=0.500
+  V47-54: z(Mcol)=+4.23, z(Mrow)=-0.28, z(Mclr)=+0.85, dom24_acc=0.500
+  V49-56: z(Mcol)=+4.53, z(Mrow)=-1.47, z(Mclr)=-0.10, dom24_acc=0.562
+  V51-58: z(Mcol)=+2.69, z(Mrow)=+0.29, z(Mclr)=-1.39, dom24_acc=0.479
+  V53-60: z(Mcol)=+1.31, z(Mrow)=+1.23, z(Mclr)=-0.94, dom24_acc=0.500
+  V55-62: z(Mcol)=+2.13, z(Mrow)=+1.10, z(Mclr)=-0.89, dom24_acc=0.500
+  V57-64: z(Mcol)=+2.95, z(Mrow)=-0.23, z(Mclr)=-0.59, dom24_acc=0.521
+  V59-66: z(Mcol)=+3.10, z(Mrow)=-0.48, z(Mclr)=+0.05, dom24_acc=0.583
+  V61-68: z(Mcol)=+3.95, z(Mrow)=+0.02, z(Mclr)=-0.87, dom24_acc=0.521
+  V63-70: z(Mcol)=+4.06, z(Mrow)=+0.61, z(Mclr)=-1.40, dom24_acc=0.562
+  V65-72: z(Mcol)=+3.74, z(Mrow)=+0.46, z(Mclr)=+0.40, dom24_acc=0.604
+  V67-74: z(Mcol)=+3.12, z(Mrow)=+1.34, z(Mclr)=+1.18, dom24_acc=0.604
+  V69-76: z(Mcol)=+2.67, z(Mrow)=+0.69, z(Mclr)=+1.66, dom24_acc=0.604
+  V71-78: z(Mcol)=+2.50, z(Mrow)=-0.32, z(Mclr)=+0.62, dom24_acc=0.521
+  V73-80: z(Mcol)=+1.72, z(Mrow)=-0.56, z(Mclr)=-0.42, dom24_acc=0.438
+  V75-82: z(Mcol)=+2.41, z(Mrow)=+1.34, z(Mclr)=-0.79, dom24_acc=0.375
+  V77-84: z(Mcol)=+3.91, z(Mrow)=-0.52, z(Mclr)=+1.26, dom24_acc=0.396
+  V79-86: z(Mcol)=+3.31, z(Mrow)=-0.37, z(Mclr)=+1.51, dom24_acc=0.333
+  V81-88: z(Mcol)=+2.12, z(Mrow)=-0.24, z(Mclr)=-0.12, dom24_acc=0.312
+  V83-90: z(Mcol)=+3.34, z(Mrow)=+0.15, z(Mclr)=-0.06, dom24_acc=0.292
+  V85-92: z(Mcol)=+0.36, z(Mrow)=-0.86, z(Mclr)=+1.75, dom24_acc=0.208
+  V87-94: z(Mcol)=+0.39, z(Mrow)=+0.34, z(Mclr)=+2.52, dom24_acc=0.250
+  V89-96: z(Mcol)=+1.69, z(Mrow)=-1.88, z(Mclr)=+1.68, dom24_acc=0.250
+
+=== 5. Mrow-ZEITDRIFT ===
+  V01-36 (1..6): [18, 16, 70, 43, 26, 43]
+  V49-72 (1..6): [42, 29, 10, 26, 19, 18]
+  Zirkuläre Korrelation (V1-36 + s mod 6 vs V49-72): {'0': -0.7798, '1': 0.3633, '2': -0.1288, '3': -0.1439, '4': 0.898, '5': -0.2087}
+
+=== 6. BEDINGTE FARB-TESTS (WITHIN-CELL PERMUTATION NULL) ===
+  Vxy_Vclr_to_Mcol_576: {'mi_vxy': 1.029087, 'mi_joint': 1.818825, 'gain': 0.789739, 'null_gain_mean': 0.664178, 'null_gain_sd': 0.022191, 'z': 5.658, 'p_ge': 0.0005}
+  Vxy_Vclr_to_Mrow_576: {'gain': 1.069794, 'null_gain_mean': 0.93741, 'z': 4.885}
+  Vxy_Vclr_to_Mclr_563: {'gain': 1.096582, 'null_gain_mean': 1.025179, 'z': 2.877}
+  Mxy_Mclr_to_Vxy_V1_24: {'mi_mxy': 3.520805, 'mi_joint': 4.493908, 'gain': 0.973103, 'null_gain_mean': 0.679431, 'z': 7.226}
+
+=== 7. BIPARTITE GRAPH & SVD SPEKTRUM ===
+  Graph (563 strict Mfull->Vfull): {'n_events': 563, 'unique_edges': 506, 'n_left': 204, 'n_right': 205, 'n_components': 8, 'component_sizes_top10': [392, 4, 3, 2, 2, 2, 2, 2], 'isolated_1_to_1_edges': 5, 'left_degree_dist': {1: 64, 2: 54, 3: 44, 4: 22, 5: 9, 6: 8, 7: 3}, 'right_degree_dist': {1: 66, 2: 57, 3: 38, 4: 23, 5: 9, 6: 10, 7: 1, 8: 1}}
+  Graph (576 all Mxy->Vxy):       {'n_events': 576, 'unique_edges': 329, 'n_left': 36, 'n_right': 36, 'n_components': 1, 'component_sizes_top10': [72], 'isolated_1_to_1_edges': 0, 'left_degree_dist': {5: 1, 6: 5, 7: 1, 8: 8, 9: 8, 10: 4, 11: 3, 12: 2, 13: 2, 14: 2}, 'right_degree_dist': {4: 1, 5: 2, 7: 5, 8: 8, 9: 5, 10: 5, 11: 4, 12: 4, 14: 1, 15: 1}}
+  SVD Pearson Residuen (6x36 Mcol x Vxy):
+    rank 1: obs=16.312 (null=7.375, z=+17.33)
+    rank 2: obs=14.838 (null=6.504, z=+19.55)
+    rank 3: obs=13.542 (null=5.746, z=+18.83)
+    rank 4: obs=12.207 (null=5.032, z=+17.40)
+    rank 5: obs=11.577 (null=4.244, z=+15.88)
+    rank 6: obs=0.000 (null=0.000, z=+0.00)
+  SVD Pearson Residuen (36x36 Mxy x Vxy Top 10):
+    rank  1: obs=17.190 (null=11.053, z=+16.94)
+    rank  2: obs=15.881 (null=10.416, z=+16.01)
+    rank  3: obs=14.811 (null=9.905, z=+16.39)
+    rank  4: obs=14.296 (null=9.459, z=+18.16)
+    rank  5: obs=13.594 (null=9.062, z=+17.85)
+    rank  6: obs=12.781 (null=8.688, z=+16.96)
+    rank  7: obs=12.075 (null=8.315, z=+15.43)
+    rank  8: obs=10.978 (null=7.974, z=+12.62)
+    rank  9: obs=10.896 (null=7.618, z=+14.09)
+    rank 10: obs=10.561 (null=7.304, z=+16.08)
