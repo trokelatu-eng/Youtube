@@ -1,0 +1,87 @@
+ARCUS GRID - RUNDE 10 BERICHT (DEDUP-CMI, FARB-DYNAMIK, SPIEGEL-DUALITAET, DECAY-KALIBRATION & LOUVAIN-NULLAUDIT)
+=================================================================================================================
+
+Datensatz: research/recording_all_validation.json
+- Alle Datensätze: 576 | Strikte Constraint-Datensätze: 563 | Dedup eindeutige (M,V) in strict_563: 506
+- Zeitfenster: V01-36 strikt = 213 | V37-96 strikt = 350 | V25-96 strikt = 421 | V25-96 dedup strikt = 396
+- Vorwärtsbenchmark V13-96: 504 alle / 492 strikt (streng kausal auf vergangenen Videos)
+
+1. TRACK 1 - DEDUPLIZIERTE CMI, DIFFERENZIALTESTS & DRIFT (arcus_r10_track1_dedup_and_diffs.py, Seed 20261217)
+-------------------------------------------------------------------------------------------------------------
+- Rätsel aus Runde 9 geklärt — In-Sample CMI I(Mcol; F | Vxy) (1000 Permutationen innerhalb Vxy):
+  * Auf strict_563: vclr +0.1157 bits (z=+4.96), mrow +0.1214 (z=+5.21), mclr +0.0961 (z=+4.20), Mrow~Vclr z=+5.24.
+  * Auf dedup_strict_unique_MV (n=506): vclr z=+1.68, mrow z=+2.62, mclr z=+0.87, Mrow~Vclr z=+0.88.
+  * Auf V25_96_dedup_strict (n=396): ALLE fallen ins Rauschen (vclr z=+0.93, mrow z=+0.28, mclr z=+0.96,
+    Mrow~Vclr z=+0.45; pos z=-0.09). Die bedingte Kopplung stammte vollständig aus exakten (M,V)-Wiederholungen
+    (v.a. V01-24), nicht aus einer globalen Zusatzfunktion.
+- Kontrollierte Differenzialtests (1000 Permutationen innerhalb Mcol bzw. Vxy):
+  * A: M1==M2 & Vclr1!=Vclr2 -> same Vxy: strict_563 = 75/628 (0.1194) vs 0.0705 (z=+4.97, p=0.0010);
+    V25_96_strict = 36/360 (0.1000) vs 0.0667 (z=+2.61, p=0.0080).
+  * B: M1==M2 & Vxy1!=Vxy2 -> same Vclr: strict_563 = 92/645 (0.1426) vs 0.1410 (z=+0.13, p=0.4675).
+  * C2: V1==V2 & Mclr1!=Mclr2 -> same Mrow: strict_563 = 149/643 (0.2317) vs 0.1893 (z=+3.05, p=0.0010);
+    V25_96_strict = 73/357 (0.2045) vs 0.1689 (z=+1.96, p=0.0250).
+  * D: V1==V2 & Mxy1!=Mxy2 -> same Mclr: strict_563 = 101/676 (0.1494) vs 0.1640 (z=-1.19, p=0.8921).
+- Per-Zellen Vxy->Mcol Drift (V01-36 vs V37-96): Summe 2*dLL über 36 Zellen = 165.698 vs Null 151.721 (z=+1.08, p=0.1459).
+- Block-Decay bei conc=1.0: block_decay_gamma_0.7 erreicht 267/504 (52.98%), ll=2.17904 vs block_baseline_g1.0
+  258/504 (2.24220); exploratives Hard-Reset bei V37 (train V37..12k -> test V49..96) verschlechtert deutlich
+  auf 129/288 (0.4479, ll=2.46456, -0.21611 bits, z=-3.06). Siehe Track 2b für die Kalibrationskorrektur!
+
+2. TRACK 2 & 2b - FARB-MARKOV, VIDEO-EXKLUSION, XOR==1 & DECAY-KALIBRATION
+--------------------------------------------------------------------------
+- Calibration-Audit (Track 2b, matched conc auf all_504, V13-96) — WICHTIGE KORREKTUR:
+  * Bei conc=1.0 schien online_vid_lam_0.95 (+0.09912 bits vs lam=1.00) stark überlegen, weil lam=1.00 bei conc=1.0
+    unter-geglättet war (ll=2.20076).
+  * Bei optimalem Prior conc=4.0 erreicht stationäres lam=1.00 bereits 269/504 (ll=2.07175) vs lam=0.99
+    274/504 (ll=2.06477, gain=+0.00698 bits, z=+0.96). Bestes Gesamtpaar: conc=3.0, lam=0.98 mit 270/504
+    (ll=2.06038, nur ~+0.011 bits über conc=4.0/lam=1.00).
+- Vclr Selbstvermeidung ist strikt Video-gebunden (Track 2, 2000 Permutationen):
+  * Vclr eindeutige Farben/Video: 4.9375 vs Null 4.223 (z=+8.803). Innerhalb desselben Videos signifikant
+    unterdrückt bei lag=1 (z=-3.75), lag=2 (z=-4.44), lag=3 (z=-3.06), lag=4 (z=-3.23); über Videogrenzen
+    hinweg komplett null (alle |z| <= 1.11).
+  * Mclr eindeutige Farben/Video (90 Videos ohne '?'): 4.2556 vs 4.087 (z=+2.169); nur lag=1 im Video z=-2.98.
+- Vclr 7x7 Residuen & 3-Bit-Zerlegung (ROYGBIV=1..7, g=c>>1, b0=c&1):
+  * Top-Übergänge (all_575): G->B (O=25/E=10.45, z=+5.22, xor=1), I->V (24/10.17, z=+5.00, xor=1),
+    B->G (20/10.60, z=+3.35, xor=1), B->B (5/14.4, z=-2.94). Über Videogrenzen (across_95): G->B (4/1.39, z=+2.52).
+  * b0_lsb alterniert bei lag=1 (stay=0.4417 vs 0.5140, z=-3.594); obere Gruppe g bildet Paare der Länge 2
+    (len_2=104 vs 80.36, z=+3.173; len_4+=2 vs 8.58, z=-2.413; lag=2,3 stay z=-2.68, -2.95).
+- Strenge Vorwärtsprognose Vclr V13-96 (n=504, Track 2 & 2b):
+  * Marginal-Baseline: 79/504 (15.67%), ll=2.82140 bits.
+  * Verrauschte 7x7 Markov-1 (conc=5) + excl05 (Track 2): 109/504 (21.63%), ll=2.79872 (+0.02268 bits, z=+0.562).
+  * REINES 2-Parameter-Modell (Marginal * within-video seen_pen=0.5 * adj_XOR1_boost=1.5..2.0, Track 2b):
+    pen0.5_xor1.5_cont erreicht 122/504 (24.21%, +43 Hits), ll=2.70012 (+0.12128 bits, cluster_z=+5.96)!
+    pen0.5_xor2.0_cont: 119/504, ll=2.69657 (+0.12483 bits, z=+5.00); pen0.5_xor1.5_withinVid: 124/504 (24.60%, z=+5.86).
+- Vcol <-> Vclr_g Kopplung (Track 2b): in all_576 stark (z=+4.02, p=0.0010), fällt in dedup_unique_MV (z=+1.52)
+  und V25_96_dedup (z=+0.69, p=0.2348) -> primär von Wiederholungstypen getragen.
+
+3. TRACK 3 - D4-SYMMETRIEN, BOGEN-GEOMETRIE & V01-36 -> V37-96 TRANSFORMATIONSSUCHE (Seed 20261219)
+---------------------------------------------------------------------------------------------------
+- Komplementäre Spiegel-Dualität zwischen Vxy und Mxy:
+  * Vxy -> Mcol (576): mirror_X (5-x, y) erhält 67.5% der MI (0.6948 / 1.0291 bits, cos=0.5939); diag 65.6% (cos=0.4705).
+  * Mxy -> Vxy (563): mirror_Y (x, 5-y) erhält 67.4% der MI zu Vcol (0.3636 / 0.5392, cos=0.7625) und
+    69.7% der MI zu Vrow (0.4054 / 0.5819, cos=0.7828)! Mrow spiegelt vertikal (1<->6, 2<->5, 3<->4),
+    so wie Vcol horizontal spiegelt (A<->F, B<->E, C<->D).
+  * Linke vs rechte Bildhälfte (A,B,C vs D,E,F) zeigen 8 signifikante Einzelpaar-Asymmetrien (p<0.05)
+    und systematischen Mcol-Unterschied (2*dLL=35.743).
+- Konzentrische Bogen-/Regenbogen-Ringe r^2 = a*(x-2.5)^2 + (y-cy)^2:
+  * Bestes Modell (a=0.25, cy=1.5) erklärt nur 33.6% der Vxy->Mcol-MI (0.3458 bits, z=+2.341 vs 1000 zufällige
+    6er-Partitionen der 18 Spiegelpaare, p=0.013) -> kein einfaches Ringgesetz.
+- Transformation V01-36 -> V37-96 (288 Raum-Shifts/D4 x 720 Mcol-Permutationen):
+  * Identität (id_dx0_dy0, ABCDEF) schlägt ALLE 288 Raumtransformationen (45.0%, ll=-2.16322 vs Platz 2
+    flipY_dx0_dy1 29.17%, -2.69786; perm_p=1.0) und ALLE 720 Label-Permutationen (joint perm_p=1.0).
+
+4. TRACK 4 - STRUKTURIERTE NULLMODELLE DER LOUVAIN-COMMUNITIES & SEQUENZPRÜFUNG (Seed 20261220)
+-----------------------------------------------------------------------------------------------
+- Bipartiter Graph strict_563: Beobachtete Louvain-Modularität Q = 0.77114 (23 Communities):
+  * Null A (Global Config, 40 Läufe): 0.68479 (z = +14.68, p = 0.0244)
+  * Null B (V innerhalb Mcol mischen): 0.70999 (z = +7.78, p = 0.0244)
+  * Null C (Faktorisiert Mrowclr|Mcol + Vclr|Vxy): 0.70155 (z = +10.06, p = 0.0244)
+  * Null D (Eindeutige (M,V)-Kanten mit exakter Multiplizität w innerhalb Mcol umhängen):
+    0.77099 +/- 0.00589 (z = +0.03, p = 0.4390)!
+  * Fazit: Der gesamte Q-Überschuss von 0.77114 gegenüber Null B stammt zu 100% aus den diskreten Kanten-
+    Multiplizitäten w (wiederholte (M,V)-Paare), ohne zusätzliche verborgene Alphabet-/Block-Modularität.
+- Linguistische & sequentielle Prüfung (576-Zeitleiste ohne Kollabieren fehlender Stellen):
+  * Louvain-Sequenz (H1=4.0537 bits, IoC=0.06351, r_eng=0.9311, r_ger=0.9045): bedingte Bigramm-Entropie
+    H_cond_all = 3.63811 bits liegt ÜBER der Within-Era-Shuffle-Null 3.58551 (z=+1.75), Bigramm-Wiederholungen
+    572 vs 606.57 (z=-1.45), Lag-1 = 0.0674 vs 0.06603 (z=+0.13).
+  * EM-K6 (H_cond_all z=+1.27, birep z=-2.03) und EM-K16 (H_cond_all z=+0.74, lag1 z=-0.73) zeigen ebenfalls
+    keinen sprachähnlichen sequentiellen Entropieabfall.
