@@ -1,0 +1,78 @@
+ARCUS GRID - RUNDE 9 BERICHT (VERIFIZIERUNG, CHAFF-FALSIFIKATION, ADFGVX, FARB-XOR & GRAPH-COMMUNITIES)
+====================================================================================================
+
+Datensatz: research/recording_all_validation.json
+- Alle Datensätze: 576 (Videos 1..96 x Position 1..6)
+- Strikte Constraint-Datensätze (strictly_supported_for_constraint_tests=True): 563
+- Identifizierte Mclr: 570 (6x '?' jeweils an Position 6 in V02, V27, V54, V71, V72, V93)
+- Forward-Benchmark-Fenster V13..96: 504 alle / 492 strikt (streng kausales Training auf V1..12k)
+
+1. TRACK 1 - STRIKTE VERGANGENHEITS-PROGNOSE & BEDINGTE MI (arcus_r9_track1_joint_predict.py, Seed 20261213)
+----------------------------------------------------------------------------------------------------------
+- Vorwärts-Baseline Vxy -> Mcol (Dirichlet conc=1.0, V13..96):
+  * alle 504: 258/504 Hits (51.19%), Log-Loss 2.24220 bits (vs Marginal 102/504, 2.59265 bits)
+  * strikt 492: 255/492 Hits (51.83%), Log-Loss 2.22381 bits
+- Zusatzfeatures vorwärts (shrink_c2/c4, mir_shrink_c2, nb_w05/w10):
+  * Kein Feature verbessert Vxy -> Mcol signifikant: bestes Einzel-Feature vid_mod3 [nb_w05] mit
+    +0.00347 bits (cluster_z = +0.519, +3 Hits -> ll 2.23873).
+  * Other5-Abstoßung (other5_excl, repulsion_w=1.0): +0.00660 bits (+2 Hits -> 260/504, cluster_z = +1.075).
+- In-Sample bedingte Transinformation I(Mcol; F | Vxy) (1000 Permutationen innerhalb Vxy, alle 576):
+  * Vclr: excess = +0.12522 bits (z = +5.644, p = 0.0010)
+  * Mrow: excess = +0.11997 bits (z = +5.422, p = 0.0010)
+  * Mclr: excess = +0.09748 bits (z = +4.352, p = 0.0010)
+  * other5_has_mir_vxy: excess = +0.03263 bits (z = +2.238, p = 0.0220)
+  * Auf strict_563 identisch stark (Vclr z=+5.331, Mrow z=+5.244, Mclr z=+4.150).
+- Same-Video Mcol-Anti-Wiederholung (1000 Permutationen innerhalb Vxy über Videos):
+  * Beobachtete mittlere eindeutige Mcol/Video: 4.1562 vs Null 3.9849 (z = +2.296)
+  * Gleiche Mcol-Paare im selben Video: 214 vs Null 241.87 (z = -2.143)
+
+2. TRACK 2 - CHAFF/SIGNAL-HYPOTHESE FALSIFIZIERT & REPEAT-PROFIL (arcus_r9_track2_chaff_and_repeats.py, Seed 20261214)
+------------------------------------------------------------------------------------------------------------------------
+Die Hypothese, Vxy->Mcol-Fehlklassifikationen (S_miss) seien rauschhaftes Chaff ohne Struktur, ist klar widerlegt:
+- Unter dom_all_576:
+  * S_hit (n=346, v25+=245): sameMV = 48 / 10.859 Null (z = +11.490); V25+: 16 / 4.627 (z = +5.404);
+    Mrow-V37-2*dLL = 56.322 (p = 0.001)
+  * S_miss (n=230, v25+=187): sameMV = 20 / 1.979 Null (z = +13.385); V25+: 10 / 1.222 (z = +8.183);
+    Mrow-V37-2*dLL = 16.282 (p = 0.011)
+- Unter strengem past_only_v13_96_all504:
+  * S_hit (n=258, v25+=215): sameMV = 16 / 5.940 (z = +4.166); V25+: 12 / 4.056 (z = +4.041);
+    Mrow-V37-2*dLL = 42.532 (p = 0.001); Vclr XOR==1 both_hit = 22 / 14.17 (0.1818, z = +2.328)
+  * S_miss (n=246, v25+=217): sameMV = 11 / 1.360 (z = +8.289); V25+: 11 / 1.135 (z = +9.293);
+    Mrow-V37-2*dLL = 29.822 (p = 0.001); Vclr XOR==1 both_miss = 23 / 13.08 (0.2130, z = +2.900)
+- Wiederholte (M,V)-Typen (all_576): 48 Typen (105 Tokens, 48.57% in V01-24) vs 471 Singletons (19.75% in V01-24).
+
+3. TRACK 3 - ADFGVX-DIGRAMME & BIPARTITE GRAPH-COMMUNITIES (arcus_r9_track3_adfgvx_and_communities.py, Seed 20261215)
+----------------------------------------------------------------------------------------------------------------------
+- ADFGVX Digraph IoC (Baseline 1/36 = 0.02778; Zielschwelle > 0.050):
+  * Kein einziger Kanal und keine Spaltenuntransposition (L=2..6 exakt, L=7..16 Greedy) erreicht 0.050.
+  * Single Channels max IoC: Mcol 0.03385 (L=16, p=0.1875), Mrow 0.03899 (L=16, p=0.0625; L=6 exakt 0.03458, p=0.0099),
+    Vcol 0.03407 (L=15, p=0.125), Vrow 0.03453 (L=13, p=0.0625).
+  * Interleaved Pairs max IoC: raw Mcol_Vrow = 0.03992 (bekannte Zellenkopplung), alle untransponierten L=2..16 <= 0.03120.
+- Bipartiter Graph auf strict_563 (204 M-Knoten, 205 V-Knoten):
+  * Zusammenhangskomponenten: 8 (1 Riesenkomponente + 7 Kleinstkomponenten), Konfigurationsmodell-Null = 8.71 (z = -0.264).
+    Die 7 kleinen Komponenten (u.a. D3V <-> D4Y/D4O/D6G mit 5 Tokens; B5R <-> E2G/F6G; 5 Einzelkanten) sind reine
+    Gradverteilungseffekte.
+  * Louvain-Modularität: Q = 0.77243 (26 Communities) vs 100 Konfigurationsmodell-Nullen Mean Q = 0.68745
+    (z = +11.988, p = 0.0099). Die 26 Communities spiegeln eine reale latente Block-/Zustandsstruktur wider.
+
+4. TRACK 4 - POSITIONSSORTIERUNG, VCLR XOR==1 DETRENDING & MCLR-ORDNUNG (arcus_r9_track4_color_order.py, Seed 20261216)
+-------------------------------------------------------------------------------------------------------------------------
+- Within-Video Kendall tau-a (2000 Permutationen):
+  * Vclr (ROYGBIV=1..7): tau = +0.09514 (z = +2.590, p = 0.0090, pos-Mittel [3.4271..4.1771, 4.1042]).
+  * Alle anderen 5 Komponenten (Vcol, Vrow, Mcol, Mrow, Mclr): |z| <= 1.166 (nicht sortiert).
+- Vclr XOR==1 (ROYGBIV=1..7):
+  * Wird NICHT durch den Vclr-Positionstrend erklärt:
+    - within_pos_detrended_null: 101 / 60.50 (z = +5.786, p = 0.0005)
+    - global_multiset_null: 101 / 59.30 (z = +5.776, p = 0.0005)
+    - within_video_shuffle_null: 101 / 68.09 (z = +5.031, p = 0.0005)
+    - across_video_null (V pos6 -> V+1 pos1, n=95): 19 / 11.12 (z = +2.640, p = 0.0085)!
+  * Kontrastbeweis innerhalb +1-Schritten:
+    - +1 mit XOR==1 (O->Y, G->B, I->V): obs = 57 vs Pos-Shuffle-Null 30.49 (z = +5.602, p = 0.0005)
+    - +1 ohne XOR==1 (R->O, Y->G, B->I): obs = 34 vs Pos-Shuffle-Null 30.54 (z = +0.713, p = 0.2744)
+  * Unter allen 5040 Farbzuordnungen liegt ROYGBIV=1..7 für XOR==1 auf Rang #1 (101, 48 gleichberechtigte Symmetrien).
+- Mclr XOR==2 (ROYGBIV=1..7, ohne '?' innerhalb Video):
+  * obs = 87 vs global 65.27 (z = +3.000, p = 0.003), pos-detrended 63.20 (z = +3.215, p = 0.001),
+    within-video 68.65 (z = +3.022, p = 0.003); across-video 8 / 13.82 (z = -1.768).
+- Farb-Changepoints (Video-Permutationstests):
+  * Vclr: V36 2*dLL = 5.612 (p = 0.1588), bester Split nach V25 = 13.129 (max_p = 0.0230).
+  * Mclr: V36 2*dLL = 12.667 (p = 0.0270), bester Split nach V16 = 15.812 (max_p = 0.0789).
