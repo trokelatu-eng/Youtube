@@ -1,0 +1,308 @@
+{
+  "seed": 20261228,
+  "calibrated_p_copy": {
+    "v01_12": 0.28,
+    "v13_96": 0.025,
+    "cal_mean_pairs": 64.2
+  },
+  "diagnostics": {
+    "mi_vxy_mcol": {
+      "obs": 1.0291,
+      "sim_mean": 1.2022,
+      "sim_sd": 0.0539,
+      "z": -3.213,
+      "p_two": 0.005,
+      "n_sims": 200
+    },
+    "mirx_cosine": {
+      "obs": 0.5939,
+      "sim_mean": 0.5426,
+      "sim_sd": 0.036,
+      "z": 1.426,
+      "p_two": 0.1443,
+      "n_sims": 200
+    },
+    "mrow_miry_vcol_cos": {
+      "obs": 0.7625,
+      "sim_mean": 0.7795,
+      "sim_sd": 0.0319,
+      "z": -0.531,
+      "p_two": 0.6517,
+      "n_sims": 200
+    },
+    "mrow_P2_all": {
+      "obs": 0.2362,
+      "sim_mean": 0.1873,
+      "sim_sd": 0.0182,
+      "z": 2.691,
+      "p_two": 0.0199,
+      "n_sims": 200
+    },
+    "mrow_P2_V01_36": {
+      "obs": 0.2745,
+      "sim_mean": 0.2148,
+      "sim_sd": 0.0295,
+      "z": 2.022,
+      "p_two": 0.0448,
+      "n_sims": 200
+    },
+    "mrow_P2_V37_96": {
+      "obs": 0.2161,
+      "sim_mean": 0.1721,
+      "sim_sd": 0.0223,
+      "z": 1.972,
+      "p_two": 0.0597,
+      "n_sims": 200
+    },
+    "mrow_P1_all": {
+      "obs": 0.1725,
+      "sim_mean": 0.1894,
+      "sim_sd": 0.0182,
+      "z": -0.927,
+      "p_two": 0.3682,
+      "n_sims": 200
+    },
+    "mclr_xor2_in": {
+      "obs": 87,
+      "sim_mean": 64.25,
+      "sim_sd": 7.41,
+      "z": 3.07,
+      "p_two": 0.01,
+      "n_sims": 200
+    },
+    "vclr_xor1_in": {
+      "obs": 101,
+      "sim_mean": 95.515,
+      "sim_sd": 7.9724,
+      "z": 0.688,
+      "p_two": 0.5473,
+      "n_sims": 200
+    },
+    "vclr_xor1_across": {
+      "obs": 19,
+      "sim_mean": 18.675,
+      "sim_sd": 3.8392,
+      "z": 0.085,
+      "p_two": 1.0,
+      "n_sims": 200
+    },
+    "vclr_kendall_tau": {
+      "obs": 0.0951,
+      "sim_mean": 0.004,
+      "sim_sd": 0.036,
+      "z": 2.531,
+      "p_two": 0.0149,
+      "n_sims": 200
+    },
+    "uniq_vclr_per_vid": {
+      "obs": 4.9375,
+      "sim_mean": 4.852,
+      "sim_sd": 0.0829,
+      "z": 1.031,
+      "p_two": 0.3483,
+      "n_sims": 200
+    },
+    "uniq_mclr_per_vid": {
+      "obs": 4.2556,
+      "sim_mean": 4.0523,
+      "sim_sd": 0.092,
+      "z": 2.209,
+      "p_two": 0.0398,
+      "n_sims": 200
+    },
+    "uniq_mcol_per_vid": {
+      "obs": 4.1562,
+      "sim_mean": 3.9956,
+      "sim_sd": 0.0842,
+      "z": 1.908,
+      "p_two": 0.0647,
+      "n_sims": 200
+    },
+    "uniq_vxy_per_vid": {
+      "obs": 5.75,
+      "sim_mean": 5.7085,
+      "sim_sd": 0.0494,
+      "z": 0.841,
+      "p_two": 0.4577,
+      "n_sims": 200
+    },
+    "diff_A_sameM_diffVclr_to_Vxy": {
+      "obs": 0.1194,
+      "sim_mean": 0.0808,
+      "sim_sd": 0.0144,
+      "z": 2.672,
+      "p_two": 0.0199,
+      "n_sims": 200
+    },
+    "diff_C2_sameV_diffMclr_to_Mrow": {
+      "obs": 0.2317,
+      "sim_mean": 0.1665,
+      "sim_sd": 0.0167,
+      "z": 3.91,
+      "p_two": 0.005,
+      "n_sims": 200
+    },
+    "mi_mrow_vcol_V01_36": {
+      "obs": 0.2189,
+      "sim_mean": 0.1202,
+      "sim_sd": 0.0334,
+      "z": 2.953,
+      "p_two": 0.01,
+      "n_sims": 200
+    },
+    "mi_mrow_vcol_V37_96": {
+      "obs": 0.0643,
+      "sim_mean": 0.0521,
+      "sim_sd": 0.0167,
+      "z": 0.731,
+      "p_two": 0.4776,
+      "n_sims": 200
+    },
+    "mi_vcol_vclr_g_all": {
+      "obs": 0.0474,
+      "sim_mean": 0.0226,
+      "sim_sd": 0.0082,
+      "z": 3.032,
+      "p_two": 0.005,
+      "n_sims": 200
+    },
+    "mi_vcol_vclr_g_dedup": {
+      "obs": 0.0327,
+      "sim_mean": 0.0201,
+      "sim_sd": 0.007,
+      "z": 1.784,
+      "p_two": 0.0597,
+      "n_sims": 200
+    },
+    "cyclic_disp_H_bits": {
+      "obs": 5.0587,
+      "sim_mean": 5.0706,
+      "sim_sd": 0.0203,
+      "z": -0.59,
+      "p_two": 0.5124,
+      "n_sims": 200
+    },
+    "exact_MV_repeat_pairs": {
+      "obs": 68.0,
+      "sim_mean": 58.96,
+      "sim_sd": 17.0821,
+      "z": 0.529,
+      "p_two": 0.5871,
+      "n_sims": 200
+    },
+    "exact_MV_mean_lag": {
+      "obs": 18.6176,
+      "sim_mean": 14.6407,
+      "sim_sd": 3.7695,
+      "z": 1.055,
+      "p_two": 0.3134,
+      "n_sims": 200
+    },
+    "exact_MV_pos_match": {
+      "obs": 0.2206,
+      "sim_mean": 0.1591,
+      "sim_sd": 0.0503,
+      "z": 1.223,
+      "p_two": 0.2289,
+      "n_sims": 200
+    },
+    "mi_mcol_to_next_vxy": {
+      "obs": 0.284,
+      "sim_mean": 0.2505,
+      "sim_sd": 0.0265,
+      "z": 1.262,
+      "p_two": 0.209,
+      "n_sims": 200
+    },
+    "mi_vxy_to_next_mcol": {
+      "obs": 0.2345,
+      "sim_mean": 0.2513,
+      "sim_sd": 0.0248,
+      "z": -0.679,
+      "p_two": 0.5075,
+      "n_sims": 200
+    },
+    "louvain_Q": {
+      "obs": 0.7693,
+      "sim_mean": 0.7583,
+      "sim_sd": 0.0106,
+      "z": 1.045,
+      "p_two": 0.3922,
+      "n_sims": 50
+    }
+  },
+  "residual_anomalies_abs_z_ge_2_5": [
+    {
+      "metric": "diff_C2_sameV_diffMclr_to_Mrow",
+      "obs": 0.2317,
+      "sim_mean": 0.1665,
+      "sim_sd": 0.0167,
+      "z": 3.91,
+      "p_two": 0.005,
+      "n_sims": 200
+    },
+    {
+      "metric": "mi_vxy_mcol",
+      "obs": 1.0291,
+      "sim_mean": 1.2022,
+      "sim_sd": 0.0539,
+      "z": -3.213,
+      "p_two": 0.005,
+      "n_sims": 200
+    },
+    {
+      "metric": "mclr_xor2_in",
+      "obs": 87,
+      "sim_mean": 64.25,
+      "sim_sd": 7.41,
+      "z": 3.07,
+      "p_two": 0.01,
+      "n_sims": 200
+    },
+    {
+      "metric": "mi_vcol_vclr_g_all",
+      "obs": 0.0474,
+      "sim_mean": 0.0226,
+      "sim_sd": 0.0082,
+      "z": 3.032,
+      "p_two": 0.005,
+      "n_sims": 200
+    },
+    {
+      "metric": "mi_mrow_vcol_V01_36",
+      "obs": 0.2189,
+      "sim_mean": 0.1202,
+      "sim_sd": 0.0334,
+      "z": 2.953,
+      "p_two": 0.01,
+      "n_sims": 200
+    },
+    {
+      "metric": "mrow_P2_all",
+      "obs": 0.2362,
+      "sim_mean": 0.1873,
+      "sim_sd": 0.0182,
+      "z": 2.691,
+      "p_two": 0.0199,
+      "n_sims": 200
+    },
+    {
+      "metric": "diff_A_sameM_diffVclr_to_Vxy",
+      "obs": 0.1194,
+      "sim_mean": 0.0808,
+      "sim_sd": 0.0144,
+      "z": 2.672,
+      "p_two": 0.0199,
+      "n_sims": 200
+    },
+    {
+      "metric": "vclr_kendall_tau",
+      "obs": 0.0951,
+      "sim_mean": 0.004,
+      "sim_sd": 0.036,
+      "z": 2.531,
+      "p_two": 0.0149,
+      "n_sims": 200
+    }
+  ]
+}

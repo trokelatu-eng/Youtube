@@ -1,0 +1,68 @@
+ARCUS GRID - RUNDE 12 BERICHT (MROW P=2 WITHIN-ERA, UNIT_MS TIMING, G_MINIMAL & V01-12/SCHLUESSELSUCHE)
+=============================================================================================================
+
+Datensatz: research/recording_all_validation.json & research/recording_all_audio_video_summary.tsv
+- Alle Ereignisse: 576 | Strikte Paare: 563 | Strikte XY (ohne V95P6): 575 | Vollständige Dauern (ohne '?'): 570
+
+1. TRACK 1 - MROW LAG P=2 WITHIN-ERA-AUDIT & VORWÄRTSPROGNOSE (arcus_r12_track1_mrow_lag2_and_autocorr.py, Seed 20261226)
+-------------------------------------------------------------------------------------------------------------------------
+- Within-Era Videopermutationen (2000 Shuffles getrennt innerhalb V01-36 und V37-96):
+  * Mrow Aligned P=1: V01-36 = 0.1762 (z = -1.309), V37-96 = 0.1733 (z = +0.071), gepoolt = 0.1744 (z = -0.764).
+  * Mrow Aligned P=2: V01-36 = 0.2745 (z = +2.313), V37-96 = 0.2161 (z = +2.242), gepoolt = 0.2377 (z = +3.264).
+  * Event-Autokorrelation d=1..24: d=12 ist Maximum mit obs=0.2362 vs 0.1844 (z = +3.252); alle d != 12 haben |z| <= 1.55.
+  * Schrittdifferenz mod 6 bei P=2: mod6=0 = 131 vs 102.67 (z = +3.212), P=1 unauffällig (|z| <= 1.59).
+- Strikte Vorwärtsprognose Mrow V13-96 (n = 503 strikte Mrow):
+  * block_marginal: 88/503 (17.50%), ll = 2.65078 bits.
+  * online_lam095_marginal (verfolgt V37-Shift): 113/503 (22.47%, +25 Hits), ll = 2.57345 (+0.07733 bits, z = +4.188).
+  * onl095_lag2_b1.25: 120/503 (23.86%, +7 Hits über online_lam095), ll = 2.56256 (+0.01088 bits, z = +1.96).
+  * block_lag2_b1.25: +0.01591 bits über block_marginal (z = +2.821); lag=1 verschlechtert durchweg (-0.010 bis -0.073 bits).
+
+2. TRACK 2 - UNIT_MS-NORMIERTES TIMING & MITTELPUNKT-ZENTRIERUNG (arcus_r12_track2_normalized_timing.py, Seed 20261227)
+-------------------------------------------------------------------------------------------------------------------------
+Der scheinbare Epochenbruch z = +26.51 (+30.95) in raw_res_dur ist vollständig ein Aufnahmetempo-(unit_ms)-Artefakt:
+- Epochen-Vergleich (E: V01-36 vs L: V37-96, n = 570, 1000 Permutationen):
+  * raw_res_dur: z = +26.51, p = 0.0010 (E=+0.00614 s vs L=-0.00369 s).
+  * norm_dur_units (dur / (unit_ms/1000) - dots): z = -0.30, p = 0.4635 (E=+0.28644 vs L=+0.29584 units).
+  * ols_norm_res_units: z = -0.07, p = 0.3477 (E=-0.00712 vs L=+0.00428).
+  * vid_demeaned_norm_res: z = -0.72, p = 1.0000.
+- Bild-Morse-Offset (vis_morse_offset ~ Mcol & Mclr):
+  * Unzentriertes vis_start_off ~ Mcol: z = +4.16 (p = 0.0060), vis_end_off ~ Mcol: z = +19.49 (p = 0.0010).
+  * vis_mid_off ~ Mcol: z = +3.34 (p = 0.0110), ~ Mclr: z = +4.26 (p = 0.0030).
+  * Video-zentriertes vid_demeaned_vis_mid: Mcol z = -0.66 (p = 0.7063), Mclr z = -0.793 (p = 0.7732) — verschwindet komplett!
+- Einzige verbleibende Signale nach Video-Zentrierung sind physische Positions-Randeffekte innerhalb des 6s-Clips:
+  * vid_demeaned_norm_res ~ pos (z = +52.21, p = 0.0010: Pos 1 = +0.0867, Pos 2..5 ~ 0, Pos 6 = -0.1073 units).
+  * vid_demeaned_vis_mid ~ pos (z = +7.17, p = 0.0010: stetige Drift -0.0185 s bei Pos 1 bis +0.0278 s bei Pos 6).
+  * norm_gap_units & vid_demeaned_gap (n = 480): keinerlei Faktor mit |z| >= 3.0.
+
+3. TRACK 3 - SYNTHETISCHER GENERATOR G_MINIMAL VS. REALE DATEN (arcus_r12_track3_generative_sufficiency.py, Seed 20261228)
+-------------------------------------------------------------------------------------------------------------------------
+200 synthetische 96-Video-Datensätze aus den 5 bekannten Regeln (Epochen-Marginalen inkl. within-vid Vxy 0.5, P(Mcol|Vxy),
+Vclr seen_pen=0.4 + adj OY/GB/IV XOR1*1.75, kalibrierte exakte (M,V)-Kopierrate p_copy_v1_12=0.28 / v13_96=0.025):
+- Durch G_minimal VOLLSTÄNDIG reproduziert (|z| < 2.5):
+  * louvain_Q (0.7693 vs 0.7583, z=+1.04), mrow_miry_vcol_cos (0.7625 vs 0.7795, z=-0.53),
+    mirx_cosine (0.5939 vs 0.5426, z=+1.43), vclr_xor1_in (101 vs 95.5, z=+0.69),
+    vclr_xor1_across (19 vs 18.7, z=+0.09), uniq_vclr_per_vid (4.9375 vs 4.852, z=+1.03),
+    cyclic_disp_H_bits (5.0587 vs 5.0706, z=-0.59), exact_MV_repeat_pairs (68 vs 58.96, z=+0.53),
+    mi_mrow_vcol_V37_96 (0.0643 vs 0.0521, z=+0.73).
+- Verbleibende unerklärte Restsignale (|z| >= 2.5) für Folgerunden:
+  * diff_C2_sameV_diffMclr_to_Mrow: obs = 0.2317 vs sim = 0.1665 +/- 0.0167 (z = +3.91, p = 0.0050)
+  * mclr_xor2_in: obs = 87 vs 64.25 +/- 7.41 (z = +3.07, p = 0.0100)
+  * mi_vcol_vclr_g_all: obs = 0.0474 vs 0.0226 (z = +3.03, p = 0.0050)
+  * mi_mrow_vcol_V01_36: obs = 0.2189 vs 0.1202 (z = +2.95, p = 0.0100)
+  * mrow_P2_all: obs = 0.2362 vs 0.1873 (z = +2.69, p = 0.0199)
+  * diff_A_sameM_diffVclr_to_Vxy: obs = 0.1194 vs 0.0808 (z = +2.67, p = 0.0199)
+  * vclr_kendall_tau: obs = +0.0951 vs +0.0040 (z = +2.53, p = 0.0149)
+
+4. TRACK 4 - V01-12 ANATOMIE & FARB-/VIDEOWEISE GITTER-SCHLÜSSELSUCHE (arcus_r12_track4_v01_12_and_grid_ciphers.py, Seed 20261229)
+----------------------------------------------------------------------------------------------------------------------------------
+- 12-Video-Block-Profil (nur V01-12 ist hochrepetitiv):
+  * V01-12: exact_MV_repeat_pairs_in_block = 16/23 (P(same V | same M) = 0.6957), Vxy->Mcol Top1 = 60/72 (83.33%),
+    M->V Top1 = 66/72 (91.67%), V->M Top1 = 65/72 (90.28%). Selbst innerhalb V01-06 treten aber schon
+    2 M->mehrere V und 3 V->mehrere M Widersprüche auf.
+  * Ab V13-24 bricht exact_MV_repeat_pairs auf 1/18 (0.0556) ein; V37-96 liegt bei 0..2 pro Block.
+- Farb-gesteuerte D4-/Shift-Chiffren (500 Within-Mcol-Nulls):
+  * Vclr_keyed_575: D4_Mxy = 38 (z=-0.38), Shift_Mxy = 55 (z=+2.69), Shift_Mrow = 143 (z=+2.10).
+  * Mclr_keyed_569: D4_Mxy = 34 (z=-1.78), Shift_Mxy = 43 (z=-1.45), Shift_Mrow = 145 (z=+2.65).
+- Per-Video geheime Gitter-Schlüssel (96 Videos, 575 strikte XY, 500 Within-Mcol-Nulls):
+  * D4_Mxy = 78 (within-Mcol z = +0.23, p = 0.4451), D4_Mcol = 205 (z = +0.64), D4_Mrow = 197 (z = +0.76),
+    Shift_Mxy = 129 (z = -0.95), Shift_Mrow = 229 (z = -0.28). Keine videoweise D4-/Verschiebungs-Chiffre.
