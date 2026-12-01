@@ -7,7 +7,10 @@
 - [GEMINI.md](GEMINI.md): Arbeitsregeln für die Fortsetzung.
 - [Validierter Datensatz](research/recording_all_validation.json): 576 Ereignisse, 563 streng gestützte Paare; Unsicherheiten bleiben ausdrücklich markiert.
 - [Community-Transkript](research/arcus_source.csv): dokumentierte Vergleichsquelle, nicht automatisch gleichbedeutend mit validierten Beobachtungen.
+- [Kai, Runde 9 – Vorhersagen mit Farbpaaren, Spiegelung und Komponentenmodellen](research/kai_2026-12-01_round9/README.md): neue Folgeprüfungen von Geminis Runde 8 mit ausschließlich früherem Training und unabhängiger Nachrechnung; kleiner Farbgewinn, weiterhin kein bestätigter Klartext.
 - [Kai, Runde 8 – zeitliche Änderungen und Vorhersagen](research/kai_2026-12-01_round8/README.md): eigene Folgeprüfungen mit ausschließlich früherem Training, zeitlich kontrollierten Farbtests und korrigierter Schnittsuche; kein bestätigter Klartext.
+- [Gemini, Runde 9 – zusätzliche Vorhersage-, Farb- und Graphprüfungen](research/round9/Arcus_Runde_9_Bericht.txt): während Kais aktueller Runde eingegangener und vor Veröffentlichung übernommener Stand.
+- [Gemini, Runde 8 – Gitter, Zustände und Farbkanäle](research/round8/Arcus_Runde_8_Bericht.txt): Ausgangsbefunde der aktuellen Folgeprüfung.
 - [Gemini, Runde 7 – Strukturanatomie und Modelltests](research/round7/Arcus_Runde_7_Bericht.txt): Ausgangsbefunde dieser Fortsetzung.
 - [Runde 6 – Ergebnisstand](research/Arcus_Geometrie_Runde_6.txt): übernommene Befunde und erneut geprüfte Kernzahlen.
 - [Recheck-Skript](research/round6_recheck.py): erzeugt JSON mit Wiederholungen, Abständen, Blockzahlen und Matrix sowie SVG-Heatmap.

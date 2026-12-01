@@ -1,0 +1,700 @@
+{
+  "input_sha256": "64e07582d15a85b095e4e04a7041617cd098e117655c3c749291104d2773b98f",
+  "masks": {
+    "records": 576,
+    "strict_full_pairs": 563,
+    "morse_column_statuses": {
+      "identified": 576
+    },
+    "morse_row_statuses": {
+      "identified": 575,
+      "identified_with_timing_distortion": 1
+    }
+  },
+  "source_audit": {
+    "hill_global_full_1296_matrix_search": {
+      "max_hits": 73,
+      "n": 576,
+      "winning_matrices": [
+        {
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "hits": 73,
+          "translations_0based": [
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "reported_winner_determinant_mod6": 0,
+      "reported_winner_ignores_morse_row": true,
+      "reported_winner_translation_0based": [
+        2,
+        4
+      ],
+      "reported_winner_column_map": [
+        {
+          "morse_column": "A",
+          "visual_xy": "C5",
+          "n": 118,
+          "hits": 23
+        },
+        {
+          "morse_column": "B",
+          "visual_xy": "E6",
+          "n": 98,
+          "hits": 2
+        },
+        {
+          "morse_column": "C",
+          "visual_xy": "A1",
+          "n": 93,
+          "hits": 6
+        },
+        {
+          "morse_column": "D",
+          "visual_xy": "C2",
+          "n": 87,
+          "hits": 11
+        },
+        {
+          "morse_column": "E",
+          "visual_xy": "E3",
+          "n": 85,
+          "hits": 20
+        },
+        {
+          "morse_column": "F",
+          "visual_xy": "A4",
+          "n": 95,
+          "hits": 11
+        }
+      ],
+      "original_null_source_review": {
+        "repeats_matrix_and_translation_search": true,
+        "n_shuffles_in_code": 30,
+        "flip_v_adds_no_distinct_functions": true,
+        "null_shuffles_complete_visual_xy_globally": true,
+        "original_monte_carlo_not_rerun": true
+      }
+    },
+    "coherent_column_relabeling": {
+      "n_distinct_pairings": 15,
+      "natural_mean_cosine": 0.5939181207124663,
+      "pairings_at_least_as_high": 1,
+      "conditional_tail_given_fixed_geometry": 0.06666666666666667,
+      "all_pairings": [
+        {
+          "pairs": [
+            [
+              "A",
+              "F"
+            ],
+            [
+              "B",
+              "E"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ],
+          "mean_cosine": 0.5939181207124663
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ],
+            [
+              "E",
+              "F"
+            ]
+          ],
+          "mean_cosine": 0.5605800713396841
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "E"
+            ],
+            [
+              "D",
+              "F"
+            ]
+          ],
+          "mean_cosine": 0.5172135014107362
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "F"
+            ],
+            [
+              "D",
+              "E"
+            ]
+          ],
+          "mean_cosine": 0.5020112193227456
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "E"
+            ],
+            [
+              "C",
+              "F"
+            ]
+          ],
+          "mean_cosine": 0.48684738955010903
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "E"
+            ],
+            [
+              "B",
+              "F"
+            ],
+            [
+              "C",
+              "D"
+            ]
+          ],
+          "mean_cosine": 0.4863511024196524
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "E"
+            ],
+            [
+              "D",
+              "F"
+            ]
+          ],
+          "mean_cosine": 0.4804058884842908
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "E"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "D",
+              "F"
+            ]
+          ],
+          "mean_cosine": 0.46309646609366506
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "E"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "F"
+            ]
+          ],
+          "mean_cosine": 0.4131011164303007
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "F"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "D",
+              "E"
+            ]
+          ],
+          "mean_cosine": 0.41220081158781824
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "F"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "mean_cosine": 0.3774077440124445
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "E",
+              "F"
+            ]
+          ],
+          "mean_cosine": 0.3636989324423997
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "F"
+            ],
+            [
+              "C",
+              "E"
+            ]
+          ],
+          "mean_cosine": 0.34358699883943905
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "F"
+            ],
+            [
+              "D",
+              "E"
+            ]
+          ],
+          "mean_cosine": 0.3219432156856301
+        },
+        {
+          "pairs": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "D"
+            ],
+            [
+              "E",
+              "F"
+            ]
+          ],
+          "mean_cosine": 0.30726208171321695
+        }
+      ]
+    },
+    "xor1_labeling_equivalence": {
+      "n_within_video_transitions": 480,
+      "n_labelings": 5040,
+      "n_matching_classes": 105,
+      "labelings_per_matching": [
+        48
+      ],
+      "canonical_score": 101,
+      "max_score": 101,
+      "strictly_better_labelings": 0,
+      "tied_labelings": 48,
+      "canonical_tie_rank_interval": [
+        1,
+        48
+      ],
+      "canonical_pairs": [
+        [
+          "O",
+          "Y"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "I",
+          "V"
+        ]
+      ],
+      "canonical_unpaired": "R"
+    }
+  },
+  "mirror_prediction_independent_recalculation": {
+    "all_mcol_identified_576": {
+      "all_overall_fold_and_video_scores_match": true,
+      "all_training_selected_pairings_match": true,
+      "selected_pairings": [
+        "AB/CF/DE",
+        "AB/CF/DE",
+        "AB/CD/EF",
+        "AF/BE/CD",
+        "AF/BE/CD",
+        "AF/BE/CD",
+        "AF/BE/CD"
+      ],
+      "independently_recomputed_scores": {
+        "marginal": {
+          "n": 504,
+          "correct": 102,
+          "accuracy": 0.20238095238095238,
+          "logloss_bits": 2.5921576878641925,
+          "brier": 0.8347257398215514
+        },
+        "row": {
+          "n": 504,
+          "correct": 162,
+          "accuracy": 0.32142857142857145,
+          "logloss_bits": 2.4106664626960717,
+          "brier": 0.7868863419145827
+        },
+        "xy": {
+          "n": 504,
+          "correct": 258,
+          "accuracy": 0.5119047619047619,
+          "logloss_bits": 2.114700241319999,
+          "brier": 0.6846447106948031
+        },
+        "mirror_pool": {
+          "n": 504,
+          "correct": 229,
+          "accuracy": 0.45436507936507936,
+          "logloss_bits": 2.2038019254173764,
+          "brier": 0.7132080532933343
+        },
+        "mirror_partner_prior": {
+          "n": 504,
+          "correct": 262,
+          "accuracy": 0.5198412698412699,
+          "logloss_bits": 2.156409004227231,
+          "brier": 0.6840287878320028
+        },
+        "training_selected_pool": {
+          "n": 504,
+          "correct": 224,
+          "accuracy": 0.4444444444444444,
+          "logloss_bits": 2.2306886728343174,
+          "brier": 0.720638646833524
+        }
+      }
+    },
+    "strict_full_pair_563": {
+      "all_overall_fold_and_video_scores_match": true,
+      "all_training_selected_pairings_match": true,
+      "selected_pairings": [
+        "AB/CF/DE",
+        "AB/CF/DE",
+        "AB/CD/EF",
+        "AF/BE/CD",
+        "AF/BE/CD",
+        "AF/BE/CD",
+        "AF/BE/CD"
+      ],
+      "independently_recomputed_scores": {
+        "marginal": {
+          "n": 492,
+          "correct": 100,
+          "accuracy": 0.2032520325203252,
+          "logloss_bits": 2.593107505615822,
+          "brier": 0.8349164475408963
+        },
+        "row": {
+          "n": 492,
+          "correct": 159,
+          "accuracy": 0.3231707317073171,
+          "logloss_bits": 2.413235023746805,
+          "brier": 0.7868227143507774
+        },
+        "xy": {
+          "n": 492,
+          "correct": 255,
+          "accuracy": 0.5182926829268293,
+          "logloss_bits": 2.1034956077220963,
+          "brier": 0.6804930904023793
+        },
+        "mirror_pool": {
+          "n": 492,
+          "correct": 223,
+          "accuracy": 0.4532520325203252,
+          "logloss_bits": 2.2046016545818996,
+          "brier": 0.7122172795896741
+        },
+        "mirror_partner_prior": {
+          "n": 492,
+          "correct": 258,
+          "accuracy": 0.524390243902439,
+          "logloss_bits": 2.154404254424669,
+          "brier": 0.6813015693837893
+        },
+        "training_selected_pool": {
+          "n": 492,
+          "correct": 222,
+          "accuracy": 0.45121951219512196,
+          "logloss_bits": 2.2275333369090355,
+          "brier": 0.7186638303842009
+        }
+      }
+    }
+  },
+  "latent_prediction_independent_recalculation": {
+    "n_saved_fits_checked": 42,
+    "all_training_objectives_and_restart_choices_match": true,
+    "largest_training_objective_absolute_error": 4.547473508864641e-13,
+    "all_inner_scores_and_k_selections_match": true,
+    "all_overall_fold_and_video_scores_match": true,
+    "later_descriptive_subset_scores_match": true,
+    "nested_k_choices": [
+      1,
+      8,
+      6,
+      12,
+      6,
+      6,
+      12
+    ],
+    "selected_fits_not_converged_at_fixed_tolerance": [
+      [
+        36,
+        2
+      ],
+      [
+        48,
+        2
+      ]
+    ],
+    "independently_recomputed_scores": {
+      "marginal": {
+        "n": 504,
+        "correct": 102,
+        "accuracy": 0.20238095238095238,
+        "logloss_bits": 2.5921576878641925,
+        "brier": 0.8347257398215514
+      },
+      "xy": {
+        "n": 504,
+        "correct": 258,
+        "accuracy": 0.5119047619047619,
+        "logloss_bits": 2.114700241319999,
+        "brier": 0.6846447106948031
+      },
+      "mixture_k1": {
+        "n": 504,
+        "correct": 102,
+        "accuracy": 0.20238095238095238,
+        "logloss_bits": 2.5926514750282412,
+        "brier": 0.834822604857042
+      },
+      "mixture_k2": {
+        "n": 504,
+        "correct": 135,
+        "accuracy": 0.26785714285714285,
+        "logloss_bits": 2.472547300407247,
+        "brier": 0.7995002347852875
+      },
+      "mixture_k4": {
+        "n": 504,
+        "correct": 203,
+        "accuracy": 0.4027777777777778,
+        "logloss_bits": 2.256449557187507,
+        "brier": 0.7336845270455735
+      },
+      "mixture_k6": {
+        "n": 504,
+        "correct": 241,
+        "accuracy": 0.4781746031746032,
+        "logloss_bits": 2.1243171400075127,
+        "brier": 0.6888252530105169
+      },
+      "mixture_k8": {
+        "n": 504,
+        "correct": 242,
+        "accuracy": 0.4801587301587302,
+        "logloss_bits": 2.1224190379692556,
+        "brier": 0.6878834078385813
+      },
+      "mixture_k12": {
+        "n": 504,
+        "correct": 244,
+        "accuracy": 0.48412698412698413,
+        "logloss_bits": 2.125377818678795,
+        "brier": 0.689064186554242
+      },
+      "mixture_nested_k": {
+        "n": 504,
+        "correct": 228,
+        "accuracy": 0.4523809523809524,
+        "logloss_bits": 2.1965718277448234,
+        "brier": 0.7085948541896674
+      }
+    },
+    "em_optimization_not_independently_reimplemented": true
+  },
+  "color_prediction_independent_recalculation": {
+    "all_training_counts_and_destination_priors_match": true,
+    "all_735_pairing_fits_and_seven_selections_recomputed": true,
+    "maximum_beta_absolute_difference": 3.3306690738754696e-16,
+    "maximum_prediction_probability_absolute_difference": 1.1102230246251565e-16,
+    "all_overall_fold_and_video_scores_match": true,
+    "later_descriptive_subset_scores_match": true,
+    "selected_matchings": [
+      {
+        "unpaired": "I",
+        "pairs": [
+          "RV",
+          "OY",
+          "GB"
+        ]
+      },
+      {
+        "unpaired": "G",
+        "pairs": [
+          "RI",
+          "OV",
+          "YB"
+        ]
+      },
+      {
+        "unpaired": "I",
+        "pairs": [
+          "RV",
+          "OG",
+          "YB"
+        ]
+      },
+      {
+        "unpaired": "Y",
+        "pairs": [
+          "RO",
+          "GB",
+          "IV"
+        ]
+      },
+      {
+        "unpaired": "Y",
+        "pairs": [
+          "RO",
+          "GB",
+          "IV"
+        ]
+      },
+      {
+        "unpaired": "R",
+        "pairs": [
+          "OY",
+          "GB",
+          "IV"
+        ]
+      },
+      {
+        "unpaired": "R",
+        "pairs": [
+          "OY",
+          "GB",
+          "IV"
+        ]
+      }
+    ],
+    "independently_recomputed_scores": {
+      "marginal": {
+        "n": 420,
+        "correct": 62,
+        "accuracy": 0.14761904761904762,
+        "logloss_bits": 2.824850348415952,
+        "brier": 0.8607301066000685
+      },
+      "markov": {
+        "n": 420,
+        "correct": 79,
+        "accuracy": 0.1880952380952381,
+        "logloss_bits": 2.8606509656287233,
+        "brier": 0.8634507725783018
+      },
+      "fixed_pair": {
+        "n": 420,
+        "correct": 89,
+        "accuracy": 0.2119047619047619,
+        "logloss_bits": 2.7890359111848664,
+        "brier": 0.8532168520859854
+      },
+      "training_selected_pair": {
+        "n": 420,
+        "correct": 79,
+        "accuracy": 0.1880952380952381,
+        "logloss_bits": 2.815496580875252,
+        "brier": 0.8593218056619609
+      }
+    },
+    "monte_carlo_not_independently_rerun": true
+  },
+  "checked_analysis_files_sha256": {
+    "mirror_prediction.py": "76d55b2a7017fd612729501038382c004d90a09f04305fc75be0090b374dc941",
+    "mirror_prediction_results.json": "c602ac8d56126aa0d27786927c8c6302d0b22f8a76e525eb1e727b5891e3b223",
+    "latent_prediction.py": "caf04afdc317d00658b79484e0a193c6876214dbda25a0ca347a6b83b2bb07c6",
+    "latent_prediction_results.json": "3c1484ecf47382c315ce01939f7c1fc1d83503d74fd68d2a4425a95de0f332e5",
+    "color_sequence.py": "ef0b4ac82809ba92913dca741b5c5e9b874aaa407df37881541b71d25fafe037",
+    "color_sequence_results.json": "6fc172cbf55b13711bf1ab84a81bda1fbe35cad6c2bbe84845524283256b7294"
+  }
+}

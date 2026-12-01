@@ -1,0 +1,84 @@
+{
+  "analysis_base_commit": "64f69cb5253b9aa8d401eb2971d708c7004159f1",
+  "publication_parent_commit": "2dcbaef9259547b442fb4e036fbb2d2560ba0415",
+  "input_path": "research/recording_all_validation.json",
+  "input_sha256": "64e07582d15a85b095e4e04a7041617cd098e117655c3c749291104d2773b98f",
+  "scope": "New exploratory forward forecasts, preserved original data, independent numerical review; no decipherment",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6307,
+      "sha256": "34ca9dfa917da6882048694adb4e272e88c45c3a0709593ccb654bb9d439d89b"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/README.md",
+      "bytes": 15299,
+      "sha256": "e89ce7bda67d42a74b2b2f41f2a1b9e7c09c1fffbbc070b7a28401a24fc754ca"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/color_sequence.py",
+      "bytes": 17101,
+      "sha256": "ef0b4ac82809ba92913dca741b5c5e9b874aaa407df37881541b71d25fafe037"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/color_sequence_notes.md",
+      "bytes": 10202,
+      "sha256": "3f85b9347e7374dea50f6f01e2e348060e0e31498a48bc2f0bfa050e219e9d53"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/color_sequence_results.json",
+      "bytes": 190055,
+      "sha256": "6fc172cbf55b13711bf1ab84a81bda1fbe35cad6c2bbe84845524283256b7294"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/independent_review.md",
+      "bytes": 10759,
+      "sha256": "af3e780e4b421e8ce2961ae939994bde91278ab9a9a8f8e6b47f7a8c7ef3019c"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/latent_prediction.py",
+      "bytes": 14328,
+      "sha256": "caf04afdc317d00658b79484e0a193c6876214dbda25a0ca347a6b83b2bb07c6"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/latent_prediction_notes.md",
+      "bytes": 9490,
+      "sha256": "ef098ce12a7abc07338b4c0d821124bf956db1c4eeb1e89509c9719270ad0e10"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/latent_prediction_results.json",
+      "bytes": 556578,
+      "sha256": "3c1484ecf47382c315ce01939f7c1fc1d83503d74fd68d2a4425a95de0f332e5"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/mirror_prediction.py",
+      "bytes": 10825,
+      "sha256": "76d55b2a7017fd612729501038382c004d90a09f04305fc75be0090b374dc941"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/mirror_prediction_notes.md",
+      "bytes": 8168,
+      "sha256": "6bec4e93ec39a7459362fc9fe693cc3f230d2ed06f21b3f9eb54f2937decaada"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/mirror_prediction_results.json",
+      "bytes": 399213,
+      "sha256": "c602ac8d56126aa0d27786927c8c6302d0b22f8a76e525eb1e727b5891e3b223"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/requirements.txt",
+      "bytes": 13,
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/reviewer_checks.json",
+      "bytes": 15878,
+      "sha256": "274385b89da531e6c96753294967d075e327d57519ca70cbbebf61afe9184a87"
+    },
+    {
+      "path": "research/kai_2026-12-01_round9/reviewer_checks.py",
+      "bytes": 24898,
+      "sha256": "b14b4f639c56b206425ca2c2cd7ec8d5cb2e050176127731659fb5210e02ceef"
+    }
+  ]
+}
