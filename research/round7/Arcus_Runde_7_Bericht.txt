@@ -233,3 +233,58 @@ PHASE 3: KOMBINATOREN, DEDUPLIZIERUNG, AUDIO-TIMING & K_EFF-DIAGNOSE
     vs Uniform_K20: sim_rate=0.0506 (z= +4.95), sim_max_deg=6.96
     vs Uniform_K26: sim_rate=0.0389 (z= +6.85), sim_max_deg=6.99
     vs Uniform_K36: sim_rate=0.0277 (z= +9.48), sim_max_deg=7.0
+
+======================================================================
+PHASE 4: TIEFENPRÜFUNG (KOMBINATOR-DEDUP, FWHT-LINEAR, V37, ÜBERDISPERSION, Mclr)
+======================================================================
+
+--- TEST 1: PHASE-3-KOMBINATOREN AUF DEDUP (n=506) & V25-96 (n=421 / 395) ---
+  Subset dedup_MV_506:
+    canonical_rck_fx0_fy1_diff252       : IoC=0.00445 (null=0.00420, z=+1.34) | H z=-1.01
+    peak_vrow_FBDCAE_ckr_fx0_fy0_sum256 : IoC=0.00430 (null=0.00394, z=+2.07) | H z=-1.78
+    idx36_sum_row_major_fx0_fy1         : IoC=0.02980 (null=0.02872, z=+2.52) | H z=-2.18
+    swapped_mod6_diff_vc_mr             : IoC=0.03200 (null=0.03110, z=+2.00) | H z=-2.89
+  Subset V25_96_421:
+    canonical_rck_fx0_fy1_diff252       : IoC=0.00432 (null=0.00412, z=+0.89) | H z=-0.91
+    peak_vrow_FBDCAE_ckr_fx0_fy0_sum256 : IoC=0.00445 (null=0.00392, z=+2.51) | H z=-1.89
+    idx36_sum_row_major_fx0_fy1         : IoC=0.02962 (null=0.02843, z=+2.23) | H z=-2.00
+    swapped_mod6_diff_vc_mr             : IoC=0.03285 (null=0.03223, z=+1.20) | H z=-2.59
+  Subset V25_96_dedup_MV_395:
+    canonical_rck_fx0_fy1_diff252       : IoC=0.00407 (null=0.00410, z=-0.13) | H z=+0.06
+    peak_vrow_FBDCAE_ckr_fx0_fy0_sum256 : IoC=0.00417 (null=0.00392, z=+1.13) | H z=-0.63
+    idx36_sum_row_major_fx0_fy1         : IoC=0.02942 (null=0.02842, z=+1.72) | H z=-1.39
+    swapped_mod6_diff_vc_mr             : IoC=0.03176 (null=0.03156, z=+0.35) | H z=-1.93
+
+--- TEST 2: WALSH-HADAMARD (FWHT) LINEARE KRYPTOANALYSE ---
+  8bit_all_563          : {'label': 'all_563', 'n': 563, 'obs_max_bias': 0.09858, 'obs_abs_walsh': 111, 'best_mask_m': '0x60', 'best_mask_v': '0xaa', 'null_within_Mcol_mean': 0.11752, 'null_sd': 0.01045, 'z_vs_within_Mcol': -1.81}
+  8bit_dedup_M_204      : {'label': 'dedup_M_204', 'n': 204, 'obs_max_bias': 0.15196, 'obs_abs_walsh': 62, 'best_mask_m': '0xc9', 'best_mask_v': '0x59', 'null_within_Mcol_mean': 0.15355, 'null_sd': 0.00819, 'z_vs_within_Mcol': -0.19}
+  8bit_V25_96_421       : {'label': 'V25_96_421', 'n': 421, 'obs_max_bias': 0.1152, 'obs_abs_walsh': 97, 'best_mask_m': '0x19', 'best_mask_v': '0xd9', 'null_within_Mcol_mean': 0.12147, 'null_sd': 0.01096, 'z_vs_within_Mcol': -0.57}
+  15bit_0based_all_563  : {'label': '0based_563', 'n': 563, 'obs_max_bias': 0.10924, 'obs_abs_walsh': 123, 'best_mask_m6': '0b010000', 'best_mask_v9': '0b001000000', 'null_within_Mcol_mean': 0.10163, 'z_vs_within_Mcol': 0.88}
+  15bit_1based_all_563  : {'label': '1based_563', 'n': 563, 'obs_max_bias': 0.10924, 'obs_abs_walsh': 123, 'best_mask_m6': '0b011000', 'best_mask_v9': '0b001000000', 'null_within_Mcol_mean': 0.10275, 'z_vs_within_Mcol': 0.68}
+  15bit_0based_V25_96   : {'label': '0based_V25_96', 'n': 421, 'obs_max_bias': 0.1057, 'obs_abs_walsh': 89, 'best_mask_m6': '0b100000', 'best_mask_v9': '0b110101110', 'null_within_Mcol_mean': 0.11062, 'z_vs_within_Mcol': -0.64}
+
+--- TEST 3: VIDEO-37-TRENNUNG, KONFUSION, ÜBERDISPERSION & BIGRAMME ---
+  Mrow<->Vcol innerhalb V01-36: {'n': 216, 'obs': 0.21533, 'null_mean': 0.09008, 'z': 4.9}
+  Mrow<->Vcol innerhalb V37-96: {'n': 360, 'obs': 0.06492, 'null_mean': 0.05048, 'z': 1.02}
+  dom_Mcol Übereinstimmung V01-36 vs V37-84: {'agree': 23, 'total': 35}
+  Konfusionsmatrix Off-Diagonal Chi2(df=29): all=42.35, V37-84=38.54, V85-96=19.67
+  overdispersion_V01_96 : mean=3.604, var_obs=1.7808 (null=1.6626, z=+0.65, range=0..6)
+  overdispersion_V01_24 : mean=4.250, var_obs=1.5208 (null=1.1770, z=+1.06, range=1..6)
+  overdispersion_V25_84 : mean=3.617, var_obs=1.4364 (null=1.4085, z=+0.12, range=1..6)
+  overdispersion_V85_96 : mean=2.250, var_obs=1.3542 (null=1.3118, z=+0.09, range=0..4)
+  Low-Hit Videos (<=1/6) in V01-84: [(21, 1), (29, 1), (48, 1), (80, 1)]
+  Perfect 6/6 Videos in V25-84:     [(33, 6), (52, 6), (54, 6), (62, 6)]
+  Bigramm Mfull: repeat_pairs=1 (null=2.69, z=-1.08) top5=[(['C4G', 'A6Y'], 2), (['C5V', 'A3O'], 1), (['A3O', 'E3O'], 1)]
+  Bigramm Vfull: repeat_pairs=7 (null=2.95, z=+2.33) top5=[(['C5B', 'F2G'], 2), (['D4Y', 'E5B'], 2), (['D6B', 'D2Y'], 2)]
+  Bigramm Mxy  : repeat_pairs=96 (null=88.97, z=+0.74) top5=[(['C4', 'A6'], 4), (['D6', 'A3'], 4), (['F6', 'E1'], 3)]
+  Bigramm Vxy  : repeat_pairs=113 (null=104.61, z=+0.79) top5=[(['F5', 'E3'], 4), (['E3', 'A6'], 4), (['A4', 'A6'], 4)]
+  Video-Overlap Mfull: hist={0: 3817, 1: 696, 2: 45, 3: 2} top3=[(3, 63, 78), (3, 3, 5), (2, 81, 90)]
+  Video-Overlap Vfull: hist={0: 3777, 1: 722, 2: 61} top3=[(2, 88, 92), (2, 86, 89), (2, 85, 86)]
+  Video-Overlap Mxy  : hist={0: 1702, 1: 1952, 2: 764, 3: 128, 4: 14} top3=[(4, 72, 93), (4, 63, 78), (4, 60, 79)]
+  Video-Overlap Vxy  : hist={0: 1427, 1: 1986, 2: 959, 3: 173, 4: 15} top3=[(4, 77, 92), (4, 74, 91), (4, 58, 83)]
+
+--- TEST 4: Mclr-UNTERSUCHUNG (Y/G/R/B vs I/O/V) ---
+  Mrow<->Mclr (570): {'n': 570, 'obs': 0.06614, 'null_mean': 0.03884, 'z': 2.76} | Mcol<->Mclr: {'n': 570, 'obs': 0.03977, 'null_mean': 0.03912, 'z': 0.07}
+  Mclr V01-36: {'R': 36, 'O': 27, 'Y': 41, 'G': 42, 'B': 27, 'I': 15, 'V': 26}
+  Mclr V37-96: {'R': 62, 'O': 25, 'Y': 86, 'G': 73, 'B': 47, 'I': 39, 'V': 24}
+  YGRB vs IOV dom_Mcol hit: {'YGRB_rate': 0.5652, 'n_YGRB': 414, 'IOV_rate': 0.6987, 'n_IOV': 156}
