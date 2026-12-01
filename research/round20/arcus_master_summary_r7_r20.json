@@ -1,0 +1,290 @@
+{
+  "meta": {
+    "seed": 20261261,
+    "elapsed_s": 0.13802504539489746
+  },
+  "core_invariants": {
+    "n_all": 576,
+    "n_strict_xy": 575,
+    "n_all_id": 570,
+    "n_strict_mclr": 564,
+    "n_strict_all": 563,
+    "n_strict_videos": 83,
+    "n_unique_strict_MV": 506,
+    "n_repeated_strict_MV": 48,
+    "n_pairs_strict_MV": 68,
+    "MI_Vxy_Mcol_576_bits": 1.0290869325180196,
+    "Vclr_uniq_per_vid_mean": 4.9375,
+    "Vclr_XOR1_count_of_480": 101,
+    "self_matches_Vxy_eq_Mxy": 12,
+    "self_matches_inner_4x4": 12,
+    "csv_duplicate_youtube_links": {
+      "https://www.youtube.com/watch?v=yB--1SKhFjg": 2
+    }
+  },
+  "rounds_7_to_20_integrity": {
+    "round7": {
+      "exists": true,
+      "n_files": 12,
+      "json_ok": 5,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_7_Bericht.txt",
+          27848
+        ],
+        [
+          "README.md",
+          6678
+        ]
+      ]
+    },
+    "round8": {
+      "exists": true,
+      "n_files": 11,
+      "json_ok": 5,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_8_Bericht.txt",
+          11247
+        ]
+      ]
+    },
+    "round9": {
+      "exists": true,
+      "n_files": 9,
+      "json_ok": 4,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_9_Bericht.txt",
+          6199
+        ]
+      ]
+    },
+    "round10": {
+      "exists": true,
+      "n_files": 11,
+      "json_ok": 5,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_10_Bericht.txt",
+          7617
+        ]
+      ]
+    },
+    "round11": {
+      "exists": true,
+      "n_files": 9,
+      "json_ok": 4,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_11_Bericht.txt",
+          6916
+        ]
+      ]
+    },
+    "round12": {
+      "exists": true,
+      "n_files": 9,
+      "json_ok": 4,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_12_Bericht.txt",
+          6032
+        ]
+      ]
+    },
+    "round13": {
+      "exists": true,
+      "n_files": 11,
+      "json_ok": 5,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_13_Bericht.txt",
+          6410
+        ]
+      ]
+    },
+    "round14": {
+      "exists": true,
+      "n_files": 9,
+      "json_ok": 4,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_14_Bericht.txt",
+          5674
+        ]
+      ]
+    },
+    "round15": {
+      "exists": true,
+      "n_files": 9,
+      "json_ok": 4,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_15_Bericht.txt",
+          12366
+        ]
+      ]
+    },
+    "round16": {
+      "exists": true,
+      "n_files": 9,
+      "json_ok": 4,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_16_Bericht.txt",
+          10267
+        ]
+      ]
+    },
+    "round17": {
+      "exists": true,
+      "n_files": 9,
+      "json_ok": 4,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_17_Bericht.txt",
+          9004
+        ]
+      ]
+    },
+    "round18": {
+      "exists": true,
+      "n_files": 9,
+      "json_ok": 4,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_18_Bericht.txt",
+          7591
+        ]
+      ]
+    },
+    "round19": {
+      "exists": true,
+      "n_files": 9,
+      "json_ok": 4,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_19_Bericht.txt",
+          8962
+        ]
+      ]
+    },
+    "round20": {
+      "exists": true,
+      "n_files": 7,
+      "json_ok": 3,
+      "json_err": [],
+      "reports": [
+        [
+          "Arcus_Runde_20_Abschlussbericht.txt",
+          6547
+        ]
+      ]
+    }
+  },
+  "highlights": {
+    "R19_master_causal_bits": {
+      "V13-96": {
+        "n": 492,
+        "M0": 15.964646151729111,
+        "DirB_mem": 15.090272422010866,
+        "gain": 0.8743737297182445,
+        "z": 7.5023502809452145
+      },
+      "V13-36": {
+        "n": 142,
+        "M0": 15.891585836993427,
+        "DirB_mem": 14.663623753939882,
+        "gain": 1.2279620830535427,
+        "z": 4.458624773219108
+      },
+      "V37-77": {
+        "n": 240,
+        "M0": 16.116671045688566,
+        "DirB_mem": 15.176419566559872,
+        "gain": 0.9402514791286952,
+        "z": 7.286107259184609
+      },
+      "V78-96": {
+        "n": 110,
+        "M0": 15.727269698476363,
+        "DirB_mem": 15.453079659959208,
+        "gain": 0.2741900385171551,
+        "z": 1.7872716881072133
+      },
+      "V37-96": {
+        "n": 350,
+        "M0": 15.994287765136159,
+        "DirB_mem": 15.263369881628236,
+        "gain": 0.7309178835079235,
+        "z": 6.472210518895621
+      }
+    },
+    "R17_changepoints": {
+      "Vcol_marg": {
+        "split_V": 36,
+        "z": 3.949825498853532,
+        "p": 0.003996003996003996
+      },
+      "Vrow_marg": {
+        "split_V": 15,
+        "z": -0.6304898303490144,
+        "p": 0.7022977022977023
+      },
+      "Vclr_marg": {
+        "split_V": 25,
+        "z": 2.117065422056426,
+        "p": 0.03996003996003996
+      },
+      "Mcol_marg": {
+        "split_V": 90,
+        "z": 0.9851786999944423,
+        "p": 0.14385614385614387
+      },
+      "Mrow_marg": {
+        "split_V": 36,
+        "z": 12.397126515617998,
+        "p": 0.000999000999000999
+      },
+      "Mclr_marg": {
+        "split_V": 16,
+        "z": 0.9854836445279058,
+        "p": 0.15684315684315683
+      },
+      "Vxy_Mcol_LOVO_acc": {
+        "split_V": 77,
+        "z": 5.27666960899555,
+        "p": 0.000999000999000999
+      },
+      "Vclr_XOR1_rate": {
+        "split_V": 38,
+        "z": 0.1376021004855426,
+        "p": 0.34065934065934067
+      },
+      "Mclr_lag1_same": {
+        "split_V": 12,
+        "z": -0.668894262480123,
+        "p": 0.7042957042957043
+      },
+      "unit_ms_tempo": {
+        "split_V": 73,
+        "z": 4.923571957806191,
+        "p": 0.005994005994005994
+      }
+    }
+  }
+}

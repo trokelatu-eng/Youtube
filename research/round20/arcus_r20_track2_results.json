@@ -1,0 +1,352 @@
+{
+  "meta": {
+    "seed": 20261260,
+    "elapsed_s": 1.138010025024414
+  },
+  "G_exact_MV": {
+    "label": "G_exact_MV_563",
+    "n_events": 563,
+    "n_unique_types": 506,
+    "n_repeated_types": 48,
+    "tot_unordered_pairs": 68,
+    "n_distinct_video_edges": 67,
+    "within_same_video_pairs": 0,
+    "top_component_sizes": [
+      38,
+      5,
+      3,
+      3,
+      2
+    ],
+    "n_triangles": 14,
+    "null_triangles_mean": 12.794,
+    "p_triangles": 0.15768463073852296,
+    "null_edges_mean": 66.82,
+    "regime_names": [
+      "V01-12",
+      "V13-36",
+      "V37-77",
+      "V78-96"
+    ],
+    "regime_4x4_pair_counts": [
+      [
+        16,
+        19,
+        1,
+        1
+      ],
+      [
+        19,
+        4,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        13,
+        5
+      ],
+      [
+        1,
+        5,
+        5,
+        0
+      ]
+    ]
+  },
+  "G_coord_XY": {
+    "label": "G_coord_MxyVxy_575",
+    "n_events": 575,
+    "n_unique_types": 329,
+    "n_repeated_types": 124,
+    "tot_unordered_pairs": 477,
+    "n_distinct_video_edges": 444,
+    "within_same_video_pairs": 0,
+    "top_component_sizes": [
+      96
+    ],
+    "n_triangles": 477,
+    "null_triangles_mean": 455.944,
+    "p_triangles": 0.16367265469061876,
+    "null_edges_mean": 446.63,
+    "regime_names": [
+      "V01-12",
+      "V13-36",
+      "V37-77",
+      "V78-96"
+    ],
+    "regime_4x4_pair_counts": [
+      [
+        27,
+        77,
+        46,
+        20
+      ],
+      [
+        77,
+        46,
+        82,
+        25
+      ],
+      [
+        46,
+        82,
+        84,
+        55
+      ],
+      [
+        20,
+        25,
+        55,
+        12
+      ]
+    ]
+  },
+  "v78_96_forensic": {
+    "V78-96_all": {
+      "hits": 47,
+      "n": 114,
+      "acc": 0.41228070175438597
+    },
+    "V78-84": {
+      "hits": 19,
+      "n": 42,
+      "acc": 0.4523809523809524
+    },
+    "V85-94": {
+      "hits": 20,
+      "n": 60,
+      "acc": 0.3333333333333333
+    },
+    "V95-96": {
+      "hits": 8,
+      "n": 12,
+      "acc": 0.6666666666666666
+    },
+    "V78-96_pos1_5": {
+      "hits": 37,
+      "n": 95,
+      "acc": 0.3894736842105263
+    },
+    "V78-96_pos6": {
+      "hits": 10,
+      "n": 19,
+      "acc": 0.5263157894736842
+    },
+    "per_video": [
+      {
+        "v": 78,
+        "hits": 2,
+        "n": 6,
+        "acc": 0.3333333333333333
+      },
+      {
+        "v": 79,
+        "hits": 3,
+        "n": 6,
+        "acc": 0.5
+      },
+      {
+        "v": 80,
+        "hits": 1,
+        "n": 6,
+        "acc": 0.16666666666666666
+      },
+      {
+        "v": 81,
+        "hits": 5,
+        "n": 6,
+        "acc": 0.8333333333333334
+      },
+      {
+        "v": 82,
+        "hits": 2,
+        "n": 6,
+        "acc": 0.3333333333333333
+      },
+      {
+        "v": 83,
+        "hits": 2,
+        "n": 6,
+        "acc": 0.3333333333333333
+      },
+      {
+        "v": 84,
+        "hits": 4,
+        "n": 6,
+        "acc": 0.6666666666666666
+      },
+      {
+        "v": 85,
+        "hits": 0,
+        "n": 6,
+        "acc": 0.0
+      },
+      {
+        "v": 86,
+        "hits": 2,
+        "n": 6,
+        "acc": 0.3333333333333333
+      },
+      {
+        "v": 87,
+        "hits": 1,
+        "n": 6,
+        "acc": 0.16666666666666666
+      },
+      {
+        "v": 88,
+        "hits": 3,
+        "n": 6,
+        "acc": 0.5
+      },
+      {
+        "v": 89,
+        "hits": 2,
+        "n": 6,
+        "acc": 0.3333333333333333
+      },
+      {
+        "v": 90,
+        "hits": 3,
+        "n": 6,
+        "acc": 0.5
+      },
+      {
+        "v": 91,
+        "hits": 3,
+        "n": 6,
+        "acc": 0.5
+      },
+      {
+        "v": 92,
+        "hits": 2,
+        "n": 6,
+        "acc": 0.3333333333333333
+      },
+      {
+        "v": 93,
+        "hits": 3,
+        "n": 6,
+        "acc": 0.5
+      },
+      {
+        "v": 94,
+        "hits": 1,
+        "n": 6,
+        "acc": 0.16666666666666666
+      },
+      {
+        "v": 95,
+        "hits": 4,
+        "n": 6,
+        "acc": 0.6666666666666666
+      },
+      {
+        "v": 96,
+        "hits": 4,
+        "n": 6,
+        "acc": 0.6666666666666666
+      }
+    ],
+    "worst_missing_cells": [
+      {
+        "cell": "A2",
+        "v01_77_mode": "B",
+        "n_late": 7,
+        "hits_late": 1,
+        "acc_late": 0.14285714285714285,
+        "late_mcols": "FCCCCAB"
+      },
+      {
+        "cell": "A6",
+        "v01_77_mode": "B",
+        "n_late": 10,
+        "hits_late": 5,
+        "acc_late": 0.5,
+        "late_mcols": "EAABBFEBBB"
+      },
+      {
+        "cell": "E2",
+        "v01_77_mode": "B",
+        "n_late": 5,
+        "hits_late": 0,
+        "acc_late": 0.0,
+        "late_mcols": "ACCDA"
+      },
+      {
+        "cell": "E3",
+        "v01_77_mode": "E",
+        "n_late": 10,
+        "hits_late": 6,
+        "acc_late": 0.6,
+        "late_mcols": "EDEDECCEEE"
+      },
+      {
+        "cell": "A4",
+        "v01_77_mode": "F",
+        "n_late": 4,
+        "hits_late": 1,
+        "acc_late": 0.25,
+        "late_mcols": "BDCF"
+      },
+      {
+        "cell": "C1",
+        "v01_77_mode": "B",
+        "n_late": 4,
+        "hits_late": 1,
+        "acc_late": 0.25,
+        "late_mcols": "EFEB"
+      },
+      {
+        "cell": "C3",
+        "v01_77_mode": "D",
+        "n_late": 4,
+        "hits_late": 1,
+        "acc_late": 0.25,
+        "late_mcols": "DAEC"
+      },
+      {
+        "cell": "C6",
+        "v01_77_mode": "E",
+        "n_late": 4,
+        "hits_late": 1,
+        "acc_late": 0.25,
+        "late_mcols": "FEBA"
+      },
+      {
+        "cell": "F4",
+        "v01_77_mode": "F",
+        "n_late": 4,
+        "hits_late": 1,
+        "acc_late": 0.25,
+        "late_mcols": "CCBF"
+      },
+      {
+        "cell": "E5",
+        "v01_77_mode": "F",
+        "n_late": 3,
+        "hits_late": 0,
+        "acc_late": 0.0,
+        "late_mcols": "ACA"
+      },
+      {
+        "cell": "F6",
+        "v01_77_mode": "E",
+        "n_late": 3,
+        "hits_late": 0,
+        "acc_late": 0.0,
+        "late_mcols": "ABB"
+      },
+      {
+        "cell": "E1",
+        "v01_77_mode": "F",
+        "n_late": 6,
+        "hits_late": 4,
+        "acc_late": 0.6666666666666666,
+        "late_mcols": "FFBBFF"
+      }
+    ]
+  }
+}
