@@ -1,0 +1,147 @@
+ARCUS GRID – WELCHE FARBSTRUKTUR IST WIRKLICH BELEGT?
+Stand: 30. November 2026. Runde 3, eigener Datenvergleich für Tobi / Kai.
+
+ERGEBNIS
+Der vorige Befund einer bevorzugten Regenbogenrichtung lässt sich präzisieren:
+Fast der gesamte Überschuss stammt von G->B und I->V. Eine engere Gruppierung
+der Farben in die drei Paare OY, GB und IV mit R als Einzelfarbe ist ein stärkerer
+Strukturhinweis als eine durchgehende Reihenfolge aller sieben Farben.
+Es gibt weiterhin keinen Klartext und keine daraus abgeleitete feste Regel.
+
+DATEN UND GRENZE
+Alle 576 sichtbaren Farben und Koordinaten werden verwendet. Die unbekannte
+Morsefarbe in Video 27, Position 6 betrifft diese Auswertung nicht.
+Die Untersuchung beruht auf der Community-Transkription. Nur Videos 1 und 7
+sind unabhängig anhand von Tobis Aufnahme geprüft. Der wichtige I->V-Übergang
+kommt in diesen zwei geprüften sichtbaren Folgen nicht vor. Video 3 (IVOGBR)
+wäre ein gezieltes Original zur Prüfung beider Übergänge; es ist hier nicht
+als medienbestätigt gewertet. Die öffentlichen Metadaten allein genügen nicht.
+
+1. ZERLEGUNG DES REGENBOGEN-EFFEKTS
+Für jeden einzelnen Film wurden alle Anordnungen seiner vorhandenen sechs
+Farben berücksichtigt. Dabei bleiben alle Wiederholungen und Auslassungen
+genau erhalten. Die Erwartungen und Summenverteilungen lassen sich durch
+Enumeration je Video und Faltung exakt berechnen; Monte-Carlo-Fehler entfallen
+für diesen speziellen Kontrollvergleich.
+
+Übergang      Beobachtet    Erwartet bei gleichem Farbinventar
+R -> O            11             11,8333
+O -> Y            15             13,6667
+Y -> G            11              9,1667
+G -> B            21             11,0000
+B -> I            12             11,5000
+I -> V            21              9,3333
+Summe             91             66,5000
+
+G->B und I->V tragen 21,6667 der insgesamt 24,5 zusätzlichen Übergänge bei.
+Die anderen vier Kanten zusammen liegen bei 49 statt 46,1667; dieser Rest ist
+im exakten Vergleich unauffällig (oberer Vergleichsanteil ca. 0,344).
+Der exakte obere Vergleichsanteil für alle 91 Vorwärtsschritte ist ca. 0,000834.
+Das präzisiert die frühere Monte-Carlo-Schätzung; die Untersuchung bleibt
+explorativ und ist keine Wahrscheinlichkeit, dass das Rätsel insgesamt Zufall sei.
+
+2. KONTROLLE DER SECHS POSITIONEN
+Ein strengerer Kontrollvergleich erhält zusätzlich die Farbhäufigkeiten an
+jeder der sechs Positionen über alle Videos. Zulässige Änderungen tauschen
+passende Teilmengen zweier Videozeilen aus; beide einzelnen Farbinventare und
+alle positionsbezogenen Farbhäufigkeiten bleiben unverändert. Es werden auch
+längere Farbzyklen bis Länge 6 zugelassen, nicht nur zweifarbige 2x2-Tausche.
+
+Vier Markovketten mit verschiedenen Zufallszahlenseeds und derselben beobachteten
+Anordnung als Ausgangspunkt wurden gerechnet: jeweils 300000 Einlaufschritte,
+3000 Stichproben und je 1500 Vorschlägen dazwischen wurden ausgewertet.
+Die Randbedingungen und inkrementell berechneten Übergangstabellen wurden
+regelmäßig direkt nachgerechnet. Die R-hat-Werte liegen ungefähr zwischen
+1,001 und 1,002. Die effektiven Stichprobengrößen sind wegen Autokorrelation
+deutlich kleiner als 12000; kleine Schwanzwahrscheinlichkeiten sind daher
+nicht auf vier Dezimalstellen belastbar. Eine Erreichbarkeit aller möglichen
+Anordnungen durch die Tausche ist nicht mathematisch bewiesen. Dieser Vergleich
+ist eine zusätzliche Diagnose, keine exakte oder vorab registrierte Signifikanzprüfung.
+
+Statistik                         Beobachtet   Kontrollmittel
+Alle sechs Regenbogenkanten             91        68,13
+G -> B                                 21        11,73
+I -> V                                 21         9,80
+Die übrigen vier Kanten                 49        46,60
+Beliebige aufsteigende Nachbarschritte 238       230,57
+Aufsteigende aller 15 Positionspaare   735       722,43
+
+G->B und I->V bleiben auch nach dieser Kontrolle auffällig. Der allgemeinere
+Eindruck einer aufsteigenden Gesamtfolge wird dagegen zum großen Teil durch
+die positionsabhängigen Farbhäufigkeiten erklärt. Es gibt keine harte Sortierung.
+
+3. DIE DREI PAARE OY / GB / IV
+Nun werden beide Richtungen innerhalb jedes Farbpaares zusammengezählt.
+
+Paar         Beobachtet   Erwartet bei gleichem Farbinventar
+O <-> Y          32            27,3333
+G <-> B          38            22,0000
+I <-> V          31            18,6667
+Summe           101            68,0000
+
+Alle 105 Aufteilungen der sieben Farben in drei disjunkte Paare und eine
+Einzelfarbe wurden verglichen. OY/GB/IV mit R allein ist eindeutig die beste
+Aufteilung insgesamt, in den ersten 48 Videos (48 Treffer) und in den letzten
+48 Videos (53 Treffer). Die Hälfteinteilung ist ausdrücklich nachträglich:
+Beide Hälften waren bereits bekannt, als die Paarhypothese entstand.
+
+Ein Vergleich gegen nachträgliche Auswahl wurde ebenfalls durchgeführt:
+In jeder von 10000 zufälligen Umordnungen innerhalb der Videos wurde wieder
+die jeweils beste aller 105 Aufteilungen gewählt. Ihr Mittel betrug 81,10.
+Keine dieser Umordnungen erreichte die tatsächlich beobachteten 101 Treffer.
+Dieser Vergleich kontrolliert die Auswahl aus den 105 Paaraufteilungen,
+nicht sämtliche im Forschungsprojekt jemals betrachteten Hypothesen.
+Der exakte Kontrollanteil bei fest vorgegebenen Paaren ist deutlich kleiner;
+wegen der nachträglichen Auswahl sollte er nicht als alleiniger Evidenzwert
+hervorgehoben werden.
+
+Eine konkrete numerische Interpretation ist möglich: Wenn ROYGBIV als 1..7
+nummeriert wird, haben O/Y die Werte 2/3, G/B die Werte 4/5 und I/V die Werte
+6/7. Innerhalb jedes Paares ändert sich nur das niedrigste Binärbit (XOR 1).
+R=1 hätte den Partner 0, der in dieser Palette nicht vorkommt. Diese Deutung
+ist eine eigene Hypothese und keine vom Ersteller angegebene Farbkodierung.
+379 der 480 Übergänge erfüllen XOR 1 nicht; ein durchgängiges Toggle-Verfahren
+ist deshalb keine Erklärung. Eine Aufteilung in Daten- und Steuerbits wird
+in einem getrennten Arbeitsschritt geprüft, nicht hier als gelöst behauptet.
+
+4. KEINE VERBINDUNG ZU EINER EINFACHEN RÄUMLICHEN BEWEGUNG
+Gezielt geprüft wurde, ob die XOR-1-Farbpaare mit unveränderten oder benachbarten
+Bildkoordinaten zusammenhängen. Zur Kontrolle wurde die tatsächliche Farbfolge
+jedes Videos unverändert gelassen und nur dessen sechs Bildkoordinaten
+umgeordnet. Damit bleiben sowohl der Farbverlauf als auch die Koordinatenmenge
+jedes Videos genau erhalten.
+
+- Mittlerer Manhattan-Abstand der 101 Paarübergänge: 3,980 Gittereinheiten.
+- Mittlerer Abstand aller übrigen Übergänge: 3,873.
+- Der Abstandsunterschied ist im Kontrollvergleich unauffällig (ca. 0,70).
+- Kein Paarübergang bleibt auf derselben Zelle. Die Kontrolle erwartet etwa
+  1,60; auch die Null ist hier kein belastbarer Befund.
+- 11 Paarübergänge gehen zu einer direkt benachbarten Zelle, Kontrollmittel
+  9,88. Keine Auffälligkeit.
+- Ein Zusammenhang zwischen der Hamming-Distanz der Farbwerte 1..7 und der
+  Manhattan-Distanz der Zellen zeigt sich ebenfalls nicht (ca. 0,35).
+
+Eine weiter entfernte Bildzelle entspricht also nicht nachweisbar mehr
+geänderten Farbbits. Diese Tests erfassen nur die konkret genannte räumliche
+Beziehung, nicht jede denkbare versteckte Koordinatenumbenennung.
+
+5. WARUM KEINE BELIEBIGE NEUE FARBORDNUNG ALS SCHLÜSSEL GILT
+ROYGBIV ist nach der Zahl direkter Vorwärtsschritte nur Rang 25 unter allen
+5040 möglichen Reihenfolgen. Die in der ersten Hälfte optimalen Reihenfolgen
+ROGBYIV und OGBYIVR erreichen dort jeweils 49 Schritte, in der zweiten Hälfte
+aber nur 36 beziehungsweise 35. Dort ist ihre Leistung im Inventarvergleich
+unauffällig. Die Optimierung liefert also keine verlässliche ganze Farbordnung.
+
+ENTSCHEIDUNG
+Die Paarstruktur ist ein sinnvoller enger Hinweis für eine nächste technische
+Prüfung. Sie sagt noch nicht, ob die Farben Nutzdaten, einen Zustand, eine
+Auswahlregel des Generators oder eine menschliche Gestaltungsgewohnheit zeigen.
+Weder eine Lösung noch die Aussichtslosigkeit des gesamten Rätsels folgt daraus.
+
+DATEIEN
+arcus_rainbow3_causal.py / arcus_rainbow3_causal_results.json:
+  Übergangstabellen, exakte Inventarkontrollen, 5040 Ordnungen, MCMC-Kontrolle.
+arcus_rainbow3_pairs.py / arcus_rainbow3_pairs_results.json:
+  Alle 105 Paaraufteilungen, Auswahlkontrolle und gezielte räumliche Prüfung.
+Python 3 und NumPy genügen; Skripte finden die Daten neben ihrer eigenen Datei.
+Die CSV wird nicht verändert. Konsolenprotokolle sind keine zusätzlichen Befunde.

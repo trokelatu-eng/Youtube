@@ -1,0 +1,289 @@
+ARCUS GRID – ARBEITSSTAND
+Stand: 1. Dezember 2026 (Europe/Berlin). Forschung für Tobi / Kai.
+
+NEUESTER STAND: SECHS TITELSTELLEN, WIEDERHOLUNGEN UND BITCOIN-SPUR
+Arcus_Sechs_Stellen_Pruefung_Runde_5.txt untersucht sechs Rasterstellungen
+und wörtliche Wiederholungszahlen. Reine Modulo-6-Taktmodelle besitzen
+konkrete Originalwidersprüche; 18.432 festgelegte signalabhängige Varianten
+passen ebenfalls nicht. Acht direkte arithmetische Wiederholungslesungen
+liefern keine vollständige ASCII-Nachricht. Reines Wiederholungs-XOR macht
+24 Titel zwangsläufig gleich null und kann allein keine 96 Zeichen unterscheiden.
+Arcus_Bitcoin_Spur_Runde_5.txt prüft Video n→Bitcoin-Blockhöhe n. Die Daten
+0–96 sind geladen, Headerhashes und Verknüpfungen nachgerechnet. Direkte
+sechsstellige Koordinaten-Base36-Höhen, 64 Hexauslesungen, 512 Bitauslesungen
+und 24 Einzelbyte-Schlüsselbedingungen liefern keine passende Entschlüsselung.
+Die genauen Grenzen jeder Aussage sind dokumentiert; allgemeine Zustands-
+und Mehrkanalverfahren bleiben offen. Es gibt keinen bestätigten Klartext.
+
+VORHERIGER STAND: VOLLAUSWERTUNG ALLER 96 VIDEOS
+Arcus_Vollauswertung_96_Videos.txt dokumentiert sechs weitere Aufnahmen.
+Alle 96 Titel und 576 Bildtripel sind geprüft. Im Ton sind 1722 Zeichen bzw.
+570 Tripel identifizierbar, teilweise mit dokumentierten Einschränkungen.
+Die sechs Schlussfarben in Video 2, 27, 54, 71, 72 und 93 bleiben in der
+unabhängigen Lesung offen; keine Transkriptkorrektur ist nachgewiesen.
+Die Rohquelle bleibt unverändert. Separate CSVs enthalten den vollständigen
+Originalabgleich sowie konkrete Differenz-/XOR-Werte mit Quellenstatus.
+Reine Umordnung plus eine feste Übersetzung scheitert bereits innerhalb
+von Video 64. Zustands- und Zwei-Kanal-Modelle bleiben allgemein offen.
+Nummern-, ASCII-, Hex- und 7117-Hypothesen sind begrenzt geprüft; kein Klartext.
+
+VORHERIGE ORIGINALKONTROLLE DER VIDEOS 20 UND 27
+Originalkontrolle_Video_20_27.txt dokumentiert Tobis zweite Aufnahme.
+Alle zwölf sichtbaren Tripel stimmen; elf Morse-Tripel sind identifizierbar,
+bei B6? bleibt die Schlussfarbe offen. Das letzte Y von Video 20 ist gekürzt,
+aber identifizierbar. Das gemessene Morse-Tempo beträgt hier ungefähr 22,850
+bzw. 22,352 ms pro Punkt. Die frühere gemeinsame 24-ms-Annahme gilt somit
+nicht; ihre bedingte Dateiende-Rechnung ist keine tatsächliche Zeitmessung.
+E3O an Position 3 ergibt in Video 1 F2B, in Video 20 B5B. Dieser neue
+Originalbeleg schließt auch sechs feste Tabellen, eine je Position, unter
+direkter Paarung ohne weiteren Zustand aus. Es gibt weiterhin keinen Klartext.
+
+VORHERIGE RUNDE 3
+Arcus_Farbpaare_und_Originalton_Runde_3.txt präzisiert die frühere
+Regenbogenbeobachtung: O/Y, G/B und I/V sind die engere statistische Spur.
+Direkte Bit-Auslesungen, konkrete Farbbefehle und Fraktionierungen sind ohne
+Klartext. Die damals motivierten Originalkontrollen von Video 20 und 27 sind
+nun erledigt; siehe oben. Inzwischen ist auch Video 3 vollständig geprüft.
+
+AKTUALISIERUNG: REGENBOGEN UND DYNAMISCHE TABELLEN
+Die neue Runde ist vollständig in Arcus_Regenbogen_und_Dynamik_Runde_2.txt
+beschrieben. WDM war lange vor 2014 verfügbar; sein Bezug zum Rätsel bleibt
+eine Hypothese. Neu geprüft wurden Farbkanäle, Regenbogenreihenfolge, konkrete
+verkettete Latin-Verfahren, Rasterbewegungen und feste Algebra modulo 7.
+Es gibt weiterhin keinen bestätigten Klartext.
+
+AKTUALISIERUNG NACH TOBIS SCREENRECORDING
+Alle sechs Bildzeichen und Morse-Tripel der Videos 1 und 7 wurden inzwischen
+unabhängig aus der Aufnahme gelesen und stimmen mit dem Transkript überein.
+Der Vergleich B4G / D5G (Video 1, Position 5) gegen B4G / A2B (Video 7,
+Position 2) ist im Original bestätigt. A3O / F5B ist in beiden Videos stabil.
+Ausführlicher Beleg: Originalkontrolle_Video_1_7.txt und recording_validation.json.
+Die Untersuchung belegt noch keinen bestimmten dynamischen Schlüssel.
+
+NAMENSSPUR UND LATEINISCHE QUADRATE
+Arcus bedeutet im Lateinischen unter anderem Bogen und Regenbogen.
+Regenbogengitter ist daher eine plausible Namensdeutung, kein belegtes
+Urheberstatement. Ein lateinisches Quadrat ist ein mathematisches Schema
+mit genau n Symbolen in n Zeilen und n Spalten, jedes pro Zeile/Spalte einmal.
+Die einfachen statischen Farb- und Zuordnungstabellen wurden geprüft und
+widersprechen den Daten, teils bereits den Originalvideos 1/7. Veränderliche
+oder anders geschlüsselte Latin-Square-Verfahren bleiben offen.
+Details: Lateinisches_Quadrat_Pruefung.txt und arcus_latin_static_results.json.
+
+ERGEBNIS
+Keine Entschlüsselung und kein verifizierter Klartext. Die vollständige
+Community-Transkription ist als unveränderte CSV und als strukturierte JSON
+gesichert. Zwei falsche Videoverlinkungen wurden anhand der Originalmetadaten
+aufgelöst. Die Beziehung zwischen Bild- und Morse-Tripeln ist am Anfang stark
+und nimmt im weiteren Verlauf ab. Die Ursache ist noch ungeklärt.
+
+QUELLEN
+Transkript:
+https://docs.google.com/spreadsheets/d/1rr3h04k42X5xZL753OSrPkbXbO3TDJiYef3QhAQHYKg/edit
+Originalkanal:
+https://www.youtube.com/channel/UCuLI-e6_R5Zg7xc3wpoe03w
+Öffentliche Frage und erste zehn Transkriptzeilen:
+https://puzzling.stackexchange.com/questions/129528/strange-unsolved-cipher-on-youtube-from-2014
+Primärbericht eines Beteiligten über frühere Lösungsversuche:
+https://www.reddit.com/r/InternetMysteries/comments/1h61cfn
+
+Der öffentliche Bericht erwähnt erfolglose Polybius- und Bildversuche,
+enthält aber kein vollständiges Versuchsprotokoll. Ein Kommentar auf Puzzling
+schlägt XOR vor; dies ist kein dokumentierter erfolgreicher Test. In den
+geprüften Quellen wurde keine bestätigte Lösung und keine bestätigte
+Belohnung, Wallet oder qualifizierende Folgeaufgabe gefunden.
+
+DATENBASIS
+96 nummerierte Tabellenzeilen / Videos, je sechs Beobachtungen, insgesamt576.
+Jede Beobachtung enthält ein sichtbares Tripel und ein Morse-Tripel.
+Koordinaten: A–F von links nach rechts, 1–6 von oben nach unten.
+Farben: R=rot, O=orange, Y=gelb, G=grün, B=blau, I=indigo, V=violett.
+Die als Full Decoded Morse String gespeicherten Zeilen stimmen durchgängig
+mit der Aneinanderreihung ihrer sechs Teiltripel überein.
+Alle Felder erfüllen das erwartete Format, mit einer markierten Unbekannten:
+Video27, Position6: sichtbar C2I; Morse B6?. Die fehlende Farbe bleibt offen.
+575 Paare sind vollständig bekannt. Für farbabhängige Byte- und globale
+Tripelmodelle wurde der unvollständige Eintrag ausgeschlossen.
+
+SHA256 der unveränderten CSV:
+2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113
+
+BESTÄTIGTE LINKKORREKTUREN
+Video000009:
+  Im Transkript: https://www.youtube.com/watch?v=ZivF2PfkLog
+  Richtiger Original-Link: https://www.youtube.com/watch?v=W0BwD4l8YAE
+Video000010:
+  Im Transkript: https://www.youtube.com/watch?v=yB--1SKhFjg
+  Richtiger Original-Link: https://www.youtube.com/watch?v=ZivF2PfkLog
+Video000011:
+  Der vorhandene Link https://www.youtube.com/watch?v=yB--1SKhFjg stimmt.
+
+Der Metadatenabgleich umfasst die Originalvideos000001–000036.
+Die Links1–8 und11–36 passen zu ihren Zeilentiteln. Die beiden Fehler9/10
+sind innerhalb dieses geprüften Bereichs die einzigen Linkabweichungen.
+Prüfgrundlage: videoId, title, channelId, author und öffentlicher Playerstatus
+aus ytInitialPlayerResponse der direkt abgerufenen Watch-Seiten.
+Die kompakte Belegdatei enthält Abrufzeit, Quell-URL und Hash der Rohseite.
+
+WICHTIG: Richtige Metadaten allein bestätigen noch keine richtige Übertragung
+der Frames oder der Tonspur. Vollständig mediengeprüft sind jetzt Videos 1/7.
+Es wurden keine Morse- oder Farbinhalte anhand der Linkkorrekturen verschoben
+oder erfunden. Die Rohquelle bleibt intakt.
+
+Ergänzende Bildkontrolle: Ein vom öffentlichen Player angebotenes Storyboard
+fürVideo1 wurde unverändert abgerufen und visuell geprüft. Die fünfte
+Farbphase zeigt Grün inSpalte4/Zeile5, unterstützt alsoD5G. Die Auflösung
+beträgt nur48×27Pixel proVorschaubild. Für die anderen gezielt kontrollierten
+Videos3,5,6,7,28 war in den vorhandenen Playerdaten kein Storyboard enthalten.
+Die spätere Screenrecording-Kontrolle bestätigt zusätzlich V7 P2 und die
+vollständigen Morsefolgen beider Videos. Der Vorschaubildbeleg bleibt eine
+ergänzende Quelle.
+
+BEFUND1: KEINE FESTE GLOBALE ERSETZUNG
+Unter575 vollständigen Paaren kommen205 verschiedene Morse-Tripel vor.
+150 davon treten mehrfach auf. Bei144 dieser150 Schlüssel gibt es mehr als
+ein sichtbares Gegenstück. Eine nachträglich optimal gewählte feste Ausgabe
+pro Morse-Schlüssel trifft nur262/575 Beobachtungen.
+
+Beispiel A3O:
+  Video1 P2, Video2 P1, Video7 P4, Video9 P1: jeweils F5B
+  Video32 P1: D5I
+  Video80 P4: A6G
+Diese Aussagen gelten für die Transkription. Eine korrekte feste globale
+Tripelsubstitution kann diese Angaben nicht gleichzeitig erzeugen.
+
+BEFUND2: DER ZUSAMMENHANG IST AM ANFANG KONZENTRIERT
+In unabhängigen Fenstern von je12Videos wurde nur dann vorhergesagt, wenn
+derselbe Morse-Schlüssel zuvor schon in diesem Fenster vorkam. Vorhersage:
+das zuletzt beobachtete sichtbare Tripel.
+
+Videos       Vorhersagbare Wiederholungen     Exakt richtig
+1–12                     20                      14
+13–24                    16                       1
+25–36                    15                       2
+37–48                     8                       0
+49–60                    16                       0
+61–72                    12                       0
+73–84                    12                       0
+85–96                    10                       0
+
+Zusätzlich wurden innerhalb jedes Fensters alle Beobachtungspaare mit
+identischem Morse-Tripel verglichen. Im ersten Fenster gibt es25 solche
+Paare:18 zeigen dasselbe sichtbare Tripel,23 dieselbe sichtbare Koordinate.
+Bei10000 zufälligen Neuverteilungen der sichtbaren Beobachtungen innerhalb
+dieses Fensters, mit unveränderten Randhäufigkeiten, waren die Mittelwerte
+0,2526 bzw0,7285. Kein Lauf erreichte den beobachteten Wert.
+
+Diese Auswertung kontrolliert die künstlich hohe Anpassungsgüte, die allein
+durch viele nur einmal auftretende Schlüssel entstehen würde. Sie belegt
+eine starke frühe Beziehung im Transkript. Die Fenster wurden explorativ
+gewählt; daraus folgt keine bestätigende Signifikanzbehauptung über einen
+bestimmten Rätselmechanismus.
+
+Es gibt keinen nachgewiesenen harten Umschaltpunkt nachVideo12. Bei Nutzung
+aller jeweils früheren Beobachtungen nimmt die Vorhersagequote schrittweise
+ab. SchonVideo5 widerspricht der exakten Ersetzung, Video7 erstmals auch
+einer festen Koordinatenzuordnung. Eine beschreibende Schnittsuche setzt
+günstige Trennungen umVideo20–22, belegt aber keinen echten Schlüsselwechsel.
+Die separat geprüften Links13–36 erklären den Rückgang nicht.
+
+BEFUND3: BEGRENZTE BYTE-/XOR-MODELLE OHNE KLARTEXT
+Getestet wurde eine gemeinsame Kodierung beider Kanäle als Zahlen0–251:
+alle6 Mischradix-Reihenfolgen für6×6×7, beide Richtungen beider Achsen,
+alle5040 Farbnummerierungen und4 Operationen: XOR, Differenz modulo256,
+Differenz modulo252, Summe modulo256. Insgesamt483840 Varianten.
+Das unbekannte B6? wurde ausgeschlossen.
+
+Strikte Maxima druckbarer ASCII-Zeichen unter allen Varianten:
+  Frühe Videos1–12: 45/72 =62,5 Prozent
+  Spätere Videos13–96: 255/503 =50,7 Prozent
+  Alle vollständigen Paare: 295/575 =51,3 Prozent
+Kein durchgehend lesbarer Text und keine erkennbare Einleitung.
+Damit ist diese genau definierte direkte Kodierung unergiebig. Andere
+Alphabete, beliebige geheime Zeichenpermutationen, zusätzliche Schlüssel
+oder mehrstufige Verfahren sind damit nicht ausgeschlossen.
+
+BEFUND4: KEIN EIGENSTÄNDIGER GEOMETRISCHER HINWEIS
+Für jede der49 Kombinationen aus Morse- und sichtbarer Farbe wurde die beste
+Rotation/Spiegelung samt toroidaler Verschiebung angepasst. Treffer149/575.
+Wurden die36 visuellen Feldnamen zufällig neu angeordnet, wobei sämtliche
+tatsächlichen Paar-Wiederholungen erhalten blieben, erreichten1000 Läufe
+im Mittel148,709 Treffer (zentraler95-Prozent-Bereich140–158).
+506/1000 waren mindestens so gut wie die echte Anordnung.
+Die echte Gittergeometrie liefert in dieser Modellfamilie keinen Vorteil.
+
+WEITERE GEPRÜFTE MODELLE
+Einfache Koordinatensummen/-differenzen modulo36 und komponentenweise
+modulo6 ergaben keinen Klartext. Ebenso ohne annähernd konsistente Zuordnung:
+laufende Vertauschungen von Ein-/Ausgangslabels, getrennte Koordinaten- und
+Farbtabelle,252er-Gesamttabelle, Vertauschungen innerhalb/zwischen Farbebenen,
+Updates jeBeobachtung oder jeVideo, Zustandsreset jeVideo oder fortlaufend,
+einfache additive/XOR-Akkumulatoren und36-Zellen-Farbgedächtnisse.
+Die sechs Positionen zyklisch zu verschieben oder umzukehren half nicht.
+Konstanter Streamversatz−60bis+60 ergab ebenfalls keine Reparatur des
+späteren Teils. Diese Tests schließen nicht alle zustandsabhängigen Chiffren
+aus. Die genaue Auswahl ist in den beigefügten Skripten dokumentiert.
+
+ORIGINALKONTROLLEN
+1. ERLEDIGT: Video1 P5 gegenVideo7 P2: Morse jeweilsB4G, sichtbarD5G bzwA2B.
+   An Tobis Aufnahme bestätigt. Liegt vor den bekannten Linkfehlern.
+2. Video3 P6 gegenVideo5 P3: MorseA6R, sichtbarD1R bzwD1I.
+   Frühester exakter Widerspruch; ausschließlich Farbe.
+3. Video1 P3 gegenVideo6 P2: MorseE3O, sichtbarF2B bzwF2G.
+4. Video11 P6 gegenVideo12 P1: MorseB3V, sichtbarB2O bzwC1R.
+5. Video28 P5 undP6: Morse zweimalC3G, sichtbarA1Y undB5I.
+   Zwei direkt benachbarte Beobachtungen im selben Originalvideo.
+6. ERLEDIGT: Video27 P6: B6 bestätigt; ein punktlanger Anfangston der letzten
+   Farbe ist vorhanden, aber nicht eindeutig. B6? bleibt erhalten.
+7. ERLEDIGT: Video1 P3 gegenVideo20 P3: MorseE3O, sichtbarF2B bzwB5B.
+   Auch die gleiche ordinale Position hat somit keine feste Direktzuordnung.
+
+AKTUELLER GESAMTSTATUS: Alle oben genannten Originalvideos sind inzwischen
+in der Vollserie enthalten. Für die abschließende Stärke der Tonbelege gilt
+recording_all_validation.json mit ihren Zeichenqualifikationen. Als besonders
+klarer interner Widerspruch ohne Schlusszeichen dient Video64 P1/P4:
+Morse A1R, sichtbar A3B bzw C5G.
+
+Die erledigte Kontrolle zeigt, dass zumindest der erste Koordinatenwiderspruch
+im Original vorliegt. Weitere Kontrollen können verbleibende Transkriptfehler
+aufdecken, entscheiden aber allein noch nicht über den Mechanismus der Chiffre.
+Einfache starre Bildbewegungen erklären A1→B5 nicht. Eine unbekannte interne
+Zuordnung kann sich dennoch auf andere Weise ändern.
+
+DATEIEN UND WIEDERHOLUNG
+arcus_source.csv: unveränderte öffentliche CSV.
+arcus_data.json: normalisierte576 Beobachtungen mit Herkunftszeilen.
+arcus_verified_link_corrections.json: geprüfte Linkkorrekturen separat.
+arcus_sourcecheck_verified.json: kompakte Originalmetadaten für1–36.
+arcus_sourcecheck_13_36_audit.json: ergänzender Soll-/Ist-Abgleich.
+arcus_sourcecheck_storyboard001.jpg: unverändertes öffentliches Vorschaubild.
+arcus_sourcecheck_storyboard001_evidence.json: Herkunft und Prüfgrenze.
+arcus_summary_verified.json: unabhängige kompakte Nachrechnung.
+Originalkontrolle_Video_1_7.txt: Ergebnis des Medienabgleichs.
+recording_validation.json: Abgleich der zwölf mediengeprüften Beobachtungen.
+recording_audio_analysis.json: Morsezeichen, Tonimpulse und Zeitgrenzen.
+recording_audio_character_timings.tsv: Zeitliste der 36 Morsezeichen.
+recording_visual_events.json: Bildzeichen und beobachtete Zeitfenster.
+recording_audio_analyze.py / recording_visual_analyze.py: Medienanalyse.
+Originalkontrolle_Video_20_27.txt: zweite Medienkontrolle und Timingkorrektur.
+recording2_validation.json: zwölf neue Bild-/Morsevergleiche mit Prüfgrenzen.
+recording2_audio_*, recording2_visual_*, recording2_signalcheck_* und
+recording2_root_timing_*: getrennte Decodierung, Bilder und Zeitprüfungen.
+arcus_parse.mjs: erzeugt die normalisierte JSON aus der CSV.
+arcus_mapping*.mjs und*.json: Zuordnung, zeitlicher Verlauf, Kontrollmodelle.
+arcus_cipher*.mjs und*.json: Statistik, Bytevarianten, Geometrie und Nullvergleich.
+
+Die mjs-Skripte benötigen eine aktuelle Node.js-Version und Standardmodule.
+Im entpackten Ordner ausführen: node arcus_parse.mjs
+Danach beispielsweise: node arcus_mapping_temporal.mjs
+Für die vollständigen Bytevarianten: node arcus_cipher_bytes.mjs
+Die Analyseskripte schreiben ihre gleichnamigen Ergebnisdateien neu.
+Die Rohquelle und die Linkkorrekturen werden nicht verändert.
+
+Die öffentlichen Video-Rohseiten und Playerantworten sind nicht beigefügt.
+Sie wurden nur für die Quellenkontrolle verwendet. Die Hauptbefunde zur
+Chiffre beruhen auf der Community-Transkription, mit unabhängig geprüften
+Originalinhalten für alle 96 Videos. Frühere Ergebnisdateien dokumentieren
+die damaligen Tests am unveränderten Transkript und sind keine rückwirkend
+vollständigen Tonbestätigungen. Aktuelle Lesungen, sechs unklare Endfarben
+und weitere Qualifikationen stehen in Arcus_Vollauswertung_96_Videos.txt.

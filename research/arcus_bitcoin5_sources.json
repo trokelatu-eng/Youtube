@@ -1,0 +1,219 @@
+{
+  "task": "Arcus Grid / Bitcoin source check, bounded follow-up to round5",
+  "as_of": "2026-11-30",
+  "main_conclusion": "2014 origin is supported by indexed original YouTube metadata. Bitcoin technology is historically compatible, but no primary connection between this puzzle and Bitcoin was found in the bounded search. Six header fields alone do not define a6x6 readout.",
+  "original_identity": {
+    "channel_id": "UCuLI-e6_R5Zg7xc3wpoe03w",
+    "indexed_handle": "@arcusgrid7117",
+    "literal_007117_name_confirmed": false,
+    "handle_at_creation_verified": false
+  },
+  "bitcoin_header_fields": [
+    {
+      "name": "version",
+      "bytes": 4,
+      "hex_digits": 8
+    },
+    {
+      "name": "previous_block_hash",
+      "bytes": 32,
+      "hex_digits": 64
+    },
+    {
+      "name": "merkle_root",
+      "bytes": 32,
+      "hex_digits": 64
+    },
+    {
+      "name": "time",
+      "bytes": 4,
+      "hex_digits": 8
+    },
+    {
+      "name": "nBits",
+      "bytes": 4,
+      "hex_digits": 8
+    },
+    {
+      "name": "nonce",
+      "bytes": 4,
+      "hex_digits": 8
+    }
+  ],
+  "derived_arithmetic": {
+    "header_bytes": 80,
+    "serialized_header_hex_characters": 160,
+    "block_hash_bytes": 32,
+    "block_hash_hex_characters": 64,
+    "header_lengths_hex": [
+      8,
+      64,
+      64,
+      8,
+      8,
+      8
+    ],
+    "coinbase_max_bytes": 100,
+    "coinbase_height_bytes_at_2014_heights": 4,
+    "other_coinbase_bytes_upper_bound": 96,
+    "six_base36_digit_max": 2176782335
+  },
+  "analysis": [
+    "Six fields provide a possible six-way selector, but field widths are unequal and no canonical second axis of six positions follows.",
+    "A6x6 coordinate grid can enumerate36symbols. That permits a custom base36 encoding but does not establish Bitcoin uses such an encoding.",
+    "Hexadecimal uses16symbols; Base36 commonly uses36symbols. Converting between them requires an explicit number representation, digit order and padding rule.",
+    "Block height is not a field in the80-byte header. Modern/2014 coinbase height prefixes must not be retroactively assumed for mainnet blocks1..96.",
+    "If a puzzle extracts from hashes, field selection, byte order, offset, nibble-versus-byte interpretation and color rule must be fixed in advance.",
+    "The96-byte coinbase remainder is a maximum for the relevant post-BIP34 heights, not evidence for96videos and not a mandatory printable message.",
+    "No original project website or creator Bitcoin announcement was identified in the bounded search. Non-findings do not prove absence."
+  ],
+  "sources": [
+    {
+      "id": "arcus_channel",
+      "url": "https://www.youtube.com/channel/UCuLI-e6_R5Zg7xc3wpoe03w",
+      "ref": "turn347814217youtube8",
+      "type": "original creator channel, indexed metadata",
+      "supports": [
+        "Channel title Arcus Grid; indexed handle @arcusgrid7117."
+      ],
+      "limits": [
+        "Live channel/about content was unavailable or empty. Handle history at creation was not verified. No Bitcoin link was found in retrieved metadata."
+      ]
+    },
+    {
+      "id": "arcus_video1",
+      "url": "https://www.youtube.com/watch?v=uObp38iudfk",
+      "ref": "turn259431244youtube5",
+      "type": "original video, indexed metadata",
+      "supports": [
+        "Arcus Grid 000001, uploader Arcus Grid, publication date 2014-05-31."
+      ],
+      "limits": [
+        "Live video fetch throttled. Date is indexed original-platform metadata, not a fresh DOM read."
+      ]
+    },
+    {
+      "id": "arcus_video88",
+      "url": "https://www.youtube.com/watch?v=kxDyH9nvAhQ",
+      "ref": "turn259431244youtube6",
+      "type": "original video, indexed metadata",
+      "supports": [
+        "Arcus Grid 000088, uploader Arcus Grid, publication date 2014-06-05."
+      ]
+    },
+    {
+      "id": "header_reference",
+      "url": "https://developer.bitcoin.org/reference/block_chain.html",
+      "ref": "turn896483235view1",
+      "type": "Bitcoin developer documentation",
+      "supports": [
+        "80-byte serialized block header; six fields in order version(4), previous block hash(32), merkle root(32), time(4), nBits(4), nonce(4).",
+        "Double SHA-256 header hashes; hashes use internal byte order in header and scalar fields little-endian.",
+        "Genesis version1 in January2009; version2 in September2012; height requirement introduced by BIP34."
+      ],
+      "limits": [
+        "Documentation contains older historical wording elsewhere. Use only the independently stable header facts and explicit historical version facts here."
+      ]
+    },
+    {
+      "id": "bip34",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0034.mediawiki",
+      "ref": "turn259431244view2",
+      "type": "Bitcoin Improvement Proposal, primary specification",
+      "supports": [
+        "BIP34 assigned2012-07-06; requires block height as first item in coinbase scriptSig for new version2 blocks.",
+        "Genesis has height0. Last version1 block was227835, timestamp2013-03-24 15:49:13GMT."
+      ],
+      "limits": [
+        "Current text includes later clarifications; not an untouched2014 document. Historical implementation separately verified from v0.9.0.",
+        "Do not project BIP34 height parsing onto historical blocks1..96."
+      ]
+    },
+    {
+      "id": "transactions_reference",
+      "url": "https://developer.bitcoin.org/reference/transactions.html#coinbase-input-the-input-of-the-first-transaction-in-a-block",
+      "ref": "turn616472526view2",
+      "type": "Bitcoin developer documentation",
+      "supports": [
+        "Coinbase script is at most100bytes; miners commonly place extra nonce data there.",
+        "For heights applicable in2014, height prefix consumes4 script bytes, leaving at most96bytes for other data.",
+        "Legacy P2PKH/P2SH address encoding uses Base58Check, not Base36."
+      ],
+      "limits": [
+        "The96-byte remainder is an inferred upper bound from100minus4, not a fixed message length.",
+        "Avoid using obsolete future-height limit wording in this page; BIP34 itself is more precise about signed script numbers."
+      ]
+    },
+    {
+      "id": "mining_reference",
+      "url": "https://developer.bitcoin.org/devguide/mining.html",
+      "ref": "turn347814217view0",
+      "type": "Bitcoin developer documentation",
+      "supports": [
+        "Changing coinbase extraNonce changes transaction hash and hence merkle root/header.",
+        "Header nonce is4bytes and distinct from coinbase extraNonce."
+      ]
+    },
+    {
+      "id": "release_090",
+      "url": "https://bitcoin.org/en/release/v0.9.0",
+      "ref": "turn616472526search0",
+      "type": "official historical release announcement",
+      "supports": [
+        "Bitcoin Core0.9.0 was released on19March2014."
+      ]
+    },
+    {
+      "id": "arcus_bitcoin5_sources.core_v0_9_0.h",
+      "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/v0.9.0/src/core.h",
+      "web_ref": null,
+      "type": "primary2014 tagged implementation source",
+      "access": "Direct HTTPS download succeeded; web-search fetch was unavailable.",
+      "local_file": "arcus_bitcoin5_sources.core_v0_9_0.h",
+      "sha256": "1ee0565c0d5ff8178e470e4b73bb16383b1d7e2f2a2a7f44fa82a92f30e13265",
+      "bytes": 12612,
+      "supports": [
+        "Historical CBlockHeader declares and serializes the same6 fields. CURRENT_VERSION=2."
+      ]
+    },
+    {
+      "id": "arcus_bitcoin5_sources.miner_v0_9_0.cpp",
+      "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/v0.9.0/src/miner.cpp",
+      "web_ref": null,
+      "type": "primary2014 tagged implementation source",
+      "access": "Direct HTTPS download succeeded; web-search fetch was unavailable.",
+      "local_file": "arcus_bitcoin5_sources.miner_v0_9_0.cpp",
+      "sha256": "935a3cb9db41e38aeaedac22d7bbd706fb40a37130f9e49fa8970c9f49954360",
+      "bytes": 23850,
+      "supports": [
+        "Historical IncrementExtraNonce puts nHeight, extraNonce and COINBASE_FLAGS in coinbase scriptSig, asserts size<=100, then rebuilds merkle root."
+      ]
+    }
+  ],
+  "search_scope": {
+    "engines": [
+      "system1",
+      "system2"
+    ],
+    "queries_included": [
+      "\"Arcus Grid\" \"007117\"",
+      "\"Arcus Grid\" Bitcoin",
+      "\"Arcus Grid\" puzzle007117youtube2014",
+      "\"Arcus Grid\" \"7117\"",
+      "\"Arcus Grid\" \"website\"",
+      "\"arcusgrid7117\" bitcoin",
+      "\"Arcus Grid\" \"BTC\"",
+      "\"Arcus Grid\" \"2014\" website bitcoin"
+    ],
+    "excluded_as_unrelated": [
+      "Contemporary Arcus trading/grid-bot platforms",
+      "Unrelated funded Bitcoin wallet puzzles"
+    ],
+    "no_wallet_or_general_treasure_search": true
+  },
+  "limitations": [
+    "Index metadata was used for YouTube dates/handle because live fetches were throttled or sparse.",
+    "No claim that all possible Bitcoin-related interpretations are excluded.",
+    "No fitted decoder or blockchain data analysis was performed by this source-check subtask."
+  ]
+}

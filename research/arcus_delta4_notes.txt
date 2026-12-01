@@ -1,0 +1,179 @@
+ARCUS GRID – DIFFERENZEN UND XOR FÜR ALLE 576 PAARE
+30. November 2026. Forschung für Tobi / Kai.
+
+ERGEBNIS
+Die verlangte Rechnung ist vollständig ausgeführt: Alle 576 Bild-/Morsepaare
+stehen in Arcus_Differenz_XOR_576_Paare.csv. Die Hauptspalten benutzen die
+abschließend akzeptierten Originaltonwerte. Bei sechs nicht sicher bestimmten
+Schlussfarben bleiben die davon abhängigen Zahlen- und Schlüsselfelder leer.
+Die unveränderten Transkriptwerte sind in getrennten Spalten mitgeführt.
+
+Aus jedem bekannten Paar lassen sich eine Differenz und ein XOR-Wert exakt
+berechnen. Das ist jedoch zunächst eine Identität: Der errechnete Wert wurde
+aus beiden bereits bekannten Seiten gewonnen. Eine unabhängig vorhersagende
+Regel für diese Werte ist damit nicht gefunden.
+
+Die konkret geprüften einfachen Regeln scheitern: kein global konstanter
+Wert, keine Konstante je Position, keine Konstante je Video und keine Periode
+von 1 bis 288 im vollständigen 576er-Ereignisraster. Das gilt für die signierte
+Differenz, Differenz modulo 252, Differenz modulo 256 und 8-Bit-XOR. Für jede
+Periodenverwerfung gibt es einen gespeicherten Widerspruch aus zwei gewöhnlich
+als identified eingestuften Originaltripeln, ohne Zusatzannahme über ein
+Schlussfragment. Unbekannte Farben sind daher nicht die Ursache des Ausschlusses.
+
+1. DATEN UND SICHERHEIT DER ZEICHEN
+Primäre Tonquelle: recording_all_audio_analysis.json.
+Bildquelle: recording_all_visual_title_alignment_independent.json.
+Rohtranskript: arcus_data.json / arcus_source.csv, unverändert.
+
+96 vollständige Wiedergaben liefern 576 ordinale Bild-/Morsepaare. Der
+zusätzliche kurze Anlauf von Video 59 wird nicht als weiteres Video gezählt.
+Der finale Tonbericht akzeptiert 570 vollständige Tripel. Bei Video 2, 27,
+54, 71, 72 und 93 ist jeweils die letzte Farbe offen. In der ursprünglichen
+Tabelle ist nur Video 27 offen; sie enthält daher 575 numerisch auswertbare
+Tripel. Die beiden Datenstände werden in dieser Auswertung ausdrücklich getrennt.
+
+Die CSV enthält für jeden Morsebuchstaben den Status aus dem Tonbericht.
+identified heißt nicht pauschal, dass jeder letzte Ton vollständig empfangen
+wurde. Zusätzliche Kennzeichnungen für identifizierbare Fragmente, vollständige
+Formen unter einer Abbruchannahme und einen Fall mit Timingverzerrung werden
+unverändert mitgeführt. 557 Tripel haben bei allen drei Zeichen ausschließlich
+den gewöhnlichen Status identified; sechs weitere enthalten identifizierbare
+Fragmente. Die Rechnungen mit allen 570 akzeptierten Tripeln behalten die
+weiteren Qualifikationen sichtbar.
+
+Unbekannte ganze Tripelzahlen bleiben leer. Die bekannten Koordinatendifferenzen
+können trotzdem berechnet werden, da nur die Farbe fehlt. Keine fehlende Farbe
+wird aus einem Wunschschlüssel rekonstruiert, und keine Zeile wird aus der
+laufenden Ereignisfolge entfernt.
+
+2. EINE EINDEUTIGE NUMMERIERUNG
+Es wird für diese Rechnung ausdrücklich folgende Konvention festgelegt:
+  Spalte A..F = 0..5.
+  Zeile 1..6; in der Formel wird Zeile minus 1 verwendet.
+  Farbe ROYGBIV = 0..6.
+
+  z = 7 * (6 * (Zeile - 1) + Spaltenindex) + Farbindex.
+
+Damit erhält jedes der 6*6*7 = 252 Tripel genau eine Zahl aus 0..251.
+Die Rasterzellen werden zeilenweise nummeriert. Diese Konvention ist eindeutig
+und reproduzierbar, aber nicht als Nummerierung des Rätselerstellers belegt.
+Eine andere Reihenfolge kann insbesondere XOR-Werte verändern. Hier wird
+während der gesamten Rechnung dieselbe Konvention beibehalten.
+
+3. DIE ABGELEITETEN FORMELN
+M bezeichne die Zahl des Morsetripels, V die Zahl des sichtbaren Tripels.
+
+  Delta = V - M.
+  D252 = (V - M) modulo 252.
+  D256 = (V - M) modulo 256.
+  K = M XOR V.
+
+Daraus folgen unmittelbar:
+  V = M + Delta.
+  V = (M + D252) modulo 252.
+  V = (M + D256) modulo 256.
+  V = M XOR K.
+
+Die gewöhnliche Differenz lässt sich auch direkt in die Komponenten zerlegen:
+  Delta = 42*(Zeile_V - Zeile_M)
+        + 7*(Spalte_V - Spalte_M)
+        + (Farbe_V - Farbe_M).
+
+Hier sind die drei Differenzen zunächst gewöhnliche, vorzeichenbehaftete
+Differenzen. Die in der CSV zusätzlich angegebenen komponentenweisen Reste
+modulo 6 bzw. 7 sind eigene Angaben. Man darf diese Reste nicht ohne Prüfung
+der Überträge in die Formel für die gewöhnliche skalare Differenz einsetzen.
+
+XOR verknüpft die acht Binärstellen einzeln. Für jede Stelle gilt
+k_j = m_j XOR v_j. Der Gesamtwert K liegt zwischen 0 und 255. Dass K für
+jedes Paar existiert, ist noch kein Beleg, dass der Urheber XOR benutzt hat:
+Diese Identität lässt sich für beliebige zwei Bytewerte aufschreiben.
+
+4. KONKRETE ORIGINALBEISPIELE
+Video 1, Position 3:
+  Morse E3O -> M = 7*(6*2+4)+1 = 113.
+  Bild F2B  -> V = 7*(6*1+5)+4 = 81.
+  Delta = -32; D252 = 220; D256 = 224; XOR = 32.
+  In Binärschreibweise: 01110001 XOR 01010001 = 00100000.
+  Komponenten: 42*(-1) + 7*(1) + 3 = -32.
+
+Video 20, Position 3:
+  Dasselbe Morse E3O -> M = 113.
+  Bild B5B -> V = 7*(6*4+1)+4 = 179.
+  Delta = 66; D252 = 66; D256 = 66; XOR = 194.
+
+Schon derselbe Eingang an derselben Position erfordert somit unterschiedliche
+Werte. Ein globaler Schlüssel oder ein Schlüssel allein für Position 3 kann
+diese beiden Paare nicht erklären. Der einzelne XOR-Wert 32 aus dem ersten
+Beispiel ist kein Nachweis eines ASCII-Leerzeichens oder einer Nachricht.
+
+Noch stärker ist der Vergleich innerhalb von Video 64:
+  Position 1: Morse A1R = 0, Bild A3B = 88; Delta und XOR jeweils 88.
+  Position 4: Morse A1R = 0, Bild C5G = 185; Delta und XOR jeweils 185.
+
+Beide Beobachtungen liegen vor der Schlussposition und sind gewöhnlich als
+identified eingestuft. Ein für dieses ganze Video konstanter Differenz- oder
+XOR-Schlüssel scheitert damit ebenfalls. Das gilt auch für eine direkte feste
+Schlüsselfunktion allein aus Morsetripel und Videonummer, ohne weiteren Zustand.
+
+5. VOLLSTÄNDIGE KONSTANZ- UND PERIODENPRÜFUNG
+Für jede der vier skalaren Darstellungen wurden geprüft:
+  ein gemeinsamer Wert für alle bekannten Paare;
+  je ein fester Wert für jede der sechs Ereignispositionen;
+  je ein fester Wert für jedes der 96 Videos;
+  eine periodische Folge K_i = K_(i+p) mit p von 1 bis 288.
+
+Der Ereignisindex i läuft über alle 576 Positionen. Bei unbekannten Werten
+bleibt die Position erhalten; nur die betreffende Gleichheitsbedingung kann
+nicht geprüft werden. Der Vergleich benutzt sämtliche bekannten Werte mit
+gleichem Indexrest modulo p. Ein Widerspruch zwischen zwei solchen Werten
+verwirft die jeweilige Periode unabhängig von allen unbekannten Werten.
+
+Primäre 570 akzeptierte Originalpaare:
+Darstellung       Verschiedene Werte   Konstante Positionsgruppen / Videogruppen
+Delta signiert          284                         0/6 und 0/96
+Delta modulo 252        211                         0/6 und 0/96
+Delta modulo 256        221                         0/6 und 0/96
+XOR                     222                         0/6 und 0/96
+
+Bei jeder der vier Darstellungen scheitern sämtliche 288 geprüften Perioden.
+Jede einzelne Verwerfung hat im Ergebnis-JSON einen konkreten Zeugen aus zwei
+gewöhnlich identifizierten Originaltripeln. Die Entscheidung benötigt weder
+die sechs unbekannten Farben noch die zusätzlich qualifizierten Endzeichen.
+
+Als separat beschriftete Kontrolle wurde die gleiche Rechnung auf den
+575 vollständigen ursprünglichen Transkriptpaaren ausgeführt. Auch dort gibt
+es keine konstante Positions-/Videogruppe und keine passende Periode 1..288.
+Die Anzahl verschiedener Werte beträgt dort 287, 212, 222 und 223. Dieser
+Vergleich ändert die Rohquelle nicht und stellt die fünf zusätzlich offen
+gebliebenen Originalfarben nicht nachträglich als bestätigt dar.
+
+GRENZEN
+Diese endlichen Prüfungen schließen keinen beliebigen Algorithmus aus.
+Eine längere oder nichtperiodische Schlüsselentwicklung, zusätzliche Zustände,
+andere Rollen von Bild und Morse, eine andere Paarung oder eine andere
+Nummerierung liegen außerhalb dieses konkreten Tests. Die Rechnung ist auch
+keine statistische Behauptung, dass die Werte zufällig oder unlösbar seien.
+
+Frühere Rechnungen mit 483840 ausdrücklich definierten Mischradix-/Farb-/
+Achs-/Operationsvarianten sind bereits in arcus_cipher_bytes.mjs und
+arcus_cipher_bytes.json dokumentiert und lieferten keinen durchgehend lesbaren
+ASCII-Text. Diese Suche wurde hier nicht wiederholt. Der neue Beitrag ist die
+vollständige, klar nummerierte Paartabelle mit aktuellen Originalqualifikationen
+und die nachvollziehbare Prüfung einfacher Schlüsselfolgen.
+
+DATEIEN UND WIEDERHOLUNG
+Arcus_Differenz_XOR_576_Paare.csv: sämtliche Zeilen, Haupt- und Transkriptwerte,
+  Koordinatendifferenzen, XOR als Zahl und acht Binärstellen sowie Zeichenstatus.
+arcus_delta4_analysis.py: reproduzierbare Rechnung, Python-Standardbibliothek.
+arcus_delta4_results.json: alle Zeilen, Definitionen, Beispiele und vollständige
+  Konstanz-/Periodenprüfungen samt Gegenbelegen.
+arcus_delta4_notes.txt: dieser Bericht.
+
+Aufruf: python3 arcus_delta4_analysis.py
+Benötigt die unveränderte arcus_data.json sowie die beiden oben genannten
+finalen Bild-/Tondateien im gleichen Ordner. Der Lauf erzeugt CSV und JSON neu.
+
+CSV-SHA256 der ursprünglichen Quelle:
+2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113

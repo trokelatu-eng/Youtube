@@ -1,0 +1,267 @@
+{
+  "source_filename": "ScreenRecording_11-30-2026 22-00-17_1.mp4",
+  "source_sha256": "82bd4d5c4183b258acd4f829ba20a62a94414a58efbbdf5b397c04983eea2cd1",
+  "sample_rate_hz": 44100,
+  "duration_s": 25.84018140589569,
+  "method": "Independent re-extraction of stereo PCM; raw 1ms RMS; least-squares sine sweep850..1150Hz in predeclared terminal/quiet/reference windows. No Morse transcript consulted.",
+  "window_metrics": {
+    "first_last_fragment": {
+      "window_s": [
+        9.445,
+        9.48
+      ],
+      "rms": 0.36774871425084266,
+      "peak_abs": 0.5705785348000628,
+      "stereo_correlation": 1.0,
+      "best_sine_frequency_hz": 999.0,
+      "sine_amplitude": 0.5190308595012054,
+      "fraction_energy_explained_by_sine": 0.9963857231164294
+    },
+    "first_prior_dash": {
+      "window_s": [
+        9.355,
+        9.416
+      ],
+      "rms": 0.32850708659130534,
+      "peak_abs": 0.5259825064092667,
+      "stereo_correlation": 1.0,
+      "best_sine_frequency_hz": 1003.0,
+      "sine_amplitude": 0.4324942344641536,
+      "fraction_energy_explained_by_sine": 0.8646333759371704
+    },
+    "first_prior_dot": {
+      "window_s": [
+        9.309,
+        9.326
+      ],
+      "rms": 0.3528851594967288,
+      "peak_abs": 0.5682255052104592,
+      "stereo_correlation": 0.9999999999999999,
+      "best_sine_frequency_hz": 999.0,
+      "sine_amplitude": 0.49519240430076084,
+      "fraction_energy_explained_by_sine": 0.9840180295019226
+    },
+    "first_after_silence": {
+      "window_s": [
+        9.51,
+        9.545
+      ],
+      "rms": 2.1504185519986436e-07,
+      "peak_abs": 1.0073779107474117e-06,
+      "stereo_correlation": 1.0,
+      "best_sine_frequency_hz": 1150.0,
+      "sine_amplitude": 2.248362262614806e-08,
+      "fraction_energy_explained_by_sine": 0.005471297236881445
+    },
+    "second_last_fragment": {
+      "window_s": [
+        21.213,
+        21.222
+      ],
+      "rms": 0.2746625601832928,
+      "peak_abs": 0.4395159072981196,
+      "stereo_correlation": 0.9999999999961706,
+      "best_sine_frequency_hz": 995.0,
+      "sine_amplitude": 0.385301695133797,
+      "fraction_energy_explained_by_sine": 0.9870326143584959
+    },
+    "second_prior_dot": {
+      "window_s": [
+        21.115,
+        21.133
+      ],
+      "rms": 0.2672315906030847,
+      "peak_abs": 0.43880814842185384,
+      "stereo_correlation": 1.0,
+      "best_sine_frequency_hz": 1002.0,
+      "sine_amplitude": 0.3766983864321817,
+      "fraction_energy_explained_by_sine": 0.9913669129638789
+    },
+    "second_before_silence": {
+      "window_s": [
+        21.178,
+        21.198
+      ],
+      "rms": 0.004025747739286232,
+      "peak_abs": 0.029425160653244804,
+      "stereo_correlation": 1.0,
+      "best_sine_frequency_hz": 1006.0,
+      "sine_amplitude": 0.0034305363783281155,
+      "fraction_energy_explained_by_sine": 0.3646510827114843
+    },
+    "second_after_silence": {
+      "window_s": [
+        21.245,
+        21.265
+      ],
+      "rms": 0.00017882880560599605,
+      "peak_abs": 0.0005791556275562161,
+      "stereo_correlation": 0.9992533786827498,
+      "best_sine_frequency_hz": 1075.0,
+      "sine_amplitude": 0.00010973789934555569,
+      "fraction_energy_explained_by_sine": 0.18828179821301572
+    }
+  },
+  "raw_rms_boundary_sweep": {
+    "first": [
+      {
+        "fraction_of_reference_rms": 0.1,
+        "spans": [
+          {
+            "start_s": 9.43984126984127,
+            "end_s": 9.482834467120181,
+            "duration_ms": 42.9931972789106
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.2,
+        "spans": [
+          {
+            "start_s": 9.440702947845805,
+            "end_s": 9.48281179138322,
+            "duration_ms": 42.10884353741484
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.3,
+        "spans": [
+          {
+            "start_s": 9.441292517006802,
+            "end_s": 9.482766439909296,
+            "duration_ms": 41.473922902493854
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.4,
+        "spans": [
+          {
+            "start_s": 9.44204081632653,
+            "end_s": 9.482743764172335,
+            "duration_ms": 40.70294784580497
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.5,
+        "spans": [
+          {
+            "start_s": 9.442562358276644,
+            "end_s": 9.482698412698413,
+            "duration_ms": 40.13605442176882
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.6,
+        "spans": [
+          {
+            "start_s": 9.44310657596372,
+            "end_s": 9.48265306122449,
+            "duration_ms": 39.54648526076987
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.7,
+        "spans": [
+          {
+            "start_s": 9.443628117913832,
+            "end_s": 9.482607709750567,
+            "duration_ms": 38.979591836735494
+          }
+        ]
+      }
+    ],
+    "second": [
+      {
+        "fraction_of_reference_rms": 0.1,
+        "spans": [
+          {
+            "start_s": 21.19827664399093,
+            "end_s": 21.226757369614514,
+            "duration_ms": 28.48072562358439
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.2,
+        "spans": [
+          {
+            "start_s": 21.199297052154193,
+            "end_s": 21.225873015873017,
+            "duration_ms": 26.575963718823203
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.3,
+        "spans": [
+          {
+            "start_s": 21.19997732426304,
+            "end_s": 21.22528344671202,
+            "duration_ms": 25.306122448981228
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.4,
+        "spans": [
+          {
+            "start_s": 21.200884353741497,
+            "end_s": 21.224761904761905,
+            "duration_ms": 23.87755102040856
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.5,
+        "spans": [
+          {
+            "start_s": 21.201814058956916,
+            "end_s": 21.22421768707483,
+            "duration_ms": 22.403628117913854
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.6,
+        "spans": [
+          {
+            "start_s": 21.202902494331067,
+            "end_s": 21.206394557823128,
+            "duration_ms": 3.4920634920609928
+          },
+          {
+            "start_s": 21.21049886621315,
+            "end_s": 21.223718820861677,
+            "duration_ms": 13.219954648526766
+          }
+        ]
+      },
+      {
+        "fraction_of_reference_rms": 0.7,
+        "spans": [
+          {
+            "start_s": 21.21172335600907,
+            "end_s": 21.223219954648528,
+            "duration_ms": 11.49659863945729
+          }
+        ]
+      }
+    ]
+  },
+  "first_terminal_onset_intervals_ms": [
+    92.62999999999977,
+    45.34999999999911,
+    91.22999999999948
+  ],
+  "first_intervals_divided_by_4_2_4_ms": [
+    23.157499999999942,
+    22.674999999999557,
+    22.80749999999987
+  ],
+  "limits": "A terminal fragment can be a genuine carrier while its intended full dot/dash duration remains unknown. End of tone is not identical to screen/video end; source-vs-recording truncation is not identified by waveform alone."
+}

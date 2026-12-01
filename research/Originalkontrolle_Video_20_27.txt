@@ -1,0 +1,179 @@
+ARCUS GRID – ORIGINALKONTROLLE DER VIDEOS 20 UND 27
+Stand: 30. November 2026. Untersuchung für Tobi / Kai.
+
+ERGEBNIS
+Die neue Aufnahme bestätigt alle zwölf sichtbaren Tripel und elf identifizierbare
+Morse-Tripel der beiden Videos. Beim zwölften Morse-Tripel ist B6 sicher lesbar,
+die abschließende Farbe bleibt unbekannt. Das letzte Y von Video 20 ist trotz
+eines verkürzten letzten Strichs identifizierbar. Insgesamt sind 34 Morsezeichen
+vollständig erhalten, ein weiteres Zeichen ist begründet erschließbar und ein
+Zeichen bleibt offen. Die ursprüngliche CSV wird nicht verändert.
+
+Eine wesentliche Korrektur betrifft die Zeitrechnung: Die Morse-Punkteinheit
+beträgt hier ungefähr 22,850 ms bzw. 22,352 ms. Die aus den Videos 1 und 7
+gemessenen ungefähr 24 ms gelten somit nicht für diese beiden Aufnahmen.
+Die vorige, ausdrücklich bedingte Rechnung mit einem einheitlichen Tempo
+darf deshalb nicht als tatsächliche Zeitlage der Schlusszeichen gelesen werden.
+
+Das Rätsel ist damit weiterhin nicht entschlüsselt. Ein weiterer Widerspruch
+gegen eine direkte feste Zuordnung ist jetzt an den Originalaufnahmen belegt:
+Auch an derselben Position kann dasselbe Morse-Tripel zwei verschiedene
+sichtbare Tripel begleiten. Sechs feste Tabellen, eine für jede Position,
+reichen unter dieser direkten Paarungsannahme nicht aus.
+
+1. QUELLE UND VORGEHEN
+Tobis Upload: ScreenRecording_11-30-2026 22-00-17_1.mp4
+SHA256: 82bd4d5c4183b258acd4f829ba20a62a94414a58efbbdf5b397c04983eea2cd1
+Dauer: 25,866667 s; Bild 512 x 1112; Ton AAC, 44,1 kHz, Stereo.
+Titel und vor dem Öffnen sichtbare URLs identifizieren:
+  Arcus Grid 000020: https://www.youtube.com/watch?v=UVgW5974jBY
+  Arcus Grid 000027: https://www.youtube.com/watch?v=yvtegOHRQUY
+In der Aufnahme ist jeweils eine Wiedergabe zu sehen.
+
+Bild und Ton wurden getrennt ausgelesen. Die ursprünglichen unabhängigen
+Ergebnisse wurden vor dem Abgleich mit der Community-Tabelle gespeichert.
+Die Tonanalyse verglich Zeichenformen zunächst auch gegen das allgemeine
+Alphabet A–Z und die Ziffern 0–9. Die akzeptierten bekannten Zeichen stimmen
+mit dem zusätzlich geprüften eingeschränkten Positionsalphabet überein.
+Automatische Gleichstände beim letzten Ton wurden nicht als Decodierung
+übernommen. Die gespeicherten Schlussfolgerungen behalten ausdrücklich B6?.
+
+Die Bilder wurden über das jeweils farbige Feld gelesen und an zwölf
+Rasterausschnitten manuell kontrolliert. Unterschiedliche Schwellen und
+Abtastfelder ergeben dieselbe Folge. Dunkle Playerüberlagerungen wurden
+über die relativen Farbkanäle berücksichtigt. Belege: recording2_visual_*.
+
+2. BEOBACHTETE FOLGEN
+Position       Video 20: Bild / Morse        Video 27: Bild / Morse
+1              A6I / F6Y                   A1O / F1Y
+2              C6I / C2Y                   E4G / C2B
+3              B5B / E3O                   C6Y / E2Y
+4              A6Y / C5V                   B6V / C4V
+5              D4Y / A3Y                   E4V / C2Y
+6              F3B / D3Y*                  C2I / B6?
+
+* Das letzte Y ist identifizierbar, sein letzter Strich jedoch verkürzt.
+? Ein echter kurzer Anfangston ist vorhanden; die Farbe ist nicht bestimmbar.
+
+Alle bekannten Werte stimmen mit arcus_source.csv / arcus_data.json überein.
+Bildposition und Morsegruppe werden hier nach ihrer Reihenfolge innerhalb
+des Videos gepaart. Das ist noch kein Beweis, dass diese direkte Paarung
+die vom Urheber beabsichtigte kryptographische Beziehung ausdrückt.
+
+3. MORSE-TEMPO: DIE FRÜHERE ANNAHME IST ZU KORRIGIEREN
+Video          Gemessene Punkteinheit
+1              ungefähr 24,003 ms, frühere Aufnahme
+7              ungefähr 24,004 ms, frühere Aufnahme
+20             ungefähr 22,850 ms, neue Aufnahme
+27             ungefähr 22,352 ms, neue Aufnahme
+
+Für Video 20 und 27 liegen die mittleren quadratischen Restfehler der
+Zeichenanfänge bei 0,608 und 0,681 ms. Bei erzwungenen 24 ms steigen sie auf
+86,844 bzw. 132,524 ms. Unabhängige Anpassungen an die Wellenformen und eine
+weitere Prüfung des Zeitrasters ohne Decodierung stützen die kürzeren Einheiten.
+Sieben sinnvolle Segmentierungsschwellen ändern diese Einheiten nur geringfügig.
+
+Die getrennt angepassten Pausen betragen ungefähr 3,002 / 6,992 Einheiten
+für Video 20 und 2,998 / 6,971 für Video 27: gewöhnliche Zeichen-/Gruppenpausen
+von ungefähr 3 / 7 Einheiten passen weiterhin. Es gibt aus diesen Messungen
+keinen belastbaren Hinweis auf eine zusätzliche Nachricht in den Pausen.
+
+Die inneren sichtbaren Farbphasen wechseln weiterhin ungefähr jede Sekunde.
+Eine Einstellung der Wiedergabegeschwindigkeit ist nicht sichtbar. Der erste
+Farbzustand kann bereits als Vorschaubild erscheinen, der letzte als Standbild
+fortbestehen. Ihre Sichtbarkeitsgrenzen sind daher keine genauen Ton- oder
+Mediengrenzen. Aus dem unterschiedlichen Audiotempo lässt sich weder eine
+Geschwindigkeitsänderung durch Tobi noch ein bestimmtes Erzeugungsverfahren
+des Urhebers ableiten. Quelle, Wiedergabe und Aufnahme sind hier nicht trennbar.
+
+Die frühere Datei arcus_state3_morse_duration_audit_results.json bleibt als
+Dokumentation einer BEDINGTEN 24-ms-Rechnung erhalten. Ihre Aussage, dass die
+letzte Farbe von Video 27 erst nach dem Dateiende beginnen würde, gilt nur
+unter jener inzwischen widerlegten gemeinsamen Tempoannahme. Tatsächlich
+enthält die neue Aufnahme den Anfang dieses letzten Zeichens.
+
+4. DIE BEIDEN SCHLUSSZEICHEN
+Video 20:
+Das letzte Y besteht normalerweise aus -.--. In der Aufnahme sind die ersten
+drei Elemente und der Beginn des vierten vorhanden. Das Präfix -.- ist unter
+ROYGBIV eindeutig Y zugeordnet. Der vierte Ton ist mit ungefähr 40–43 ms
+länger als ein Punkt, aber kürzer als ein regulärer Strich von etwa 68,6 ms.
+Er endet bei ungefähr 9,483 s der Bildschirmaufnahme. Die genaue gemessene
+Breite hängt von der lokalen Pegelschwelle ab; der Abbruch ist robust.
+Auch der uneingeschränkte Buchstabenvergleich bevorzugt Y. Wir übernehmen
+daher D3Y als identifizierbar und kennzeichnen das letzte Zeichen als gekürzt.
+
+Video 27:
+Nach B6 ist im Bereich ungefähr 21,198–21,227 s ein echter Trägerton um 1 kHz
+vorhanden. Sein kräftiger Kern ist ungefähr 22 ms lang und damit punktlang.
+Eine hohe globale Pegelschwelle erfasst lediglich den lauteren späteren Teil;
+der scheinbare frühere Befund von nur etwa 10 ms ist deshalb nicht maßgeblich.
+
+Ein vollständiger erster Punkt wäre mit I, R und V vereinbar. Ein nach kurzer
+Zeit abgeschnittener erster Strich lässt sich jedoch ebenfalls nicht sicher
+ausschließen. Ein Punkt allein wäre zudem kein vollständiger Farbcode aus
+ROYGBIV. Es gibt deshalb keine belastbare Ergänzung und keine sichere
+Einschränkung auf genau diese drei Farben. B6? bleibt unverändert.
+
+Die gesamte Bildschirmaufnahme läuft nach diesen Endtönen noch weiter.
+Damit ist der Abbruch der hochgeladenen Datei selbst nicht die Erklärung.
+Ob die Begrenzung schon im Originalvideo oder erst in Wiedergabe/Verarbeitung
+entstand, lässt sich an dieser Aufnahme nicht entscheiden. Auch die grobe
+Sechs-Sekunden-Clipdauer legt ohne belegte Erzeugungsregel keine Farbe fest.
+
+5. NEUER ORIGINALBELEG GEGEN SECHS FESTE POSITIONSTABELLEN
+Video 1, Position 3:  Morse E3O, sichtbar F2B.
+Video 20, Position 3: Morse E3O, sichtbar B5B.
+
+Beide Beobachtungen sind jetzt an Tobis Aufnahmen geprüft. Nimmt man an,
+dass an Position 3 eine feste Funktion allein das Morse-Tripel in das
+sichtbare Tripel übersetzt, müsste E3O in beiden Fällen dieselbe Ausgabe
+ergeben. Das tut es nicht. Somit scheitert auch die Erweiterung einer einzigen
+festen Tabelle auf sechs feste Tabellen für die sechs ordinalen Positionen.
+
+Nicht ausgeschlossen sind weitere Zustände, wechselnde Schlüssel, eine
+andere zeitliche Zuordnung oder grundsätzlich andere Rollen von Bild und Ton.
+Der Gegenbeleg weist keinen bestimmten dynamischen Mechanismus nach.
+Er ist formal in recording2_validation.json dokumentiert und wird durch
+recording2_validation_build.py aus den beiden Medienkontrollen erzeugt.
+
+6. BEDEUTUNG FÜR DIE WEITERE SUCHE
+Der Abgleich beseitigt zwei konkrete Unsicherheiten: Die 24-ms-Annahme wird
+korrigiert, und die bekannten Transkriptzeichen dieser Videos sind bestätigt.
+Die fehlende Farbe ist aus dem erhaltenen Schlussfragment nicht rekonstruierbar.
+Die bisherigen Negativtests bleiben für ihre jeweils definierten Modelle gültig.
+Insbesondere erklärt eine fragliche Schlussfarbe nicht die Widersprüche schon
+an anderen Positionen oder den früher geprüften Verlauf der Zuordnungen.
+
+Die statistische Spur der Farbpaare O/Y, G/B und I/V aus Runde 3 wird durch diese
+Tonkontrolle weder bewiesen noch widerlegt. Die Untersuchung liefert keine
+Entschlüsselung, kein Passwort und keine Aussage über einen möglichen Gewinn.
+Sinnvolle weitere Tests müssen konkrete, vorab festgelegte Regeln gegen die
+bekannten Daten prüfen; beliebige zusätzliche Tabellen wären kein Lösungsbeleg.
+
+7. DATEIEN UND WIEDERHOLBARKEIT
+recording2_validation.json: kompakter Medienabgleich mit Gegenbeispiel.
+recording2_audio_analysis.json: akzeptierte Zeichen, Zeitfits und Grenzen.
+recording2_audio_template_independent.json: vor dem Tabellenabgleich gespeicherte
+  Kandidaten; maßgeblich sind independent_conclusions / independent_text,
+  nicht zufällig zuerst sortierte Kandidaten bei Gleichständen.
+recording2_audio_character_timings.tsv: alle 36 Zeichenregionen samt Status.
+recording2_audio_pulse_timings.tsv: modellgestützt isolierte Pulse/Fragmente;
+  keine rein schwellenwertbasierte unabhängige Pulszählung.
+recording2_audio_waveform.png: Tonhüllkurve und angepasste Morseformen.
+recording2_signalcheck_*: unabhängige lokale Prüfung beider Schlussfragmente.
+recording2_root_timing_*: unabhängige Zeitrasterprüfung ohne Textdecodierung;
+  globale Pulszahlen und -breiten sind nur Diagnostik, keine Decodierung.
+recording2_visual_*: Bildfolge, ursprüngliche Lesung und zwölf Rasterausschnitte.
+
+Die Medienanalyse benötigt Python mit NumPy, SciPy, Matplotlib, Pillow sowie
+ffmpeg. Die Originalaufnahme bleibt separat als Tobi-Upload erhalten.
+Zum Wiederholen die MP4 unter ihrem Originalnamen in den Unterordner upload/
+des entpackten Archivs legen. Zuerst recording2_audio_template_decode.py,
+danach recording2_audio_finalize.py ausführen. Die übrigen Bild-, Signal- und
+Zeitrasterprüfungen können dieselbe Aufnahme lesen. Abschließend erzeugt
+recording2_validation_build.py den gemeinsamen Abgleich. Neue Ausführungen
+überschreiben ihre Ergebnisdateien; den dokumentierten Stand vorher bewahren.
+
+Die CSV-SHA256 bleibt:
+2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113

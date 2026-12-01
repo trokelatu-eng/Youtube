@@ -1,0 +1,418 @@
+{
+  "data": "Original-checked image/audio pairs with strict flags; no source transcript change.",
+  "numeric_encoding": "z=7*(6*(row-1)+colIndex)+colorIndex; A..F=0..5, ROYGBIV=0..6.",
+  "per_video_permutation_witnesses": [
+    {
+      "video": 28,
+      "direction": "morse->visual",
+      "inputs": [
+        "A3G",
+        "D4O",
+        "D3B",
+        "F6G",
+        "C3G",
+        "C3G"
+      ],
+      "outputs": [
+        "F6O",
+        "D3V",
+        "E3R",
+        "A1V",
+        "A1Y",
+        "B5I"
+      ],
+      "repeated_inputs": [
+        "C3G"
+      ],
+      "reason": "Any permutation preserves input duplicates; a fixed function must output the same symbol for duplicate input, but all6 output symbols differ. This holds even with a separate fixed function per video."
+    },
+    {
+      "video": 53,
+      "direction": "morse->visual",
+      "inputs": [
+        "D5I",
+        "A3R",
+        "C1G",
+        "B1R",
+        "E2Y",
+        "B1R"
+      ],
+      "outputs": [
+        "B4I",
+        "D4Y",
+        "D2G",
+        "A5O",
+        "C6V",
+        "A2O"
+      ],
+      "repeated_inputs": [
+        "B1R"
+      ],
+      "reason": "Any permutation preserves input duplicates; a fixed function must output the same symbol for duplicate input, but all6 output symbols differ. This holds even with a separate fixed function per video."
+    },
+    {
+      "video": 64,
+      "direction": "morse->visual",
+      "inputs": [
+        "A1R",
+        "B2G",
+        "C5V",
+        "A1R",
+        "A6Y",
+        "F1G"
+      ],
+      "outputs": [
+        "A3B",
+        "F4R",
+        "E3G",
+        "C5G",
+        "D1B",
+        "A6V"
+      ],
+      "repeated_inputs": [
+        "A1R"
+      ],
+      "reason": "Any permutation preserves input duplicates; a fixed function must output the same symbol for duplicate input, but all6 output symbols differ. This holds even with a separate fixed function per video."
+    },
+    {
+      "video": 48,
+      "direction": "visual->morse",
+      "inputs": [
+        "F5B",
+        "D1Y",
+        "C5B",
+        "F2G",
+        "C5B",
+        "C1V"
+      ],
+      "outputs": [
+        "E1G",
+        "B3Y",
+        "B3G",
+        "B6Y",
+        "A2V",
+        "F4V"
+      ],
+      "repeated_inputs": [
+        "C5B"
+      ],
+      "reason": "Any permutation preserves input duplicates; a fixed function must output the same symbol for duplicate input, but all6 output symbols differ. This holds even with a separate fixed function per video."
+    }
+  ],
+  "global_bijection_permutation": {
+    "largest_visual_multiplicity": 9,
+    "visual_symbols_with_largest_multiplicity": [
+      "C5B"
+    ],
+    "largest_possible_morse_multiplicity_with_all6_unknown_colors": 8,
+    "result": "No arbitrary global permutation plus a single fixed bijection can connect the streams, even allowing any of7 colours at each uncertain ending.",
+    "scope": "A global non-injective mapping or changes of symbols during rearrangement are outside this frequency argument."
+  },
+  "mask_recurrence_models": {
+    "delta_mod252": {
+      "constant_global_affine_recurrence": {
+        "modulus": 252,
+        "transitions_available": 467,
+        "exact_candidates": [],
+        "elimination_witness": [
+          {
+            "constraint": {
+              "video": 1,
+              "from_position": 2,
+              "x": 122,
+              "y": 220
+            },
+            "remaining_candidates": 14
+          },
+          {
+            "constraint": {
+              "video": 1,
+              "from_position": 3,
+              "x": 220,
+              "y": 147
+            },
+            "remaining_candidates": 0
+          }
+        ]
+      },
+      "separate_affine_rule_for_each_position": [
+        {
+          "from_position": 1,
+          "fit": {
+            "modulus": 252,
+            "transitions_available": 96,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 2,
+                  "from_position": 1,
+                  "x": 122,
+                  "y": 51
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        },
+        {
+          "from_position": 2,
+          "fit": {
+            "modulus": 252,
+            "transitions_available": 96,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 2,
+                  "from_position": 2,
+                  "x": 51,
+                  "y": 202
+                },
+                "remaining_candidates": 1
+              },
+              {
+                "constraint": {
+                  "video": 3,
+                  "from_position": 2,
+                  "x": 251,
+                  "y": 27
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        },
+        {
+          "from_position": 3,
+          "fit": {
+            "modulus": 252,
+            "transitions_available": 96,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 2,
+                  "from_position": 3,
+                  "x": 202,
+                  "y": 136
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        },
+        {
+          "from_position": 4,
+          "fit": {
+            "modulus": 252,
+            "transitions_available": 96,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 2,
+                  "from_position": 4,
+                  "x": 136,
+                  "y": 202
+                },
+                "remaining_candidates": 1
+              },
+              {
+                "constraint": {
+                  "video": 3,
+                  "from_position": 4,
+                  "x": 97,
+                  "y": 96
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        },
+        {
+          "from_position": 5,
+          "fit": {
+            "modulus": 252,
+            "transitions_available": 83,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 3,
+                  "from_position": 5,
+                  "x": 96,
+                  "y": 63
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "xor8": {
+      "constant_global_affine_recurrence": {
+        "modulus": 256,
+        "transitions_available": 467,
+        "exact_candidates": [],
+        "elimination_witness": [
+          {
+            "constraint": {
+              "video": 1,
+              "from_position": 2,
+              "x": 154,
+              "y": 32
+            },
+            "remaining_candidates": 2
+          },
+          {
+            "constraint": {
+              "video": 1,
+              "from_position": 3,
+              "x": 32,
+              "y": 159
+            },
+            "remaining_candidates": 0
+          }
+        ]
+      },
+      "separate_affine_rule_for_each_position": [
+        {
+          "from_position": 1,
+          "fit": {
+            "modulus": 256,
+            "transitions_available": 96,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 2,
+                  "from_position": 1,
+                  "x": 154,
+                  "y": 53
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        },
+        {
+          "from_position": 2,
+          "fit": {
+            "modulus": 256,
+            "transitions_available": 96,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 2,
+                  "from_position": 2,
+                  "x": 53,
+                  "y": 246
+                },
+                "remaining_candidates": 1
+              },
+              {
+                "constraint": {
+                  "video": 3,
+                  "from_position": 2,
+                  "x": 1,
+                  "y": 45
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        },
+        {
+          "from_position": 3,
+          "fit": {
+            "modulus": 256,
+            "transitions_available": 96,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 2,
+                  "from_position": 3,
+                  "x": 246,
+                  "y": 124
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        },
+        {
+          "from_position": 4,
+          "fit": {
+            "modulus": 256,
+            "transitions_available": 96,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 2,
+                  "from_position": 4,
+                  "x": 124,
+                  "y": 202
+                },
+                "remaining_candidates": 1
+              },
+              {
+                "constraint": {
+                  "video": 3,
+                  "from_position": 4,
+                  "x": 163,
+                  "y": 224
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        },
+        {
+          "from_position": 5,
+          "fit": {
+            "modulus": 256,
+            "transitions_available": 83,
+            "exact_candidates": [],
+            "elimination_witness": [
+              {
+                "constraint": {
+                  "video": 3,
+                  "from_position": 5,
+                  "x": 224,
+                  "y": 199
+                },
+                "remaining_candidates": 0
+              }
+            ]
+          }
+        }
+      ],
+      "rotate_then_xor_constant": {
+        "transitions": 467,
+        "candidates": [],
+        "rotations_tested": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    }
+  },
+  "limits": [
+    "A stream cipher with larger hidden state is not excluded.",
+    "Video number as initialization and7117 as key do not specify an algorithm; no unique cipher can be inferred from those labels.",
+    "The scalar masks are computed from both observed channels. Their existence is an identity, not proof of encryption.",
+    "A common two-input operation producing a third quantity remains possible.",
+    "Neither a message nor intentional encryption is proven."
+  ]
+}

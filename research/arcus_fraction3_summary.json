@@ -1,0 +1,658 @@
+{
+  "axis_conservation": {
+    "raw_per_video_matches": [],
+    "even_arbitrary_common_six_symbol_relabeling_per_video_matches": [
+      49,
+      68,
+      80
+    ],
+    "video1_counts": {
+      "morse": [
+        1,
+        1,
+        3,
+        1,
+        4,
+        2
+      ],
+      "visual": [
+        1,
+        3,
+        1,
+        1,
+        3,
+        3
+      ]
+    },
+    "global_counts": {
+      "morse": [
+        219,
+        179,
+        204,
+        189,
+        167,
+        194
+      ],
+      "visual": [
+        194,
+        186,
+        214,
+        156,
+        215,
+        187
+      ]
+    },
+    "axis_relabeling_checks": [
+      {
+        "scope": "whole 576-event stream",
+        "all_possible_triples": 373248000,
+        "surviving_axis_labelings": 0,
+        "examples": [],
+        "counts_are_in_common_label_order": true
+      },
+      {
+        "scope": "video1 and video7, each conserved separately",
+        "all_possible_triples": 373248000,
+        "surviving_axis_labelings": 208,
+        "examples": [
+          {
+            "morse_number_count_order": [
+              3,
+              5,
+              2,
+              4,
+              0,
+              1
+            ],
+            "visual_letter_count_order": [
+              2,
+              4,
+              0,
+              3,
+              5,
+              1
+            ],
+            "visual_number_count_order": [
+              1,
+              5,
+              4,
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "morse_number_count_order": [
+              3,
+              5,
+              2,
+              4,
+              1,
+              0
+            ],
+            "visual_letter_count_order": [
+              2,
+              4,
+              0,
+              3,
+              5,
+              1
+            ],
+            "visual_number_count_order": [
+              1,
+              5,
+              4,
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "morse_number_count_order": [
+              3,
+              5,
+              2,
+              4,
+              0,
+              1
+            ],
+            "visual_letter_count_order": [
+              2,
+              4,
+              0,
+              3,
+              5,
+              1
+            ],
+            "visual_number_count_order": [
+              1,
+              5,
+              4,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "morse_number_count_order": [
+              3,
+              5,
+              2,
+              4,
+              1,
+              0
+            ],
+            "visual_letter_count_order": [
+              2,
+              4,
+              0,
+              3,
+              5,
+              1
+            ],
+            "visual_number_count_order": [
+              1,
+              5,
+              4,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "morse_number_count_order": [
+              5,
+              4,
+              3,
+              2,
+              0,
+              1
+            ],
+            "visual_letter_count_order": [
+              2,
+              4,
+              0,
+              3,
+              5,
+              1
+            ],
+            "visual_number_count_order": [
+              4,
+              1,
+              2,
+              5,
+              0,
+              3
+            ]
+          }
+        ],
+        "counts_are_in_common_label_order": true
+      },
+      {
+        "scope": "all96 videos, each conserved separately",
+        "all_possible_triples": 373248000,
+        "surviving_axis_labelings": 0,
+        "examples": [],
+        "counts_are_in_common_label_order": true
+      }
+    ],
+    "global_axis_certificate": {
+      "axis_totals": {
+        "morse": {
+          "letter": [
+            118,
+            98,
+            93,
+            87,
+            85,
+            95
+          ],
+          "number": [
+            101,
+            81,
+            111,
+            102,
+            82,
+            99
+          ]
+        },
+        "visual": {
+          "letter": [
+            112,
+            87,
+            95,
+            88,
+            109,
+            85
+          ],
+          "number": [
+            82,
+            99,
+            119,
+            68,
+            106,
+            102
+          ]
+        }
+      },
+      "distinct_sorted_sum_profiles": {
+        "morse": 720,
+        "visual": 718
+      },
+      "intersection": [],
+      "description": "Each of 720 relative axis labelings per channel yields a six-bin total profile. No common sorted profile means no four-axis bijections can conserve digits, under any global transposition."
+    }
+  },
+  "canonical_models": 114,
+  "canonical_exact": [],
+  "canonical_best_holdout": [
+    {
+      "source": "visual",
+      "target": "morse",
+      "mode": "identity",
+      "period": 1,
+      "reverse_source_axes": [
+        false,
+        false
+      ],
+      "n": 576,
+      "distinct_inputs": 36,
+      "contradictory_inputs": 36,
+      "best_fixed_function_fit": 148,
+      "repeated_inputs_chronological": 540,
+      "correct_last_seen_prediction": 87,
+      "test_first48_to_last48": {
+        "n": 288,
+        "known_inputs": 280,
+        "correct": 26
+      },
+      "first_conflict": {
+        "input": 34,
+        "first_output": 2,
+        "first_at": {
+          "video": 1,
+          "position": 2
+        },
+        "second_output": 20,
+        "second_at": {
+          "video": 3,
+          "position": 4
+        }
+      }
+    },
+    {
+      "source": "morse",
+      "target": "visual",
+      "mode": "identity",
+      "period": 1,
+      "reverse_source_axes": [
+        false,
+        false
+      ],
+      "n": 576,
+      "distinct_inputs": 36,
+      "contradictory_inputs": 36,
+      "best_fixed_function_fit": 151,
+      "repeated_inputs_chronological": 540,
+      "correct_last_seen_prediction": 70,
+      "test_first48_to_last48": {
+        "n": 288,
+        "known_inputs": 288,
+        "correct": 23
+      },
+      "first_conflict": {
+        "input": 35,
+        "first_output": 25,
+        "first_at": {
+          "video": 1,
+          "position": 6
+        },
+        "second_output": 3,
+        "second_at": {
+          "video": 2,
+          "position": 4
+        }
+      }
+    },
+    {
+      "source": "morse",
+      "target": "visual",
+      "mode": "forward",
+      "period": 96,
+      "reverse_source_axes": [
+        false,
+        true
+      ],
+      "n": 576,
+      "distinct_inputs": 36,
+      "contradictory_inputs": 36,
+      "best_fixed_function_fit": 90,
+      "repeated_inputs_chronological": 540,
+      "correct_last_seen_prediction": 24,
+      "test_first48_to_last48": {
+        "n": 288,
+        "known_inputs": 288,
+        "correct": 17
+      },
+      "first_conflict": {
+        "input": 12,
+        "first_output": 5,
+        "first_at": {
+          "video": 1,
+          "position": 1
+        },
+        "second_output": 23,
+        "second_at": {
+          "video": 2,
+          "position": 5
+        }
+      }
+    }
+  ],
+  "color_order_models": 216,
+  "color_order_exact": [],
+  "color_order_best_holdout": [
+    {
+      "source": "visual",
+      "target": "morse",
+      "source_order": "chronological",
+      "target_order": "chronological",
+      "mode": "identity",
+      "omitted_videos_for_unknown_sort_key": [],
+      "n": 576,
+      "distinct_inputs": 36,
+      "contradictory_inputs": 36,
+      "best_fixed_function_fit": 148,
+      "repeated_inputs_chronological": 540,
+      "correct_last_seen_prediction": 87,
+      "test_first48_to_last48": {
+        "n": 288,
+        "known_inputs": 280,
+        "correct": 26
+      },
+      "first_conflict": {
+        "input": 34,
+        "first_output": 2,
+        "first_at": {
+          "video": 1,
+          "slot_after_order": 2
+        },
+        "second_output": 20,
+        "second_at": {
+          "video": 3,
+          "slot_after_order": 4
+        }
+      }
+    },
+    {
+      "source": "visual",
+      "target": "morse",
+      "source_order": "reverse",
+      "target_order": "reverse",
+      "mode": "identity",
+      "omitted_videos_for_unknown_sort_key": [],
+      "n": 576,
+      "distinct_inputs": 36,
+      "contradictory_inputs": 36,
+      "best_fixed_function_fit": 148,
+      "repeated_inputs_chronological": 540,
+      "correct_last_seen_prediction": 88,
+      "test_first48_to_last48": {
+        "n": 288,
+        "known_inputs": 280,
+        "correct": 26
+      },
+      "first_conflict": {
+        "input": 34,
+        "first_output": 2,
+        "first_at": {
+          "video": 1,
+          "slot_after_order": 5
+        },
+        "second_output": 20,
+        "second_at": {
+          "video": 3,
+          "slot_after_order": 3
+        }
+      }
+    },
+    {
+      "source": "visual",
+      "target": "morse",
+      "source_order": "morse_asc",
+      "target_order": "morse_asc",
+      "mode": "identity",
+      "omitted_videos_for_unknown_sort_key": [
+        27
+      ],
+      "n": 570,
+      "distinct_inputs": 36,
+      "contradictory_inputs": 36,
+      "best_fixed_function_fit": 145,
+      "repeated_inputs_chronological": 534,
+      "correct_last_seen_prediction": 89,
+      "test_first48_to_last48": {
+        "n": 288,
+        "known_inputs": 280,
+        "correct": 26
+      },
+      "first_conflict": {
+        "input": 34,
+        "first_output": 2,
+        "first_at": {
+          "video": 1,
+          "slot_after_order": 2
+        },
+        "second_output": 20,
+        "second_at": {
+          "video": 3,
+          "slot_after_order": 5
+        }
+      }
+    }
+  ],
+  "whole_symbol_transposition": [
+    {
+      "domain": "coordinate",
+      "n_symbols": 36,
+      "videos": 96,
+      "one_fixed_bijection_can_preserve_all_video_multisets": false,
+      "independent_per_video_count_shapes_agree": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        16,
+        18,
+        19,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        46,
+        47,
+        48,
+        50,
+        51,
+        52,
+        56,
+        57,
+        59,
+        65,
+        67,
+        68,
+        70,
+        72,
+        73,
+        76,
+        79,
+        80,
+        81,
+        83,
+        84,
+        87,
+        89,
+        91,
+        92,
+        93,
+        95,
+        96
+      ],
+      "fingerprint_multiset_overlap": 0,
+      "first_shape_mismatch": 4
+    },
+    {
+      "domain": "color",
+      "n_symbols": 7,
+      "videos": 95,
+      "one_fixed_bijection_can_preserve_all_video_multisets": false,
+      "independent_per_video_count_shapes_agree": [
+        1,
+        7,
+        14,
+        16,
+        26,
+        32,
+        35,
+        36,
+        42,
+        43,
+        44,
+        45,
+        46,
+        59,
+        64,
+        68,
+        69,
+        72,
+        73,
+        76,
+        78,
+        82,
+        84,
+        91,
+        92,
+        93,
+        95
+      ],
+      "fingerprint_multiset_overlap": 0,
+      "first_shape_mismatch": 2
+    }
+  ],
+  "global_triplet_transposition": {
+    "description": "Any pure event transposition followed or preceded by a fixed bijective 252-symbol renaming must conserve the multiset of symbol frequencies.",
+    "visual_witness": {
+      "triplet": "C5B",
+      "count": 9,
+      "occurrences": [
+        {
+          "video": 3,
+          "position": 5
+        },
+        {
+          "video": 4,
+          "position": 4
+        },
+        {
+          "video": 6,
+          "position": 1
+        },
+        {
+          "video": 48,
+          "position": 3
+        },
+        {
+          "video": 48,
+          "position": 5
+        },
+        {
+          "video": 49,
+          "position": 1
+        },
+        {
+          "video": 51,
+          "position": 6
+        },
+        {
+          "video": 58,
+          "position": 4
+        },
+        {
+          "video": 63,
+          "position": 2
+        }
+      ]
+    },
+    "seven_completions_of_unknown_morse_color": [
+      {
+        "missing_color": "R",
+        "same_frequency_multiset": false,
+        "max_morse_count": 8,
+        "max_visual_count": 9,
+        "completed_B6_count": 5
+      },
+      {
+        "missing_color": "O",
+        "same_frequency_multiset": false,
+        "max_morse_count": 8,
+        "max_visual_count": 9,
+        "completed_B6_count": 2
+      },
+      {
+        "missing_color": "Y",
+        "same_frequency_multiset": false,
+        "max_morse_count": 8,
+        "max_visual_count": 9,
+        "completed_B6_count": 7
+      },
+      {
+        "missing_color": "G",
+        "same_frequency_multiset": false,
+        "max_morse_count": 8,
+        "max_visual_count": 9,
+        "completed_B6_count": 3
+      },
+      {
+        "missing_color": "B",
+        "same_frequency_multiset": false,
+        "max_morse_count": 8,
+        "max_visual_count": 9,
+        "completed_B6_count": 2
+      },
+      {
+        "missing_color": "I",
+        "same_frequency_multiset": false,
+        "max_morse_count": 8,
+        "max_visual_count": 9,
+        "completed_B6_count": 3
+      },
+      {
+        "missing_color": "V",
+        "same_frequency_multiset": false,
+        "max_morse_count": 8,
+        "max_visual_count": 9,
+        "completed_B6_count": 2
+      }
+    ]
+  }
+}

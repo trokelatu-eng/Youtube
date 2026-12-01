@@ -1,0 +1,297 @@
+{
+  "source_sha256": "2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113",
+  "scope": "Every injective assignment of the seven observed colours to seven of the eight 3-bit words; chronological and reversed events; all eight byte phases. Separate visible and Morse stream; or XOR of their codes using the same fixed assignment.",
+  "mapping_count": 40320,
+  "tested_by_source": {
+    "visual": 645120,
+    "morse": 645120,
+    "xor_shared_mapping": 645120
+  },
+  "tested_total": 1935360,
+  "all_known_bytes_ascii_by_source": {
+    "visual": 0,
+    "morse": 0,
+    "xor_shared_mapping": 0
+  },
+  "best_by_source": {
+    "visual": [
+      {
+        "mapping_ROYGBIV": [
+          5,
+          3,
+          1,
+          0,
+          4,
+          2,
+          6
+        ],
+        "reverse_events": false,
+        "byte_phase": 1,
+        "known_bytes": 215,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 120,
+        "fraction": 0.5581395348837209,
+        "preview": "d\u00b7Hp+1+&j\u00b7\u00b7@Vf\u00b7S7A\u00b7$jXB \u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7X\u00b73\u00b7\u00b7a\u00b7g\u00b7WcZP\u00b7\\XB\u00b7\u00b7\u00b7b\u00b7\u00b7\u00b7\u00b7,\u00b7,\u00b7\u00b7\u00b7\u00b7Z\u00b7\u00b7\u00b7\u00b72\u00b7b[A\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7 Gj\u00b7dm\u00b7\u00b7\u00b7!e\u00b7kZ\u00b7)\u00b7`RV\u00b7E\u00b7\u00b70M)O6\u00b7T\u00b7\u00b7.\u00b7\u00b7y\u00b7q\u00b7\"$ubtl\u00b7`e\u00b7\u00b71hc[3F\u00b7'\u00b7\u00b7LV\u00b7\u00b7\u00b7V%\u00b7qR\u00b7\u00b7\u00b7r\u00b7\u00b7`t3Y\u00b75\u00b7\u00b7\u00b7\u00b7\u00b7)\u00b7\u00b7\u00b7e\u00b7\u00b7E,B\u00b7\u00b7\u00b7\u00b7.W\u00b7\u00b7b^\u00b7X@\u00b7\u00b7\u00b7Y\u00b7sZ2 \u00b7\u00b7-l\u00b7ZBm)n\u00b71j"
+      },
+      {
+        "mapping_ROYGBIV": [
+          5,
+          2,
+          1,
+          0,
+          4,
+          3,
+          6
+        ],
+        "reverse_events": false,
+        "byte_phase": 1,
+        "known_bytes": 215,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 119,
+        "fraction": 0.5534883720930233,
+        "preview": "d\u00b7\u00b7p/!*&j\u00b7\u00b7@^F\u00b7Z7A\u00b7$jPb0\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7x\u00b72\u00b7\u00b7a\u00b7\u00b7\u00b7wcSp\u00b7TxB\u00b7\u00b7\u00b7c\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7(\u00b7\u00b7\u00b7\u00b7S\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7B[A\u00b7F\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7 Ek\u00b7fm\u00b7\u00b7\u00b7!\u00b7\u00b7OZ\u00b7-\u00b7`rT\u00b7eM\u00b70M)k$\u00b7t\u00b7\u00b7*\u00b7\u00b7YWq\u00b72$U\u00b7tH\u00b7`EW\u00b71\u00b7b{#F\u00b75\u00b7\u00b7L^\u00b7\u00b7\u00b7v7\u00b7Q\u00b7\u00b7\u00b7\u00b7s\u00b7c`T#Q\u00b7'\u00b7\u00b7\u00b7\u00b7\u00b79\u00b7\u00b75e\u00b7=E(B\u00b7\u00b7\u00b7\u00b7*U\u00b7\u00b7bV\u00b7X@\u00b7\u00b7\u00b7yPrz\" \u00b7A-H\u00b7Sbm)J\u00b71N"
+      },
+      {
+        "mapping_ROYGBIV": [
+          3,
+          2,
+          1,
+          5,
+          4,
+          0,
+          6
+        ],
+        "reverse_events": true,
+        "byte_phase": 5,
+        "known_bytes": 215,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 117,
+        "fraction": 0.5441860465116279,
+        "preview": "0\u00b7\u00b7\u00b7\u00b7\u00b7J\u00b7:\u00b7\u00b7\u00b7&\u00b7\u00b7L\u00b75\u00b7\u00b7\u00b7\u00b7\u00b71\u00b7\u00b7'e\u00b7\u00b7\u00b7Y\u00b79pFT]x-\\h#\u00b7\u00b7`\u00b7N\u00b7+\u00b7k\u00b7eV\u00b7g!Fm\u00b7f\u00b7\u00b7\u00b7\u00b7F2\u00b7;0:Z\u00b7\u00b7K5el\u00b73\u00b7^\u00b7\u00b7\u00b7l\u00b7\u00b7'\u00b7\u00b7\u00b7e\u00b7a\u00b7\u00b7\u00b74t\u00b7\u00b7\"\u00b7d\u00b7\u00b7X`\u00b7\"1I\u00b7,h\u00b7YM\u00b7\u00b7\u00b7\u00b7cH\u00b7\u00b7#a\u00b7jZYT\u00b7\u00b7D\u00b7R\u00b7'\u00b7m\u00b7\u00b7E\u00b7\u00b7\u00b7<\u00b7 \u00b7\u00b7\u00b7\u00b7jX\u00b7Y\u00b7\u00b7\u00b7!3\u00b7F\\\"p\u00b7\u00b7gf\u00b7\u00b7\u00b7L0\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7X\u00b7\u00b7ZTJ*/RA\u00b7fPr\u00b7\u00b76P\u00b7\u00b7BS\u00b7`n2\u00b7\u00b7"
+      },
+      {
+        "mapping_ROYGBIV": [
+          5,
+          4,
+          1,
+          0,
+          6,
+          3,
+          2
+        ],
+        "reverse_events": false,
+        "byte_phase": 1,
+        "known_bytes": 215,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 117,
+        "fraction": 0.5441860465116279,
+        "preview": "v\u00b7\u00b7P-A\u00b7'*\u00b7\u00b7`Z\u00b7\u00b7\\5a\u00b7$*`c1%\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7h\u00b7\u00b7T\u00b7q\u00b7\u00b7\u00b7u#cx\u00b7fhc\u00b7F\u00b7sX\u00b7\u00b7\u00b7\u00b7 0\u00b7\u00b7U\u00b7c\u00b7\u00b7\u00b7E\u00b73\u00b7[A\u00b7f\u00b7\u00b7\u00b7,Q\u00b7\u00b7 ikM&m\u00b7\u00b7.!\u00b7\u00b7\u00b7[\u00b7.\u00b7p{Y\u00b7fe\u00b78e\u00b7qH\u00b7t\u00b7\u00b72\u00b7\u00b7\u00b7WQ\u00b726\u00b7\u00b7V\u00b7\u00b7p\u00b7V\u00b79\u00b7tiCB\u00b78\u00b7\u00b7dZ\u00b7\u00b7\"w6\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7S\u00b7#p\u00b7Ca\u00b7F\u00b7\u00b7\u00b74\u00b7=\u00b7\u00b79u\u00b75E0c\u00b7\u00b7\u00b7\u00b73X\u00b7\u00b7\"b\u00b7\\@P\u00b7\u00b7jPTkB0\u00b7a\u00b7\u00b7\u00b7cc%\u00b7\u00b7\u00b7\u00b7\u00b7"
+      },
+      {
+        "mapping_ROYGBIV": [
+          2,
+          0,
+          1,
+          5,
+          3,
+          4,
+          6
+        ],
+        "reverse_events": true,
+        "byte_phase": 5,
+        "known_bytes": 215,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 115,
+        "fraction": 0.5348837209302325,
+        "preview": "\u00b7\u00b7q \u00b7{; :\u00b7\u00b7u\u00b7\u00b7\u00b7=\u00b75\u00b7\u00b7\u00b7\u00b7\u00b7-:\u00b7'`\u00b7\u00b70Q\u00b7't\u00b7\u00b7UZ\u00b7SB\u00b7\u00b7nh\u00b7\u00b7\u00b7\u00b7\u00b7j\u00b7DT+G\u00b7fH\u00b7^\u00b7F\u00b7\u00b750\u00b7*\u00b79\u00b7\u00b7\u00b7:\u00b7Dm\u00b7/FV\u00b7\u00b7+H\u00b7\u00b7'D\u00b7\u00b7`\u00b7Q\u00b7)\u00b7\u00b7s\u00b7\u00b7\u00b7\u00b7a\u00b7y\u00b7\\y\u00b71\u00b77+@\u00b7Q\u00b7h%sJZ\u00b7\u00b7\u00b73i\u00b7A\u00b7Q\u00b7\u00b7\u00b7\u00b7\u00b7@\u00b7\u00b7\u00b7I:#\u00b7C\u00b7\u00b7,\u00b70\u00b7\u00b7\u00b7\u00b7h\u00b7GQ\u00b7\u00b7\u00b70#\u00b7\u00b7\u00b7\u00b7L\u00b7 Ge\u00b7cGK,\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7T\u00b7\u00b7P\u00b7;(+Rau\u00b7DN\u00b745\u00b7\u00b7\u00b72Bthn-\u00b7\u00b7"
+      }
+    ],
+    "morse": [
+      {
+        "mapping_ROYGBIV": [
+          4,
+          5,
+          1,
+          2,
+          3,
+          6,
+          0
+        ],
+        "reverse_events": true,
+        "byte_phase": 4,
+        "known_bytes": 213,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 125,
+        "fraction": 0.5868544600938967,
+        "preview": "\u00b7d\u00b7])\"U\u00b7\u00b7\u00b7p\"\u00b7,\u00b7RT\u00b7dF\u00b7\u00b7P\u00b7K\u00b7\u00b7\u00b7e\u00b7\u00b7\u00b7\u00b7Q*\u00b7k0bQ\u00b74q.\"\u00b7\u00b7%\u00b7(\u00b7\u00b7R\u00b7b\u00b7J\u00b7+*k\u00b7LnP&X#C1d\u00b7`Q\u00b7\u00b7*!\u00b7M\u00b7\u00b704\u00b7Qi\u00b7u\u00b7\u00b7h\u00b7Lu\u00b7a\u00b7l\u00b78\u00b7\u00b7Nm3i \u00b7)\u00b7Bp\u00b7.0\u00b7\u00b7N4V\u00b7\u00b7\u00b7N\u00b7\u00b7kB\u00b7*=J\u00b7\u00b7\u00b7\u00b78\u00b7\u00b7$\u00b7E\u00b7#V\u00b7\u00b7\u00b7\u00b7\u00b7)\u00b7\u00b7\u00b7\u00b7YiS\u00b7\u00b7<\u00b7\u00b7H$\u00b7e\u00b7\u00b72E'l\u00b7)0UQai\u00b7\u00b7#\u00b7C\u00b7)\u00b7a\u00b7B\u00b72\u00b7iPZ\u00b7h*\u00b78*]\u00b7HpV\u00b7eM#Z\u00b7"
+      },
+      {
+        "mapping_ROYGBIV": [
+          6,
+          5,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        "reverse_events": true,
+        "byte_phase": 4,
+        "known_bytes": 213,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 124,
+        "fraction": 0.5821596244131455,
+        "preview": "\u00b7d\u00b7])\"U\u00b7\u00b7\u00b7x\"\u00b7,\u00b7RT\u00b7vG\u00b7\u00b7X\u00b7K\u00b7\u00b7\u00b7e\u00b7\u00b7\u00b7\u00b7Q*\u00b7k8BQ\u00b74a/\"\u00b7\u00b7%\u00b7(\u00b7\u00b7Z\u00b7r\u00b7j\u00b7**k\u00b7hlX&X\"c\u00b7d\u00b7pY\u00b7\u00b7+!6M\u00b7\u00b784\u00b7YM#u\u00b7\u00b7h\u00b7Nu\u00b7q\u00b7H\u00b70\u00b7\u00b7OI\u00b7i \u00b7)\u00b7Bx\u00b7\u00b78\u00b7\u00b7O4T\u00b7\u00b7\u00b7O\u00b7\u00b7jb\u00b7+9J\u00b7\u00b7\u00b7\u00b7<\u00b7\u00b7$\u00b7E\u00b73W\u00b7\u00b7\u00b7\u00b7\u00b7)\u00b7\u00b7\u00b7\u00b7YiS\u00b7\u00b78\u00b7\u00b7l6\u00b7E\u00b7\u00b72E&H\u00b7)0UYAi\u00b7\u00b7\u00b7\u00b7c\u00b7)\u00b7q\u00b7b\u00b7:\u00b7iXZ\u00b7h*\u00b70*]\u00b7l`W\u00b7uM#Z\u00b7"
+      },
+      {
+        "mapping_ROYGBIV": [
+          1,
+          6,
+          2,
+          3,
+          5,
+          4,
+          0
+        ],
+        "reverse_events": true,
+        "byte_phase": 3,
+        "known_bytes": 213,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 123,
+        "fraction": 0.5774647887323944,
+        "preview": "\u00b7T\u00b7W&\u00b7OITh\u00b7\u00b7u*\u00b7M\u00b7\u00b7\u00b7\u00b7Qu\u00b7\u00b7J\u00b7Y-UTb\u00b7\u00b7M'\u00b7\u00b7\u00b7\"MD+Q*Z\u00b7F\u00b7-&\u00b7\"3\u00b7\u00b7\u00b7\u00b7z'\u00b7Z\u00b7\u00b7Z2\u00b7T!\u00b71T\u00b7D3d\u00b7&X\u00b7\u00b7R4\u00b7+f2\u00b7\u00b7\u00b7\u00b7\u00b7V\u00b7H\u00b7SE\u00b7d\u00b7(\u00b7\u00b7\u00b7d2\u00b7\u00b7\u00b7\u00b7\u00b7A\u00b7\u00b7:\"\u00b7h\u00b7kNB\u00b7(\u00b7R-W\u00b7\u00b7&l\u00b7\u00b7\u00b7h\u00b7i\u00b7\u00b7[u5@\u00b7\u00b7E*\u00b7\u00b7y\u00b7Sn\u00b7\u00b7UV\u00b7-\u00b7,\u00b7e\u00b7\u00b7\u00b7\u00b7)\u00b7jC%$t&\u00b7O2\u00b7\u00b7BS&\u00b7\u00b7\u00b7'iE`\u00b7\u00b7#\u00b7Y26e\u00b7\u00b7\u00b7\u00b7\u00b7WB\u00b7P<EG:\u00b7\u00b7\u00b7"
+      },
+      {
+        "mapping_ROYGBIV": [
+          4,
+          5,
+          1,
+          2,
+          6,
+          3,
+          0
+        ],
+        "reverse_events": false,
+        "byte_phase": 5,
+        "known_bytes": 213,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 123,
+        "fraction": 0.5774647887323944,
+        "preview": "\u00b7\u00b7)ea\u00b7T\u00b7\u00b7Gq\u00b73\u00b7\u00b7,\u00b7\u00b7Di:\u00b7P0\u00b7a\u00b7#K0k\u00b7FFm\u00b7EQ\u00b7\"2m\u00b7A:\u00b7LM\u00b7 \u00b7\u00b7Hx`T5,q\u00b7\u00b7\u00b7G\"\u00b7\u00b7 \u00b7\u00b7U\u00b7\u00b7\u00b7rJ\u00b7\u00b7\u00b7K\u00b7f\u00b7\u00b7z\"\u00b71\u00b7T&e\u00b7\u00b7\u00b7\u00b7Ze\u00b7\u00b7\u00b7\u00b7T\u00b7\u00b7\u00b7\"\u00b7\u00b7-\u00b7ne\u00b70\u00b7\u00b7n(aG]\u00b7\u00b7\u00b7\u00b7A]\u00b7\u00b7D\u00b7XC4'e#\u00b7#VoD!P\u00b7\\1\u00b71\u00b7D\u00b7q\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7X\u00b7f\u00b7\u00b7\u00b7\u00b7TH&f*bYX\u00b7Q,C\u00b7&\u00b7Q\u00b7\u00b7\u00b7g\u00b7T\u00b7)\u00b7@\u00b7\u00b7\u00b7\u00b7%\u00b7\u00b7\u00b7\u00b7\u00b7r(M\u00b7g7Q)#q\u00b7\u00b7S"
+      },
+      {
+        "mapping_ROYGBIV": [
+          5,
+          4,
+          1,
+          2,
+          3,
+          6,
+          0
+        ],
+        "reverse_events": true,
+        "byte_phase": 4,
+        "known_bytes": 213,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 123,
+        "fraction": 0.5774647887323944,
+        "preview": "\u00b7d\u00b7\\)\"T\u00b7\u00b7\u00b7t\"\u00b7,\u00b7RP\u00b7-F\u00b7\u00b7T\u00b7K\u00b7\u00b7Qe\u00b7\u00b7\u00b7\u00b7Q*\u00b7#4bQ\u00b74q.\u00b7\u00b7\u00b7%Q(\u00b7FV\u00b7*\u00b7X\u00b7+(c\u00b7\\fT&X#Sqd\u00b7hU\u00b7\u00b7*\u00b7\u00b7M\u00b7]44\u00b7Uk\u00b7q\u00b7\u00b7h\u00b7Mq\u00b7i\u00b7\u00b7\u00b78\u00b7\u00b7N\u00b7si \u00b7)\u00b7Bt\u00b7f4\u00b7\u00b7N\u00b7V\u00b7\u00b7MN\u00b7QkR\u00b7*\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7E\u00b7+R\u00b7N\u00b7\u00b7\u00b7)\u00b7\u00b7\u00b7\u00b7YiCQ\u00b7<\u00b7\u00b7Z-\u00b7eI\u00b7\u00b7D'l\u00b7)0TUa!\u00b7\u00b7k\u00b7S\u00b7)\u00b7i\u00b7R\u00b762aTH\u00b7h(\u00b78(\\\u00b7ZpR\u00b7lM#\u00b7\u00b7"
+      }
+    ],
+    "xor_shared_mapping": [
+      {
+        "mapping_ROYGBIV": [
+          0,
+          5,
+          3,
+          4,
+          6,
+          1,
+          2
+        ],
+        "reverse_events": true,
+        "byte_phase": 1,
+        "known_bytes": 214,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 108,
+        "fraction": 0.5046728971962616,
+        "preview": "|\u00b7\u00b7^\u00b7\u00b7J 0\u00b7\u00b7%\u00b7m^\u00b7\u00b7\u00b7-TEU:r\u00b7C>\u00b7\u00b73$x\u00b7\u00b7\u00b7L\u00b7`bQ5\u00b7T\u00b7\u00b7zD\u00b7\"40\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7v\u00b72\u00b7\u00b7\u00b7\u00b7HII\u00b7\u00b7\u00b7\u00b7g:7HbU\u00b7W\u00b7\u00b7eF\"\u00b7m\u00b7\u00b7-YQ\u00b7G]40\u00b7\u00b7\u00b7P\u00b7Q+\u00b7\u00b7'AZ\u00b7\u00b7\u00b7C\u00b7W~?7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7mz\u00b7\u00b7\u00b73[Sh$\u00b7FojC\u00b7\u00b7\u00b7\u00b7~\u00b7\u00b7\u00b7\u00b7\u00b7M\u00b7\u00b7`}vxn\u00b7\u00b7&\u00b7AiB\u00b7K\u00b7\u00b7a\u00b76n\u00b7\u00b7\u00b7uh~u\u00b7\u00b7{\u00b7*\u00b7\u00b7\u00b7\u00b7R\u00b7\u00b7\u00b7y\u00b7j\u00b7\u00b7\u00b7<\u00b7\u00b7\u00b7o_\u00b7"
+      },
+      {
+        "mapping_ROYGBIV": [
+          1,
+          4,
+          2,
+          5,
+          7,
+          0,
+          3
+        ],
+        "reverse_events": true,
+        "byte_phase": 1,
+        "known_bytes": 214,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 108,
+        "fraction": 0.5046728971962616,
+        "preview": "|\u00b7\u00b7^\u00b7\u00b7J 0\u00b7\u00b7%\u00b7m^\u00b7\u00b7\u00b7-TEU:r\u00b7C>\u00b7\u00b73$x\u00b7\u00b7\u00b7L\u00b7`bQ5\u00b7T\u00b7\u00b7zD\u00b7\"40\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7v\u00b72\u00b7\u00b7\u00b7\u00b7HII\u00b7\u00b7\u00b7\u00b7g:7HbU\u00b7W\u00b7\u00b7eF\"\u00b7m\u00b7\u00b7-YQ\u00b7G]40\u00b7\u00b7\u00b7P\u00b7Q+\u00b7\u00b7'AZ\u00b7\u00b7\u00b7C\u00b7W~?7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7mz\u00b7\u00b7\u00b73[Sh$\u00b7FojC\u00b7\u00b7\u00b7\u00b7~\u00b7\u00b7\u00b7\u00b7\u00b7M\u00b7\u00b7`}vxn\u00b7\u00b7&\u00b7AiB\u00b7K\u00b7\u00b7a\u00b76n\u00b7\u00b7\u00b7uh~u\u00b7\u00b7{\u00b7*\u00b7\u00b7\u00b7\u00b7R\u00b7\u00b7\u00b7y\u00b7j\u00b7\u00b7\u00b7<\u00b7\u00b7\u00b7o_\u00b7"
+      },
+      {
+        "mapping_ROYGBIV": [
+          2,
+          7,
+          1,
+          6,
+          4,
+          3,
+          0
+        ],
+        "reverse_events": true,
+        "byte_phase": 1,
+        "known_bytes": 214,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 108,
+        "fraction": 0.5046728971962616,
+        "preview": "|\u00b7\u00b7^\u00b7\u00b7J 0\u00b7\u00b7%\u00b7m^\u00b7\u00b7\u00b7-TEU:r\u00b7C>\u00b7\u00b73$x\u00b7\u00b7\u00b7L\u00b7`bQ5\u00b7T\u00b7\u00b7zD\u00b7\"40\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7v\u00b72\u00b7\u00b7\u00b7\u00b7HII\u00b7\u00b7\u00b7\u00b7g:7HbU\u00b7W\u00b7\u00b7eF\"\u00b7m\u00b7\u00b7-YQ\u00b7G]40\u00b7\u00b7\u00b7P\u00b7Q+\u00b7\u00b7'AZ\u00b7\u00b7\u00b7C\u00b7W~?7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7mz\u00b7\u00b7\u00b73[Sh$\u00b7FojC\u00b7\u00b7\u00b7\u00b7~\u00b7\u00b7\u00b7\u00b7\u00b7M\u00b7\u00b7`}vxn\u00b7\u00b7&\u00b7AiB\u00b7K\u00b7\u00b7a\u00b76n\u00b7\u00b7\u00b7uh~u\u00b7\u00b7{\u00b7*\u00b7\u00b7\u00b7\u00b7R\u00b7\u00b7\u00b7y\u00b7j\u00b7\u00b7\u00b7<\u00b7\u00b7\u00b7o_\u00b7"
+      },
+      {
+        "mapping_ROYGBIV": [
+          3,
+          6,
+          0,
+          7,
+          5,
+          2,
+          1
+        ],
+        "reverse_events": true,
+        "byte_phase": 1,
+        "known_bytes": 214,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 108,
+        "fraction": 0.5046728971962616,
+        "preview": "|\u00b7\u00b7^\u00b7\u00b7J 0\u00b7\u00b7%\u00b7m^\u00b7\u00b7\u00b7-TEU:r\u00b7C>\u00b7\u00b73$x\u00b7\u00b7\u00b7L\u00b7`bQ5\u00b7T\u00b7\u00b7zD\u00b7\"40\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7v\u00b72\u00b7\u00b7\u00b7\u00b7HII\u00b7\u00b7\u00b7\u00b7g:7HbU\u00b7W\u00b7\u00b7eF\"\u00b7m\u00b7\u00b7-YQ\u00b7G]40\u00b7\u00b7\u00b7P\u00b7Q+\u00b7\u00b7'AZ\u00b7\u00b7\u00b7C\u00b7W~?7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7mz\u00b7\u00b7\u00b73[Sh$\u00b7FojC\u00b7\u00b7\u00b7\u00b7~\u00b7\u00b7\u00b7\u00b7\u00b7M\u00b7\u00b7`}vxn\u00b7\u00b7&\u00b7AiB\u00b7K\u00b7\u00b7a\u00b76n\u00b7\u00b7\u00b7uh~u\u00b7\u00b7{\u00b7*\u00b7\u00b7\u00b7\u00b7R\u00b7\u00b7\u00b7y\u00b7j\u00b7\u00b7\u00b7<\u00b7\u00b7\u00b7o_\u00b7"
+      },
+      {
+        "mapping_ROYGBIV": [
+          4,
+          1,
+          7,
+          0,
+          2,
+          5,
+          6
+        ],
+        "reverse_events": true,
+        "byte_phase": 1,
+        "known_bytes": 214,
+        "total_bytes": 215,
+        "ascii_or_whitespace_bytes": 108,
+        "fraction": 0.5046728971962616,
+        "preview": "|\u00b7\u00b7^\u00b7\u00b7J 0\u00b7\u00b7%\u00b7m^\u00b7\u00b7\u00b7-TEU:r\u00b7C>\u00b7\u00b73$x\u00b7\u00b7\u00b7L\u00b7`bQ5\u00b7T\u00b7\u00b7zD\u00b7\"40\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7v\u00b72\u00b7\u00b7\u00b7\u00b7HII\u00b7\u00b7\u00b7\u00b7g:7HbU\u00b7W\u00b7\u00b7eF\"\u00b7m\u00b7\u00b7-YQ\u00b7G]40\u00b7\u00b7\u00b7P\u00b7Q+\u00b7\u00b7'AZ\u00b7\u00b7\u00b7C\u00b7W~?7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7mz\u00b7\u00b7\u00b73[Sh$\u00b7FojC\u00b7\u00b7\u00b7\u00b7~\u00b7\u00b7\u00b7\u00b7\u00b7M\u00b7\u00b7`}vxn\u00b7\u00b7&\u00b7AiB\u00b7K\u00b7\u00b7a\u00b76n\u00b7\u00b7\u00b7uh~u\u00b7\u00b7{\u00b7*\u00b7\u00b7\u00b7\u00b7R\u00b7\u00b7\u00b7y\u00b7j\u00b7\u00b7\u00b7<\u00b7\u00b7\u00b7o_\u00b7"
+      }
+    ]
+  },
+  "unknown_handling": "B6? contributes three unknown Morse/XOR bits in its exact position. Any octet touching them is excluded from scoring, not removed from the bitstream.",
+  "limitations": "No exclusion of binary payloads, compression, additional encryption, variable-length codes, 5/6/7-bit character alphabets, independently different mappings before XOR, or time-dependent colour codes. Printable fraction is a descriptive whole-output filter, not a significance test.",
+  "seconds": 23.56040266799755
+}

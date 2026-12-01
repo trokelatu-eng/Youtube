@@ -1,0 +1,221 @@
+{
+  "source_filename": "ScreenRecording_11-30-2026 22-00-17_1.mp4",
+  "source_sha256": "82bd4d5c4183b258acd4f829ba20a62a94414a58efbbdf5b397c04983eea2cd1",
+  "videos_confirmed_by_visible_title_and_url": [
+    20,
+    27
+  ],
+  "pairing": "Ordinal image phase and ordinal Morse group within each video. This records the observed order, not proof of the intended cryptographic relationship.",
+  "independent_audio_precomparison_record": "recording2_audio_template_independent.json",
+  "observations": [
+    {
+      "video": 20,
+      "position": 1,
+      "visual_verified": "A6I",
+      "morse_reading": "F6Y",
+      "morse_verified_prefix": "F6Y",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        3.3666666666666667,
+        4.4
+      ]
+    },
+    {
+      "video": 20,
+      "position": 2,
+      "visual_verified": "C6I",
+      "morse_reading": "C2Y",
+      "morse_verified_prefix": "C2Y",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        4.433333333333334,
+        5.4
+      ]
+    },
+    {
+      "video": 20,
+      "position": 3,
+      "visual_verified": "B5B",
+      "morse_reading": "E3O",
+      "morse_verified_prefix": "E3O",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        5.433333333333334,
+        6.4
+      ]
+    },
+    {
+      "video": 20,
+      "position": 4,
+      "visual_verified": "A6Y",
+      "morse_reading": "C5V",
+      "morse_verified_prefix": "C5V",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        6.433333333333334,
+        7.4
+      ]
+    },
+    {
+      "video": 20,
+      "position": 5,
+      "visual_verified": "D4Y",
+      "morse_reading": "A3Y",
+      "morse_verified_prefix": "A3Y",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        7.433333333333334,
+        8.4
+      ]
+    },
+    {
+      "video": 20,
+      "position": 6,
+      "visual_verified": "F3B",
+      "morse_reading": "D3Y",
+      "morse_verified_prefix": "D3Y",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "readable_with_truncated_final_dash",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        8.433333333333334,
+        9.6
+      ]
+    },
+    {
+      "video": 27,
+      "position": 1,
+      "visual_verified": "A1O",
+      "morse_reading": "F1Y",
+      "morse_verified_prefix": "F1Y",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        15.133333333333333,
+        16.2
+      ]
+    },
+    {
+      "video": 27,
+      "position": 2,
+      "visual_verified": "E4G",
+      "morse_reading": "C2B",
+      "morse_verified_prefix": "C2B",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        16.233333333333334,
+        17.2
+      ]
+    },
+    {
+      "video": 27,
+      "position": 3,
+      "visual_verified": "C6Y",
+      "morse_reading": "E2Y",
+      "morse_verified_prefix": "E2Y",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        17.233333333333334,
+        18.2
+      ]
+    },
+    {
+      "video": 27,
+      "position": 4,
+      "visual_verified": "B6V",
+      "morse_reading": "C4V",
+      "morse_verified_prefix": "C4V",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        18.233333333333334,
+        19.2
+      ]
+    },
+    {
+      "video": 27,
+      "position": 5,
+      "visual_verified": "E4V",
+      "morse_reading": "C2Y",
+      "morse_verified_prefix": "C2Y",
+      "all_three_morse_characters_identified": true,
+      "morse_signal_status": "complete",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        19.233333333333334,
+        20.2
+      ]
+    },
+    {
+      "video": 27,
+      "position": 6,
+      "visual_verified": "C2I",
+      "morse_reading": "B6?",
+      "morse_verified_prefix": "B6",
+      "all_three_morse_characters_identified": false,
+      "morse_signal_status": "prefix_only_final_colour_unknown",
+      "visual_matches_transcript": true,
+      "morse_matches_known_transcript": true,
+      "visual_observed_seconds": [
+        20.233333333333334,
+        21.333333333333332
+      ]
+    }
+  ],
+  "result": {
+    "visual_symbols_verified": 12,
+    "morse_triplets_identified": 11,
+    "additional_verified_morse_prefix": "B6",
+    "unknown_final_morse_colour_preserved": true,
+    "raw_transcript_changed": false,
+    "fully_received_morse_characters": 34,
+    "additional_identified_truncated_character": "Y in video20 position6",
+    "unidentified_morse_characters": 1
+  },
+  "new_verified_fixed_phase_function_counterexample": {
+    "assumption": "At each ordinal phase p, the visible triplet is a fixed deterministic function of the Morse triplet, shared by every video, with no additional state.",
+    "first": {
+      "video": 1,
+      "position": 3,
+      "morse": "E3O",
+      "visual": "F2B",
+      "evidence": "recording_validation.json"
+    },
+    "second": {
+      "video": 20,
+      "position": 3,
+      "morse": "E3O",
+      "visual": "B5B",
+      "evidence": "this recording"
+    },
+    "conclusion": "Same input E3O at phase3 has two different outputs F2B and B5B; this direct fixed phase-conditioned function is impossible for the verified observations.",
+    "limit": "Other alignment, hidden state, changing tables and a different role for the two channels are not excluded."
+  }
+}

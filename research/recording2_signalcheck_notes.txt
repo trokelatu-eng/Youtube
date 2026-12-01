@@ -1,0 +1,105 @@
+UNABHÄNGIGE PRÜFUNG DER BEIDEN TONENDEN
+Neue Aufnahme: ScreenRecording_11-30-2026 22-00-17_1.mp4
+Stand: 30. November 2026. Nur Signalprüfung, kein eigener Gesamttranskript-Decoder.
+
+ERGEBNIS
+Beide terminalen Signale sind echte, starke ungefähr 1000-Hz-Tonimpulse.
+Der letzte Impuls des ersten Videos ist etwa 39–43 ms lang und endet abrupt.
+Der letzte Impuls des zweiten Videos ist bei lokaler Schwellenwahl etwa
+22–28 ms lang. Eine globale hohe Schwelle hatte nur seine lautere zweite
+Hälfte von etwa 10 ms erfasst. Dieser kürzere Zwischenwert beschreibt nicht
+die gesamte hörbare Pulsform.
+
+Die Untersuchung verwendet eine eigene erneute PCM-Extraktion der Original-
+Aufnahme. Es wurde kein erwarteter Morsetext zur Zuordnung der Endimpulse
+verwendet. Der andere Audiotrack untersucht die vollständige Zeichenfolge.
+
+METHODIK
+- Stereo-PCM aus dem Upload mit FFmpeg, 44100 Samples pro Sekunde.
+- Monomittel, rohe RMS-Hüllkurve über 45 Samples (rund 1 ms).
+- Unabhängiger Sinusfit zwischen 850 und 1150 Hz in vorgegebenen kurzen
+  End-, Referenz- und Ruhefenstern.
+- Schwellenvergleich relativ zur RMS-Amplitude eines unmittelbar vorherigen
+  normalen Tonimpulses. Dadurch wird der leisere Anfang der letzten Pulsform
+  nicht durch eine globale Amplitudenschwelle ausgeblendet.
+- Numerischer Wellenformplot wurde visuell kontrolliert.
+
+ERSTES TONENDE / VIDEO 20
+Das terminale Signal liegt ungefähr bei 9,440–9,483 s der Aufnahme.
+Die Dauer beträgt im Schwellenvergleich:
+  10 Prozent der lokalen Referenzamplitude: 42,99 ms;
+  30 Prozent: 41,47 ms;
+  50 Prozent: 40,14 ms;
+  70 Prozent: 38,98 ms.
+Der Endzeitpunkt ändert sich dabei nur wenig, ungefähr 9,4826–9,4828 s.
+Eine etwa 1000-Hz-Schwingung liegt bis unmittelbar vor dem abrupten Ende an.
+
+Im inneren Fenster 9,445–9,480 s:
+  RMS-Amplitude 0,36775;
+  bester Sinusfit 999 Hz;
+  99,64 Prozent der Signalenergie durch den Sinus erklärt.
+Im anschließenden Fenster 9,510–9,545 s beträgt die RMS-Amplitude nur etwa
+0,000000215. Es handelt sich nicht um ein schwaches Restgeräusch.
+
+Die davor beobachteten vollständigen Pulse derselben Endgruppe sind ungefähr
+68 ms, 22 ms und 67 ms lang. Das letzte Signal ist damit wesentlich länger
+als ein normaler Punkt und wesentlich kürzer als ein normaler Strich.
+Zusammen mit der Zeichenanalyse ist ein verkürzter Schlussstrich plausibel.
+Die reine Signalprüfung behauptet jedoch keinen ursprünglichen Solltext.
+
+Die Abstände der vier klaren terminalen Pulsanfänge liegen ungefähr bei
+92,63 / 45,35 / 91,23 ms. Als 4 / 2 / 4 Morse-Einheiten gelesen entsprechen
+sie 23,16 / 22,68 / 22,81 ms pro Einheit. Diese lokale Diagnose unterstützt
+eine Einheit um 22,8 ms; sie ersetzt nicht den globalen Fit aller Zeichen.
+Eine durchgehende 24-ms-Annahme wird dadurch nicht gestützt.
+
+ZWEITES TONENDE / VIDEO 27
+Der letzte Ton hat einen zunächst leiseren, dann lauteren Hüllkurvenabschnitt.
+Bei einer Schwelle von 50 Prozent der lokalen vorherigen Punkt-RMS beginnt
+er bei 21,2018 s und endet bei 21,2242 s: 22,40 ms.
+Bei 30 Prozent sind es 21,2000–21,2253 s: 25,31 ms.
+Bei 10 Prozent sind es 21,1983–21,2268 s: 28,48 ms.
+Erst höhere Schwellen teilen ihn wegen eines inneren Amplitudeneinbruchs in
+mehrere Teilstücke auf. Eine global gewählte hohe Schwelle kann deshalb nur
+ungefähr die lautere letzte Hälfte anzeigen.
+
+Im inneren Fenster 21,213–21,222 s:
+  RMS-Amplitude 0,27466;
+  bester Sinusfit 995 Hz;
+  98,70 Prozent der Signalenergie durch den Sinus erklärt.
+Der kleine Frequenzunterschied bei nur neun Millisekunden Fitfenster wird
+nicht als tatsächliche Frequenzänderung interpretiert; entscheidend ist der
+klare ungefähr 1000-Hz-Carrier. Der unmittelbar vorherige normale Punkt hat
+RMS 0,26723 und einen vergleichbaren Carrier.
+Im späteren Ruhefenster 21,245–21,265 s ist RMS nur 0,000179.
+Das letzte Signal ist daher ein erheblicher Tonimpuls und kein bloßer Klick.
+Die Stereokanäle sind nahezu identisch; sie sind keine unabhängigen Messungen.
+
+WAS SICH DARAUS NICHT ABLEITEN LÄSST
+Die beobachtete Form ist ungefähr punktlang. Ohne Kenntnis des ungekürzten
+Signals und des Entstehungswegs kann dennoch ein nach etwa einer Einheit
+abgeschnittener Strich nicht zuverlässig ausgeschlossen werden. Die Anfangs-
+schwingung eines Morsepunktes und -striches ist gleich; ein Schnitt samt
+Codec-/Hüllkurvenauslauf kann denselben kurzen Endverlauf ergeben. Die starke
+Modulation anderer Pulse macht eine alleinige Unterscheidung nach dem weichen
+Auslaufen zusätzlich unsicher.
+
+Bei der zusätzlichen Annahme eines vollständig erhaltenen ersten Punktes
+wären unter den sieben Farbbuchstaben R, I und V mögliche Präfixe. Das ist
+keine gesicherte Eingrenzung: Ein gekappter erster Strich lässt auch die
+anderen Farbbuchstaben offen. Eine vollständige Farbbuchstabenfolge ist in
+diesem Endstück nicht vorhanden. Deshalb weiterhin B6?, keine Farbe ergänzen.
+
+Die Aufnahme selbst enthält noch mehrere Sekunden nach diesem Tonende.
+Das zeigt nur, dass die hochgeladene Aufnahme nicht genau an dieser Stelle
+endet. Ob ein früherer Schnitt im ursprünglichen Video, in der Wiedergabe
+oder in der Audioverarbeitung entstand, ist mit der Wellenform allein nicht
+zu bestimmen. Änderungen der YouTube-Abspielgeschwindigkeit werden hier
+nicht behauptet; die sichtbaren Rasterwechsel liegen weiterhin etwa 1 s
+auseinander.
+
+DATEIEN
+recording2_signalcheck.py: wiederholbare Signalprüfung, Eingabe optional als
+  erster Kommandozeilenparameter; NumPy, SciPy, Matplotlib, FFmpeg.
+recording2_signalcheck_results.json: Messwerte, Schwellenläufe, Quellenhash.
+recording2_signalcheck_tails.png: reine Signalabbildung ohne fremde App-Inhalte.

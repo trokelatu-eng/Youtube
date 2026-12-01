@@ -1,0 +1,212 @@
+ARCUS GRID – SECHS TITELZIFFERN ALS ANFANGSSTELLUNG, DANACH FEEDBACK
+Runde 5, 30. November 2026. Untersuchung für Tobi / Kai.
+
+ERGEBNIS
+18.432 ausdrücklich definierte Zustandsregeln wurden ausgeführt. Sie ergeben
+auf den 563 streng unterstützten Originalpaaren tatsächlich 18.432 verschiedene
+Normalisierungsfolgen. Für jede Folge wurden drei Interpretationen einer
+gemeinsamen unbekannten Grundtabelle geprüft: insgesamt 55.296 Funktionsprüfungen.
+Kein Modell passt exakt, auch keines bereits auf die Videos 1 bis 48.
+
+Die Untersuchung prüft eine konkrete Familie von Zeilen-/Spaltenmechaniken.
+Sie widerlegt nicht alle denkbaren Rotoren, Zustände oder Nutzungen der Nummer.
+
+WARUM DIESER TEST NEU IST
+Die wörtlichen sechs Titelziffern stellen sechs einzelne Linien ein. Danach
+ändert sich das Gitter anhand der bereits beobachteten Ereignisse. Eine reine
+Anfangseinstellung wäre wegen wiederholter Eingaben mit verschiedenen Ausgaben
+innerhalb desselben Videos schon ausgeschlossen. Frühere Tests verwendeten
+andere Anfangsbedingungen oder globale Nummernverschiebungen; hier wird die
+vom Nutzer angesprochene Verbindung sechs Ziffern / sechs Linien ausdrücklich
+mit einer Fortschaltung kombiniert.
+
+DATEN UND UNABHÄNGIGKEIT
+Eingabe: recording_all_validation.json; der genaue Datei-Hash steht in der
+vor dem Lauf gespeicherten arcus_digit5_feedback_specification.json.
+Verwendet werden die 563 streng unterstützten vollständigen Tripelpaare.
+Die 13 ausgeschlossenen Stellen liegen sämtlich an Position 6. Alle für die
+Fortschaltung benötigten Positionen 1 bis 5 sind gewöhnlich identifiziert.
+Die unbekannte Schlussfarbe wird deshalb weder ergänzt noch als Zustand
+weitergetragen. Nach jedem Video wird anhand seiner Titelziffern neu begonnen.
+Die ursprüngliche CSV und die normalisierte Transkription bleiben unverändert.
+
+GENAUE MODELLFAMILIE
+1. Aus der geschriebenen Nummer 000001 bis 000096 werden sechs Ziffern gelesen.
+   Jede Ziffer wird für eine umlaufende Sechserlinie modulo 6 verwendet.
+   Dies ist keine Umrechnung der gesamten Zahl in eine Zahl zur Basis 6.
+
+2. Zuordnung zu den sechs Linien: sechs zyklische Ausrichtungen, jeweils
+   vorwärts oder rückwärts, insgesamt zwölf Zuordnungen. Positive und negative
+   Drehrichtung der Anfangseinstellung werden beide geprüft.
+
+3. Die Anfangseinstellung rotiert entweder sechs Zeilen oder sechs Spalten.
+   Die spätere Bewegung darf unabhängig davon Zeilen oder Spalten betreffen.
+   Somit sind auch gemischte, nicht miteinander vertauschbare Bewegungen erfasst.
+
+4. Nach jeder Phase 1 bis 5 wird genau eine Linie bewegt. Ihr Index wird aus
+   der aktuellen Morsezeile, Morsespalte, Bildzeile oder Bildspalte genommen.
+   Die Auswahl verwendet die beobachteten physischen Koordinaten vor dem Update.
+
+5. Sechs ausdrücklich vorgegebene Regeln für den Betrag:
+   - genau ein Schritt;
+   - die der ausgewählten Linie zugeordnete Anfangsziffer;
+   - Morsefarbe in ROYGBIV-Zählung 0 bis 6 oder 1 bis 7;
+   - Bildfarbe in ROYGBIV-Zählung 0 bis 6 oder 1 bis 7.
+   Der Betrag wird modulo 6 und mit beiden Vorzeichen geprüft. Eine Null
+   bedeutet tatsächlich keine Bewegung; es wird kein Ersatzschritt eingeführt.
+
+6. Bewegung betrifft nur das Morse-Gitter, nur das Bild-Gitter, beide gleich
+   oder beide gegensinnig. Im gegensinnigen Fall sind auch die Anfangsstellungen
+   gegensinnig. Es gibt keine getrennt angepasste geheime Einstellung je Video.
+
+Produkt: 12 Zuordnungen × 2 Anfangsvorzeichen × 2 Anfangsachsen × 2 Updateachsen
+× 4 Linienauswahlen × 6 Betragsregeln × 2 Updatevorzeichen × 4 Seitenmodi
+= 18.432 Parameterkombinationen.
+
+ABFRAGE, BEWEGUNG UND GRUNDTABELLE
+Die Ausgabe wird vor dem Update des aktuellen Ereignisses geprüft. Erst danach
+dürfen beide jetzt bekannten Beobachtungen den nächsten Zustand verändern.
+Die aktuelle Bildausgabe wird damit nicht vor ihrer eigenen Abfrage in den
+Zustand hineingerechnet. Es gibt kein solches Update nach der sechsten Phase,
+weil das nächste Video einen neuen Anfangszustand erhält.
+
+Die Zustände sind echte Permutationen der 36 Felder. Gespeichert wird für
+jede gegenwärtige physische Zelle das Etikett ihrer ursprünglichen Grundzelle.
+Ein beobachtetes Feld lässt sich damit direkt zur Grundzelle zurückverfolgen.
+Gemischte Zeilen-/Spaltenbewegungen werden in ihrer Reihenfolge komponiert;
+ihre Umkehr wird nicht durch bloßes Vorzeichenwechseln approximiert.
+
+Nach dieser Rückführung muss eine einzige unbekannte Funktion F beide
+Kanäle verbinden. F darf beliebig sein und muss hier nicht einmal bijektiv
+sein. Es wird kein Buchstabenalphabet, Klartext oder besonderes Latin-Square
+vorgegeben. Dieselbe normalisierte Eingabe mit zwei verschiedenen Ausgaben
+ist bereits ein hinreichender Gegenbeleg gegen ein bestimmtes Modell.
+
+Die Bewegung gilt gemeinsam für alle sieben Farben. Drei Deutungen werden
+getrennt geprüft:
+  volles Morsetripel → volles Bildtripel;
+  Morsekoordinate → Bildkoordinate;
+  volles Morsetripel → Bildkoordinate.
+Die letzten beiden berücksichtigen, dass die Farben Bewegung steuern könnten,
+ohne selbst als zu übersetzende Ausgabedaten zu dienen.
+
+NUMERISCHE ERGEBNISSE
+Interpretation            Exakte Modelle   Wenigste widersprüchliche Eingaben
+Tripel → Tripel                   0                       132
+Koordinate → Koordinate           0                        36
+Tripel → Koordinate               0                       128
+
+Die kleinste Zahl zu entfernender Beobachtungen, um überhaupt eine feste
+Funktion zu erhalten, beträgt je nach Interpretation 300, 412 bzw. 258 von
+563. Diese Minima können zu verschiedenen Parametern gehören; sie werden
+nicht als Vorhersageleistung oder Wahrscheinlichkeit interpretiert.
+Alle Varianten besitzen schon auf Videos 1 bis 48 einen Funktionswiderspruch.
+Es wurde daher kein angeblich erfolgreicher Trainingsfit oder neues,
+unberührtes Testset behauptet. Alle Daten waren bereits in früheren Runden bekannt.
+
+Das gesamte negative Ergebnis gilt auch ohne irgendeine Position 6:
+Die 563 strikten Paare bestehen aus 480 Paaren an Position 1 bis 5 und
+83 Paaren an Position 6. Selbst das Entfernen aller 83 Schlusspositionen
+kann keine der Varianten konsistent machen, weil ihre erforderlichen
+Mindestlöschungen sämtlich größer als 83 sind. Auf den 480 Paaren bleiben
+damit wenigstens 217 / 329 / 175 notwendige Löschungen, je nach obiger
+Interpretation. Dies sind analytische Untergrenzen, keine separat gemessenen
+Minima. Das Weglassen von Position 6 verändert keinen anderen Zustand:
+Position 6 führt keine weiteren Updates aus, und jedes Video startet neu.
+
+KONKRETER GEMISCHTER GEGENBELEG
+Modell 194:
+  Ziffern direkt A bis F; Anfangszeilen um die negativen Ziffern verschoben;
+  nach jedem Ereignis wird die durch die Morsespalte bestimmte Spalte
+  um einen Schritt negativ gedreht; beide Kanäle bewegen sich gleich.
+
+Video 1, Position 4: Morse E5R / Bild B3R.
+Video 5, Position 3: Morse A6R / Bild D1I.
+Nach Rückführung ergibt sich in beiden Fällen die gleiche Morse-Grundzelle
+F6R, aber die beiden Bild-Grundwerte B3R und D1I. Eine feste Grundtabelle
+kann F6R nicht gleichzeitig auf diese beiden Werte abbilden.
+Die Rohzeichen beider Stellen sind gewöhnlich identifiziert.
+
+UNABHÄNGIGE NACHRECHNUNG
+Ein getrennt geschriebener Simulator des Audit-Agenten speichert für jede
+Grundzelle deren aktuelle physische Koordinate und verschiebt die Zellen
+vorwärts. Er verwendet nicht die Inversen-Array-Helfer dieser Analyse.
+14 gezielt ausgewählte Modelle wurden über alle 563 Paare erneut normalisiert;
+alle 42 Projektionsfälle stimmen in sämtlichen gespeicherten Kennzahlen und
+im ersten Gegenbeleg exakt überein. Darunter sind Modell 194 und Modell 3267
+mit entgegengesetzter Bewegung beider Seiten und zyklisch versetzter
+Titelzuordnung. Die Auswahl deckt alle zwölf Titelordnungen, sechs
+Betragsregeln, vier Seitenregeln, vier Linienquellen, beide Vorzeichen und
+beide Achswechsel ab. Sie ist eine unabhängige Stichprobe der Implementierung,
+keine erneute vollständige Ausführung aller 18.432 Varianten.
+Alle 14 ausgewählten Modelle scheitern auch ausschließlich auf den 480
+gewöhnlich identifizierten Positionen 1 bis 5. Die gesonderten Nachrechnungen
+stehen in arcus_digit5_audit_replay.py und arcus_digit5_audit_replay.json.
+
+RÜCKRICHTUNG OHNE UNNÖTIGEN ZWEITEN SUCHLAUF
+Die ganze Familie in Richtung Bild → Morse hat einen gemeinsamen Gegenbeleg:
+  Video 000001, Position 1: Bild A6Y, Morse C5V.
+  Video 000061, Position 1: Bild A6Y, Morse B6Y.
+
+Die sechs geschriebenen Ziffern sind modulo 6 in beiden Videos gleich:
+0,0,0,0,0,1. Das bleibt bei jeder der geprüften Zuordnungen und Drehrichtungen
+so. Am ersten Ereignis hat noch kein Feedback stattgefunden. Dieselbe
+normalisierte Bildeingabe trifft auf zwei verschiedene Morsekoordinaten;
+eine gemeinsame Permutation kann deren Verschiedenheit nicht beseitigen.
+Damit scheitern auch die Koordinatenprojektionen der Rückrichtung.
+
+Dieser Beweis wird separat ausgewiesen und nicht als zusätzliche 55.296
+ausgeführte Modellberechnungen gezählt. Er benötigt die Annahme, dass der
+Startzustand ausschließlich aus diesen Ziffern modulo 6 stammt. Eine zusätzliche
+unreduzierte Nummer, eine andere Basisdarstellung oder global fortlaufende
+Historie wäre ein anderes Modell.
+
+ERGÄNZUNG: TITELZIFFER ALS WIEDERHOLUNGSZAHL
+Tobis nachgereichte Lesart: Die p-te Titelziffer gibt an, wie oft der Befehl
+des p-ten Signals ausgeführt wird. Für eine reine Zustandsfortschaltung mit
+dieser Wiederholungszahl gibt es einen allgemeinen Gegenbeleg, ohne weitere
+18.432 Varianten mit einem zusätzlichen Multiplikator auszuführen:
+
+  Video 000004, Position 3: Morse C5V / Bild A6Y.
+  Video 000064, Position 3: Morse C5V / Bild E3G.
+
+Die sechs Titelziffern modulo 6 sind in beiden Fällen 0,0,0,0,0,4. Außerdem
+sind die ersten vier geschriebenen Titelziffern jeweils Null. Wenn Null
+tatsächlich keinerlei Zustandsänderung ausführt, ist vor Position 3 noch
+kein signalabhängiger Befehl erfolgt. Der gemeinsame Grundzustand oder der
+aus Titelziffern modulo 6 gebildete Anfangszustand ist somit in beiden Videos
+gleich. Derselbe Morseinput C5V müsste dasselbe Bild liefern; A6Y und E3G
+widersprechen dem. Die konkreten Befehle müssen dafür nicht bekannt sein.
+Alle Zeichen beider Belegstellen sind gewöhnlich identifiziert und strikt
+für die Auswertung zugelassen.
+
+Dieser Beweis gilt nur, wenn weiterhin alle beobachteten Paare übersetzt
+werden sollen und Null vollständig zustandsneutral ist. Er gilt nicht für
+Auswahl-/Verwerfungsregeln, die Signale an Nullstellen überhaupt nicht als
+zu übersetzende Daten behandeln. Auch ein zusätzlicher Zustand, der trotz
+Null den Input, Output, die Historie oder eine unreduzierte Videonummer
+speichert, fällt nicht unter diesen Beweis. Solche Zusatzmechanismen müssen
+eigenständig festgelegt werden; sie sind nicht durch diesen Test ausgeschlossen.
+
+GRENZEN UND DATEIEN
+Nicht geprüft sind beliebige Linienpermutationen außerhalb der zwölf festen
+Zuordnungen, mehrere Bewegungen pro Ereignis, getrennte Farbschichten,
+beliebige verborgene Rotoralphabete, globale Zustände zwischen Videos und
+unbeschränkte nichtlineare Fortschaltungen. Ein völlig freier Schlüssel je
+Video/Position wäre lediglich eine Anpassung an die Daten.
+
+arcus_digit5_feedback_analysis.py: nachvollziehbarer Testcode.
+arcus_digit5_feedback_specification.json: genaue vorab gespeicherte Familie.
+arcus_digit5_feedback_results.json: alle 55.296 Ergebniszeilen mit Widerspruch.
+arcus_digit5_feedback_summary.json: kompakte Ergebnisse und konkrete Beispiele.
+arcus_digit5_feedback_notes.txt: dieser Methodenbericht.
+
+Die Ergebniszeilen nennen die zwei Indizes der widersprüchlichen Originalpaare
+in recording_all_validation.json sowie ihre normalisierten Werte. Die Zahlen
+verwenden die gleiche Zeilen-/Spalten-/Farbcodierung wie die Differenzrunde:
+7 × [6 × (Zeile−1) + Spaltenindex] + Farbindex, ROYGBIV=0..6.
+
+Wiederholung: python3 arcus_digit5_feedback_analysis.py.
+Benötigt werden nur Python-Standardmodule. Der Lauf erzeugt seine eigenen
+Spezifikations- und Ergebnisdateien neu; ein archivierter Stand sollte zuvor
+gesichert werden.

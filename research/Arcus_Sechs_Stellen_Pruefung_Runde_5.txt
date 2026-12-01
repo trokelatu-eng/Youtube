@@ -1,0 +1,158 @@
+ARCUS GRID – SECHS TITELSTELLEN UND WIEDERHOLUNGSZAHLEN
+Stand: 1. Dezember 2026 (Europe/Berlin). Untersuchung für Tobi / Kai.
+
+ERGEBNIS
+Die neue Idee wurde präzisiert und mit drei Agenten geprüft: Die sechs
+Titelziffern könnten sechs Rasterstellungen oder Wiederholungszahlen der
+sechs Ereignisse vorgeben. Die unten definierten einfachen Lesungen passen
+nicht. Daraus folgt keine allgemeine Widerlegung der sechsstelligen Struktur,
+keine Widerlegung aller Zustandschiffren und kein bestätigter Klartext.
+
+DATEN UND QUELLEN
+Die Grundlage ist die abgeschlossene Originalkontrolle aller 96 Videos aus
+Tobis sechs Screenrecordings. Alle 576 Bildtripel sind identifiziert. Von den
+Morsetripeln sind 570 akzeptiert, 563 für strenge Funktionsprüfungen geeignet
+und 557 ausschließlich mit gewöhnlichem Status identified versehen. Alle
+480 Paare an Position 1–5 sind gewöhnlich identifiziert. Die Unsicherheiten
+betreffen Enden; unbekannte Zeichen werden nicht durch die Community-Tabelle
+ergänzt. recording_all_validation.json dokumentiert jeden Einzelstatus.
+
+Die Rohquelle arcus_source.csv bleibt unverändert. SHA256:
+2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113
+
+1. TITEL ALS SECHS RASTERSTELLUNGEN
+Bei einer Verschiebung in Sechserlinien sind 0 und 6 dieselbe Stellung.
+Daher ergeben 000004 und 000064 beide den vollständigen Modulo-6-Startvektor
+(0,0,0,0,0,4). An Position 3 senden beide Videos C5V, zeigen aber:
+
+  Video 000004, P3: Morse C5V; Bild A6Y.
+  Video 000064, P3: Morse C5V; Bild E3G.
+
+Alle Zeichen dieses Gegenbelegs sind gewöhnlich identified.
+Eine deterministische Funktion ausschließlich aus Startvektor, Takt und
+aktuellem Eingang müsste dieselbe Ausgabe erzeugen. Das gilt unabhängig
+von einer gemeinsamen unbekannten Grundtabelle, einer festen Ziffernordnung
+und einem gemeinsamen festen Zusatzschlüssel wie 7117. Für diese notwendige
+Bedingung ist keine Aufzählung aller denkbaren Taktfunktionen erforderlich.
+
+Eine andere ausdrücklich geprüfte Konvention setzt 0 auf 0 und positive d
+auf (d−1) modulo 6. Dann starten 000020 und 000081 beide mit (0,0,0,0,1,0).
+Schon an Position 1 lautet der Morsewert jeweils F6Y, das Bild jedoch A6I
+beziehungsweise E1O. Hier kann eine spätere Rückkopplung nichts erklären.
+
+Wichtige Grenze: Vor Position 3 haben Video 4 und 64 unterschiedliche
+Morse-Vorgeschichten. Ein Zustand, der frühere Signale speichert, kann sich
+daher unterscheiden. Ebenso kann eine volle Dezimalzahl oder ein weiterer
+Umlaufzähler zusätzlich zur sichtbaren Modulo-6-Stellung unterscheiden.
+
+2. SIGNALABHÄNGIGE FORTSCHALTUNG
+Tatsächlich berechnet wurden 18.432 unterschiedliche Zustandsfolgen.
+Jeweils drei Deutungen der gemeinsamen Grundtabelle ergeben 55.296
+Funktionsprüfungen in Richtung Morse→Bild, nicht 55.296 verschiedene Rotoren.
+
+Die sechs Titelziffern modulo 6 stellen Zeilen oder Spalten ein. Zwölf feste
+Ziffernordnungen, beide Vorzeichen und beide Anfangsachsen sind enthalten.
+Nach Position 1–5 bewegt sich eine Linie, ausgewählt durch aktuelle
+Morsezeile/-spalte oder Bildzeile/-spalte. Der Betrag ist 1, die Titelziffer
+der gewählten Linie oder die Morse-/Bildfarbe in natürlicher 0er-/1er-Zählung.
+Anfangs- und Updateachse dürfen verschieden sein. Eine oder beide Seiten
+bewegen sich, gleich oder entgegengesetzt. Echte Zellpermutationen behandeln
+auch die nicht vertauschbare Mischung aus Zeilen- und Spaltenbewegungen.
+Die aktuelle Ausgabe wird immer vor ihrem eigenen Zustandsupdate geprüft.
+
+Ergebnisse:
+  Tripel→Tripel:      0 exakte Modelle; mindestens 300 nötige Löschungen.
+  Koordinate→Koordinate: 0 exakte Modelle; mindestens 412 nötige Löschungen.
+  Tripel→Koordinate:  0 exakte Modelle; mindestens 258 nötige Löschungen.
+
+Diese Mindestzahlen beziehen sich auf die 563 strengen Paare. Nur 83 davon
+liegen an Position 6. Selbst das Entfernen sämtlicher Schlusspositionen
+kann daher keine Variante retten. Die hergeleiteten Untergrenzen auf den
+480 gewöhnlich identifizierten Positionen 1–5 sind 217/329/175 Löschungen.
+Das sind analytische Untergrenzen, keine separat gemessenen Minima.
+
+Die Rückrichtung Bild→Morse scheitert unter diesem Reset-Modell bereits an
+Video 1 und 61: gleicher Modulo-6-Start, erstes Bild A6Y, aber Morse C5V/B6Y.
+Diese analytische Aussage wird nicht als zusätzlicher Suchlauf gezählt.
+
+Ein Audit-Agent rechnete 14 verschiedene Parametereinstellungen mit einem
+eigenen Vorwärts-Simulator über alle 563 Paare nach. Alle 42 Projektionsfälle
+stimmen in Kennzahlen und Gegenbelegen. Dies ist eine Implementierungsprobe,
+keine zweite vollständige Enumeration.
+
+3. EINE ALLGEMEINERE GRENZE FÜR REINE LINIENBEWEGUNGEN
+Wenn jede Seite nur innerhalb einer festen Achse bewegt wird und Farben
+erhalten bleiben, gibt es einen Beweis ohne eine bestimmte Rotorregel:
+Bei Spaltenbewegung bleiben Spalte und Farbe erhalten. Ein entsprechender
+Eingangstyp besitzt nur sechs mögliche ursprüngliche Zelladressen.
+Eine feste deterministische Grundfunktion kann daraus höchstens sechs
+verschiedene unveränderliche Ausgangstypen erzeugen. Die Originaldaten
+verlangen bei solchen Eingängen sieben oder mehr.
+
+Beispiel Morse-Spalte A/Farbe Y, bei Spaltenbewegung beider Seiten:
+  V6/P1  A5Y → C5B
+  V11/P4 A6Y → F5G
+  V12/P3 A4Y → E1B
+  V12/P5 A3Y → D4Y
+  V13/P4 A5Y → C5G
+  V15/P5 A6Y → E6G
+  V24/P1 A3Y → D5I
+Die sieben Ausgangsklassen C/B, F/G, E/B, D/Y, C/G, E/G und D/I sind
+verschieden. Alle acht Kombinationen aus beiden Achsen und Kanalrichtungen
+scheitern auf Position 1–5. Die Schrittweiten dürfen dabei beliebig von
+Zeit, Titel oder Vergangenheit abhängen. Beidseitig gemischte Achsen,
+veränderte Farben und Funktionen mit beiden aktuellen Kanälen als Eingaben
+sind ausdrücklich nicht von diesem Invariantenbeweis erfasst.
+
+4. TITELZIFFERN ALS WIEDERHOLUNGSZAHLEN
+Die wörtliche Auswahl bedeutet:
+  000001: sechstes Ereignis einmal.
+  000002: sechstes Ereignis zweimal.
+  000010: fünftes Ereignis einmal.
+  000012: fünftes Ereignis einmal, sechstes zweimal.
+Weil alle Titel mit 0000 beginnen, entfallen unter dieser Deutung stets
+die ersten vier Ereignisse. Das ist eine Folge dieser konkreten Lesung,
+kein Beweis, dass sie unmöglich sein muss.
+
+Es wurden genau acht Rechenvorschriften festgelegt und ausgewertet:
+gewichtete Morse-/Bildsumme, deren Differenz modulo 252/256, XOR beider
+Summen sowie wiederholtes Morse-XOR, Bild-XOR und gemeinsames XOR.
+Zahlenkonvention: z=7*(6*(Zeile−1)+Spaltenindex)+Farbindex,
+mit A..F=0..5 und ROYGBIV=0..6. Sie ist eine Annahme, kein rekonstruiertes
+Urheberalphabet. Eine positive unbekannte Summandenfarbe bleibt unbekannt;
+beim XOR können auch unbekannte Werte paarweise sicher verschwinden.
+
+Keine der acht Regeln erzeugt in Reihenfolge 1..96 eine vollständige Folge
+direkt druckbarer ASCII-Zeichen (32..126). Schon sichere Ergebnisse liegen
+außerhalb. Dies widerlegt nur diese direkte Ausgabelesung, nicht Gewichtungen
+als Zwischenstufe oder ein anderes zusätzlich definiertes Alphabet.
+
+Die stärkste XOR-Aussage benötigt überhaupt keine Alphabetannahme:
+  x XOR x = 0.
+Unter 000001..000096 haben 24 Titel ausschließlich gerade Ziffern. Deshalb
+ergeben diese 24 bei reinem wiederholtem XOR zwangsläufig 0. Das Verfahren
+allein kann somit keine 96 verschiedenen Codebuchzeichen liefern.
+Beispiel 000002: unbekanntes Morse C3? wird zweimal ausgewählt und hebt sich
+trotz unbekannter Farbe auf; Bild A1Y ebenso. Beide XOR-Ausgaben sind 0.
+
+Wiederholungen als Bewegungsbefehle müssen getrennt betrachtet werden.
+Falls die Null wirklich keinerlei Zustandsänderung bewirkt, pro Video aus
+dem gemeinsamen bzw. Modulo-6-Start begonnen wird und weiterhin alle sechs
+Paare erklärt werden sollen, greift der Beleg 4/64 an Position 3 erneut:
+Vorher wurde wegen der Nullziffern kein unterschiedlicher Befehl ausgeführt.
+Wer Nullpositionen verwirft oder dennoch ihre Signale im Zustand speichert,
+definiert ein anderes Modell; dieses wird dadurch nicht widerlegt.
+
+DATEIEN
+arcus_digit5_clock_*: notwendige Bedingungen für zeitgesteuerte Stellungen.
+arcus_digit5_feedback_*: Spezifikation, Simulation, sämtliche Ergebnisse.
+arcus_digit5_audit_*: Invarianten und unabhängige Implementierungsstichprobe.
+arcus_digit5_repeat_*: acht Ausleseregeln und alle 96 Einzelwerte.
+
+Die Daten waren aus früheren Untersuchungen bekannt. Vor dem Lauf abgelegte
+Spezifikationen machen sie nicht nachträglich zu einem unbekannten Testsatz.
+Hier werden konkrete Widersprüche dokumentiert, keine statistische
+Bestätigung einer bevorzugten Entschlüsselung.
+
+Die anschließend von Tobi vorgeschlagene Bitcoin-Spur ist gesondert in
+Arcus_Bitcoin_Spur_Runde_5.txt dokumentiert.

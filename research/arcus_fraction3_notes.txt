@@ -1,0 +1,135 @@
+ARCUS GRID – FRAKTIONIERUNG UND UMORDNUNG, RUNDE 3
+30. November 2026. Forschung für Tobi / Kai.
+
+ERGEBNIS
+Keine Entschlüsselung. Die neu geprüften einfachen Umordnungsmodelle liefern
+keine konsistente Verbindung zwischen Morse und Bild. Besonders nützlich sind
+zwei notwendige Häufigkeitsbedingungen: Sie schließen eine ganze Familie
+reiner Umordnungen aus, ohne wahllos nach lesbaren Textfragmenten zu suchen.
+
+DATEN
+576 Ereignisse aus 96 Videos. Alle Koordinaten und sichtbaren Farben bekannt;
+bei Video 27, Position 6 ist allein die Morsefarbe B6? unbekannt. Die zwölf
+Beobachtungen der Videos 1 und 7 wurden in einer früheren Runde unabhängig
+an Tobis Aufnahme bestätigt. Andere Werte stammen aus der Community-Tabelle.
+Das unbekannte Farbzeichen wird bei den Koordinatentests nicht ausgelassen.
+
+1. GANZE TRIPEL: AUCH BELIEBIGE UMSORTIERUNG LÖST DIE FESTE ERSETZUNG NICHT
+Eine reine Umordnung beliebiger Ereignisse, kombiniert mit einer festen
+bijektiven Umbenennung der 252 möglichen Tripel, muss die Häufigkeiten der
+Symbole erhalten. Das gilt unabhängig von der Reihenfolge oder Blocklänge.
+
+Im visuellen Stream kommt C5B neunmal vor. Im Morsestream erreicht dagegen
+kein Tripel mehr als acht Vorkommen. Alle sieben möglichen Ergänzungen von
+B6? wurden geprüft. Keine hebt ein Morsetripel auf neun Vorkommen; das stärkste
+mögliche B6-Tripel hätte nach Ergänzung sieben Vorkommen.
+
+Damit kann auch eine unbekannte beliebige globale Transposition plus feste
+bijektive Tripelsubstitution die vollständigen beobachteten Folgen nicht
+ineinander überführen. Eine nichtbijektive Zusammenlegung, sich ändernde
+Substitution oder zusätzliche Rechenschritte wären andere Modelle.
+Der Beleg hängt von der vollständigen Transkription ab, nicht nur Video 1/7.
+
+2. KOORDINATENZIFFERN: HÄUFIGKEITEN WERDEN NICHT ERHALTEN
+A..F und 1..6 wurden zunächst als die sechs Werte 0..5 gelesen. Eine reine
+Umordnung der zwölf Koordinatenziffern eines Videos muss ihre Häufigkeiten
+erhalten. Kein einziges der 96 Videos erfüllt das direkt.
+
+Bereits das geprüfte Video 1 hat folgende Häufigkeiten in der Reihenfolge
+der sechs Werte:
+  Morse:  1, 1, 3, 1, 4, 2
+  Bild:   1, 3, 1, 1, 3, 3
+Auch die sortierten Häufigkeiten unterscheiden sich. Selbst eine gemeinsame
+beliebige Umbenennung der sechs Ziffern zwischen den Kanälen kann das nicht
+reparieren. Diese notwendige Bedingung lässt die konkrete Umordnung innerhalb
+des Videos völlig frei; eine Sortierung nach Regenbogenfarben hilft hier nicht.
+
+Stärkere Variante: Für die Buchstaben- und Zahlenachse beider Kanäle wird
+jeweils eine eigene unbekannte, aber global feste Bijektion zugelassen.
+Die Vollständigkeit des Tests wurde auf zwei Arten geprüft:
+- Meet-in-the-middle über alle drei verbleibenden Achsenpermutationen nach
+  Fixieren eines gemeinsamen Alphabets (720^3 mögliche Kombinationen).
+- Unabhängiger kleinerer Häufigkeitsbeleg für den Gesamtstream: Die jeweils
+  720 relativen Zuordnungen der beiden Achsen erzeugen 720 unterschiedliche
+  sortierte Summenprofile für Morse und 718 für Bild. Keine Profile stimmen
+  überein. Das schließt jede globale reine Zifferntransposition unter diesen
+  vier festen Achsenalphabeten aus.
+
+Die globalen Achsenhäufigkeiten für eine unabhängige Nachrechnung sind:
+  Morse-Buchstaben: 118, 98, 93, 87, 85, 95
+  Morse-Zahlen:    101, 81,111,102, 82, 99
+  Bild-Buchstaben: 112, 87, 95, 88,109, 85
+  Bild-Zahlen:      82, 99,119, 68,106,102
+Für jede Seite werden die Werte einer Achse festgehalten und alle Permutationen
+der anderen addiert; anschließend wird das resultierende Sechsertupel sortiert.
+
+Wichtige Grenze: Für die Videos 1 und 7 allein bleiben unter vier getrennten
+Achsenalphabeten noch 208 Kombinationen übrig. Der allgemeinere Ausschluss
+beruht deshalb auf dem Gesamttranskript, nicht allein auf den geprüften Medien.
+Eine unbekannte nichtlineare Belegung der 36 Felder mit anderen Koordinaten
+zerstört diese Zifferninvarianten und liegt außerhalb dieses Tests. Ebenso
+wenig wird eine gemeinsame Vermischung von Farb- und Koordinatenziffern in
+einem anderen Alphabet ausgeschlossen.
+
+3. EXPLIZITE ACHSEN-FRAKTIONIERUNG MIT UNBEKANNTER AUSGABETABELLE
+Ein zusätzlicher Test erlaubt nach einer genau definierten Fraktionierung
+eine frei lernbare feste 36-Symbol-Ausgabetabelle. Zwei Transformationen:
+- Alle ersten Koordinatenkomponenten eines Blocks, dann alle zweiten
+  hintereinanderschreiben und daraus wieder Zweierpaare lesen.
+- Die ursprünglichen Zweierpaare flach lesen, die Folge halbieren und
+  die beiden Hälften als neue erste/zweite Komponenten zusammenfügen.
+Das sind die hier vollständig definierten Bifid-artigen Kandidaten.
+
+Geprüfte Blocklängen: 2, 3, 6, 12, 36, 96 und 576 Ereignisse; beide Richtungen
+Morse/Bild; vorab beide möglichen Richtungen jeder Koordinatenachse. Das ergibt
+112 Varianten plus zwei unveränderte Vergleichsfälle. Einige Varianten sind
+unter einer abschließenden Symbolumbenennung äquivalent, also keine 112
+voneinander unabhängigen Hypothesen.
+
+Keine Variante ergibt eine widerspruchsfreie feste Funktion. Nach Lernen der
+häufigsten Ausgabe je Eingabe ausschließlich aus Videos 1–48 erzielt die
+beste fraktionierende Variante 17 richtige Koordinaten unter 288 Ereignissen
+der zweiten Hälfte. Die unveränderten Koordinaten erreichen 23 in Richtung
+Morse -> Bild und 26 in Richtung Bild -> Morse. Es gibt keinen Vorhersagegewinn.
+Diese Maxima sind nachträgliche Modellvergleiche und keine eigenständigen
+Signifikanztests. Die Fraktionierung eines Blocks kann dessen gesamte Eingabe
+benötigen; eine echte Echtzeitvorhersage wird nicht behauptet. Insbesondere
+der 576er-Block übergreift die Hälfte und ist nur eine Offline-Transformation.
+
+4. REGENBOGEN-SORTIERUNG DER SECHS EREIGNISSE
+Innerhalb jedes Videos wurden sechs Ordnungen zugelassen: ursprüngliche
+Reihenfolge, Umkehrung, auf-/absteigende Morsefarbe und auf-/absteigende
+sichtbare Farbe. Bei gleichen Farben bleibt die ursprüngliche Reihenfolge
+erhalten. Quell- und Zielkanal können unterschiedlich geordnet werden.
+Danach gilt entweder direkte Paarung oder eine der beiden beschriebenen
+Fraktionierungen mit Blocklänge 6. Beide Kanalrichtungen: 216 Varianten.
+
+Keine ergibt eine konsistente feste Koordinatenfunktion. Von den 204 Varianten,
+die nicht bloß dieselben Paare auf beiden Seiten gleich umordnen, erreicht die
+beste eingefrorene Tabelle 16 von 288 richtigen Koordinaten in der zweiten
+Hälfte. Auch hier kein Gewinn gegenüber unveränderten Koordinaten.
+Bei einer Sortierung nach Morsefarbe wird das komplette Video 27 ausgelassen,
+weil die unbekannte Farbe seine Reihenfolge ändern könnte. Das ist nur bei
+diesem unabhängigen Sechserblock-Test erlaubt; aus einem fortlaufenden Stream
+wurde kein Ereignis entfernt.
+
+Ein noch allgemeinerer Test lässt innerhalb jedes Videos jede beliebige
+Umordnung ganzer Koordinaten sowie eine unbekannte feste bijektive Umbenennung
+der 36 Koordinaten zu. Die 96-dimensionalen Häufigkeitsprofile der Symbole
+können nicht aufeinander abgebildet werden. Schon Video 4 hat unvereinbare
+Wiederholungszahlen. Für entsprechend behandelte Farben scheitert die
+Wiederholungsform erstmals in Video 2. Auch beliebige andere Sortierschlüssel
+können diese notwendigen Bedingungen nicht ändern.
+
+EINORDNUNG
+Diese Runde schließt eng beschriebene Transpositions-/Fraktionierungsmodelle
+aus. Sie sagt nicht, dass die Regenbogenreihenfolge bedeutungslos ist. Eine
+veränderliche Tabelle, ein zusätzlicher Zustand, mehrere Verschlüsselungs-
+schritte, eine andere Nutzlast oder eine unbekannte innere Koordinatenbelegung
+bleiben möglich. Es gibt weiterhin keinen bestätigten Klartext.
+
+DATEIEN
+arcus_fraction3.py – reproduzierbarer Code, Python plus NumPy.
+arcus_fraction3_results.json – vollständige Modelle, Zahlen und Widersprüche.
+arcus_fraction3_summary.json – kompakte Laufzusammenfassung.
+Ausführen: python arcus_fraction3.py im Ordner mit arcus_data.json.

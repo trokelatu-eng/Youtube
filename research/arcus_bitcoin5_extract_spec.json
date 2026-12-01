@@ -1,0 +1,49 @@
+{
+  "task": "Predefined direct extraction from Bitcoin block identifiers and Merkle roots using the six coordinate/color events.",
+  "data": "recording_all_validation.json",
+  "block_data": "arcus_bitcoin5_blocks.json",
+  "mapping": "Video number n maps to block height n, for n=1..96. Block0 is not read. No offset search.",
+  "fields": ["id", "merkle_root"],
+  "grid": "row and column indices r,c are zero-based; q=6*r+c. D4 is reflection c->5-c optionally, then 0,1,2,3 clockwise quarter turns (r,c)->(c,5-r).",
+  "D4_orientations": 8,
+  "field_byte_order": "Normal means bytes.fromhex(the displayed 64-hex field); reversed means reverse the 32 bytes, not the 64 individual hex digits.",
+  "event_order": "Forward positions1..6 or reverse positions6..1 within every video; video order always1..96.",
+  "nibble_family": {
+    "index": "q in0..35 selects a zero-based hexadecimal digit of the 64-hex field after byte-order handling.",
+    "output": "Six selected nibbles per video, packed first nibble high:3 bytes per video and288 bytes per channel stream.",
+    "configuration_count": 64,
+    "configuration_count_product": "2 fields *8 D4 *2 event orders *2 byte orders",
+    "channels": ["morse", "visual"]
+  },
+  "bit_family": {
+    "indices": ["7*q+f", "36*f+q"],
+    "colors": "ROYGBIV has f=0..6; the only alternative is reversed f=6-f. No free permutations.",
+    "bit_orders": "Within the addressed byte, MSB first or LSB first; byte addressing follows the separate field-byte-order choice.",
+    "output": "Six selected bits per video. Concatenate videos1..96; pack first output bit as MSB of the first output byte:576 bits=72 bytes.",
+    "configuration_count": 512,
+    "configuration_count_product": "2 fields *2 index formulas *2 color orders *8 D4 *2 byte orders *2 bit orders *2 event orders",
+    "channels": ["morse", "visual", "positionwise_morse_XOR_visual"],
+    "relations": "On the563 fully strict input pairs, check whether Mbit=Vbit everywhere, whether Mbit XOR Vbit is globally constant0 or1, and whether that XOR is constant separately at each of the six event positions. Store exact witnesses; do not rank match rates."
+  },
+  "uncertainty": {
+    "accepted": "Known characters in the accepted morse transcription are used, including qualified readings. A question-mark color is evaluated at all seven colors; the extracted nibble or bit is known only if every candidate gives the same value.",
+    "strict": "Per-character statuses identified and identified_terminal_fragment are admissible. Other characters are unknown over their whole component domain. This leaves563 fully strict triplets; partially known triplets may still yield an invariant extracted value. Video95 position6 has an uncertain row digit due to timing distortion and therefore ranges over all six rows in this variant.",
+    "visual": "All576 visual triplets are known in both variants.",
+    "packing": "An output byte is known only if both nibbles, or all eight bits, are individually known. No guessed values and no inferred correlations among different unknown events."
+  },
+  "byte_addressing_check": "Separately test raw q as an index into32 bytes. Values32..35 are out of bounds. Count observed violations for each D4/channel/qualification. Do not repair with modulo, offsets, clipping, or wrapping.",
+  "direct_character_check": {
+    "printable_ASCII": "32..126 inclusive",
+    "ordinary_whitespace_separate": [9, 10, 13],
+    "other_ASCII_controls": "0..31 except9,10,13, and127",
+    "outside_7bit_ASCII": "128..255",
+    "success_condition": "Every byte known and either printable ASCII or ordinary whitespace. A known forbidden byte disproves this exact direct reading. Unknown bytes remain unknown.",
+    "not_a_success": "Representing each six-bit group as a Base64 alphabet symbol automatically produces96 Base64 symbols when all groups are known. Alphabet membership follows from the construction and is not evidence of a solution."
+  },
+  "limits": [
+    "No offsets, free color permutations, arbitrary byte transpositions, text scoring, dictionary search, or best-text ranking.",
+    "A failed direct ASCII reading does not exclude other downstream encodings or a different block selection.",
+    "The equality checks concern exactly the selected bits, not every possible link between image and sound.",
+    "Existing data are being checked; this is not a fresh holdout."
+  ]
+}

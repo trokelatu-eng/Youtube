@@ -1,0 +1,181 @@
+ARCUS GRID – AUDIOPRÜFUNG ALLER 96 VIDEOS
+Stand: 30. November 2026. Für Tobi / Kai.
+
+UMFANG UND ERGEBNIS
+Alle sechs langen Bildschirmaufnahmen wurden vollständig analysiert. Anhand
+der getrennt aus dem Bild gelesenen Titel sind sämtliche Videos 1 bis 96
+jeweils einmal vollständig vorhanden. Dazu kommt ein vorzeitig abgebrochener
+Aufruf von Video 59 in der vierten Datei, vor den vollständigen Videos 58/59.
+Dieser kurze Aufruf enthält F und den Anfang der Ziffer6; er ist keine weitere
+vollständige Videowiedergabe.
+
+In den 96 vollständigen Wiedergaben wurden 1728 Zeichenregionen gefunden:
+96 x 6 Tripel x 3 Zeichen. 1722 Zeichen und damit 570 vollständige Tripel
+sind unter den unten genannten Prüfgrenzen identifizierbar. Identifizierbar
+bedeutet nicht, dass jeder letzte Ton vollständig empfangen wurde. Einige
+Farben sind aus einem ausreichenden Präfix lesbar; andere Enden werden nur
+unter der gewöhnlichen Annahme eines regulär abgeschlossenen Morsezeichens
+gelesen. Eine Ziffer in Video95 hat eine zusätzliche Timingqualifikation.
+
+Sechs Schlussfarben bleiben aus diesen Aufnahmen nicht eindeutig bestätigt:
+  Video2:  C3?; G/O passen zum gekürzten Ende.
+  Video27: B6?; nur ein ungefähr punktlanger Anfangston.
+  Video54: E1?; unvollständiges Schlusszeichen, B bevorzugt, aber ein gekürzter
+           längerer dritter Ton, darunter Y, ist nicht sicher ausgeschlossen.
+  Video71: F4?; G/O bei abruptem Ende und Schwellenempfindlichkeit.
+  Video72: D1?; zwei punktartige Töne am Kappbereich, I als vollständige Form
+           passend, aber eine gekürzte längere Farbe nicht sicher ausgeschlossen.
+  Video93: A1?; G/O bei verzerrtem kurzen Schlussfragment.
+
+Das bedeutet NICHT, dass die fünf zusätzlich fraglichen Farben im Transkript
+falsch wären. Sie sind durch diese Aufnahme lediglich nicht eindeutig
+unabhängig bestätigt. Die ursprüngliche CSV und arcus_data.json bleiben
+unverändert. Kein belastbarer neuer Transkriptfehler wurde nachgewiesen.
+Alle akzeptierten bekannten Zeichen stimmen beim anschließenden Vergleich.
+
+UNABHÄNGIGKEIT UND METHODIK
+recording_all_audio_decode.py liest weder arcus_data.json noch eine andere
+Datei mit erwarteten Morsefolgen. Die vollständigen Signal-Kandidaten wurden
+vor dem Tabellenabgleich gespeichert; Zeitpunkt in der Ergebnisdatei:
+2026-11-30T21:58:46.487883+00:00. Die Videonummern stammen anschließend aus
+dem unabhängigen sichtbaren Titelabgleich, nicht aus angenommener Reihenfolge.
+
+Eine vollständige menschliche Verblindung lag nicht vor: Aus früheren
+Untersuchungen waren Beispiele aus 1/7/20/27 bekannt, und der Prüfwunsch nach
+den wiederholten Gruppen von Video28 wurde mitgeteilt. Keine erwartete
+Transkriptfolge wurde jedoch als Eingabe für den Decodierungsalgorithmus
+verwendet. Eine Nachprüfung nach dem Vergleich wird ausdrücklich als solche
+ausgewiesen und nicht nachträglich als ursprüngliche Blindlesung bezeichnet.
+
+Für die Zeichenlesung wurde Mono-Audio auf8kHz abgetastet, die5ms-RMS-Hüllkurve
+mit1ms-Schritten ausgewertet und anhand langer Stille in Zeichen unterteilt.
+Die Startzeitpunkte ergeben unabhängig vom Text ein regelmäßiges Zeitraster,
+das frei zwischen19 und26ms pro Einheit gesucht wurde. Anschließend wurden
+alle Buchstaben A–Z und Ziffern0–9 als Impulsvorlagen verglichen. Das aus
+der Aufgabenstruktur bekannte Positionsalphabet A–F /1–6 /ROYGBIV wurde
+zusätzlich, getrennt vom allgemeinen Alphabet, ausgewertet.
+
+Die beiden Pegelschwellen12% und15% des99%-RMS-Pegels jeder Datei liefern in
+jedem Vollblock18 Zeichenregionen. Eine erste10%-Schwelle hatte in Video80
+zwei mittlere Zeichen zusammengefasst; das war kein fehlendes Schlusszeichen.
+Der Restpegel zwischen den Zeichen liegt knapp über jener ersten Schwelle.
+Weitere Schwellen0,08 bis0,25 sind mit ihren Regionszahlen dokumentiert.
+Sehr niedrige oder hohe Schwellen können Regionen verbinden oder teilen.
+
+RECHTECKVORLAGEN UND KONTROLLIERTE NACHPRÜFUNG
+Rechteckvorlagen sind bei weichgezeichneten oder modulierten Tönen begrenzt:
+In vier Stellen bevorzugte das erste Modell G gegenüber dem tatsächlich
+gestützten B, weil Tonreste die Pausen zwischen den drei Punkten füllten.
+Betroffen: Video21 Zeichen3, Video40 Zeichen6, Video44 Zeichen3,
+Video77 Zeichen9. Manuell sind nach dem ersten Strich drei getrennte
+Punktspitzen erkennbar. Ein zusätzliches Modell mit geglätteten Impulsenergien,
+freier lokaler Einheit19–26ms und angepasster Amplitude wählt jeweils B
+auch im uneingeschränkten Alphabet. Der Unterschied ist dokumentiert,
+nicht durch Übernahme des Tabellenwerts verborgen worden.
+
+Die zusätzliche Prüfung wurde nach einer rein signalbasierten Regel über
+alle22 auffälligen Nichtschlusszeichen geführt: Unterschiede zwischen freiem
+und Rollenalphabet, hoher Rechteckfehler oder geringer Kandidatenabstand.
+Alle Kandidaten bleiben erhalten. Die Kosten sind keine kalibrierten
+Wahrscheinlichkeiten. Auch ein flexibleres Modell kann überanpassen:
+Bei Video71 Zeichen12 kann etwa ein künstlich schnelleres Y einen Teil der
+Modulation erklären; drei lange Tonregionen und der unabhängig gemessene
+Zeittakt stützen jedoch O. Daher wird nicht jede bessere freie Anpassung
+automatisch als Buchstabenänderung übernommen.
+
+VIDEO95, ZIFFER IM LETZTEN TRIPEL
+Die erste enge Rechteckanpassung bevorzugte3 knapp vor2. Die empfangene Form
+zeigt zwei kurze und drei lange Tonregionen; das geglättete Ziffernmodell
+bevorzugt2 klar. Die lokale Zeitfolge ist dabei gestört. Im uneingeschränkten
+Alphabet kann J ebenfalls einen Teil der Form erklären. Die akzeptierte2
+wird deshalb als Identifikation innerhalb des etablierten Ziffernalphabets
+mit Timingverzerrung markiert, nicht als vollkommen sauberes Muster.
+Sie stimmt mit dem Transkript überein. Kein korrigierter Tabellenwert folgt.
+
+ENDEN UND REGULÄRE ABSCHLUSSANNAHME
+Bei vollständigen I- oder G-Formen kann ein ausschließlich rechtszensiertes
+Modell stets noch ein längeres Zeichen annehmen: I ist Präfix von V, und
+ein abgeschnittener letzter Strich von O kann einem Punkt von G ähneln.
+Ein solches Modell darf nicht jedes vollständig ausklingende Zeichen ohne
+weitere Evidenz automatisch für unbekannt erklären.
+
+Die Videos24,56,57,77,86 und92 zeigen vollständige, ausklingende I/G-Formen
+vor dem gemeinsamen Kappbereich der langen Signale. Diese sind als lesbar
+unter gewöhnlicher Morse-Abschlussannahme geführt. Die strenge zensierte
+Alternative ist gespeichert. Eine beliebig gewählte frühere Beschneidung im
+Original lässt sich logisch nicht ausschließen. Diese Annahme ist explizit,
+statt eine exakt beweisbare Urheberabsicht vorzutäuschen.
+
+Video28 ist mit C3G / C3G am Ende vereinbar und die letzte Form zeigt zwei
+Striche und einen vollständigen Punkt. Eine genau an dessen Ende liegende
+Originalbeschneidung ist mathematisch nicht ausgeschlossen. Für besonders
+strenge kryptographische Ausschlüsse sind Wiederholungen vor dem Videoende
+besser geeignet, etwa die separat visuell geprüften Gruppen1/4 von Video64.
+
+ZEITMESSUNG UND SONDERFÄLLE
+Die Punkteinheiten reichen ungefähr von21,923 bis24,009ms. Viele Videos liegen
+bei ungefähr24ms; zahlreiche lange Folgen laufen schneller. Die schon zuvor
+gemessenen Einheiten von Video20 (~22,85ms) und27 (~22,35ms) werden reproduziert.
+Der Zusammenhang mit Nachrichtenlänge ist eine gesonderte Auswertung; diese
+Audioanalyse behauptet daraus weder eine Erzeugungsregel noch einen Schlüssel.
+
+RMS-Grenzen umfassen Anstiegs-/Abfallflanken und liefern etwas kürzere reine
+Stille als idealisierte3-/7-Einheiten-Morseabstände. Die folgenden auffälligen
+Zeitabweichungen sind in den Fits ausdrücklich behandelt:
+
+- Video56: Nach Zeichen16 ist die gemessene Pause ungefähr45ms. Die folgenden
+  Zeichenanfänge liegen ungefähr23,6ms vor der Fortsetzung des bisherigen
+  Rasters. Die Einheit wird nur aus den ersten16 Zeichenanfängen geschätzt;
+  es wird keine exakt gelöschte ganze Einheit als Tatsache vorausgesetzt.
+- Video69: Nach Zeichen15 beträgt die gemessene Pause ungefähr257ms. Sie ist
+  mit vier zusätzlichen Einheiten gegenüber einer normalen Tripelpause
+  vereinbar. Diese vier Einheiten sind im angegebenen Startzeitmodell ergänzt.
+- Video95: Nach dem zeitlich verzerrten17. Zeichen liegt Anfang18 ungefähr
+ 19,7ms früher. Die Einheit wird aus den ersten17 Anfängen bestimmt. Die
+  Störung liegt nicht in einer entsprechend außergewöhnlichen Zeichenpause.
+
+Quelle, Wiedergabe und Bildschirmaufnahme sind als Ursachen nicht trennbar.
+Die Abweichungen sind kein nachgewiesener zusätzlicher Nachrichtencode.
+
+TONFREQUENZ
+Eine zusätzliche Spektralprüfung verwendet das ursprüngliche44,1kHz-Audio,
+nicht die für die Zeichenanalyse heruntergerechnete Fassung. In jedem der96
+Vollblöcke liegt mindestens99,897% der Hann-gewichteten Signalenergie zwischen
+900 und1100Hz. Die stärksten FFT-Bins liegen ungefähr zwischen994 und1002Hz.
+Damit dominiert überall ein Träger um1kHz. Kleine Peakverschiebungen bei
+modulierten/verarbeiteten Signalen sind kein Beleg für diskrete Frequenzzeichen.
+Eine erschöpfende Suche nach jeder denkbaren schwachen Nebenmodulation ist
+damit nicht durchgeführt oder behauptet.
+
+DATEIEN
+recording_all_audio_independent.json: ursprüngliche signalgesteuerte Kandidaten.
+recording_all_audio_decode.py: zugehörige Decodierung ohne Transkriptzugriff.
+recording_all_audio_refinement.json / _refine.py: zusätzliche22-Zeichen-Prüfung.
+recording_all_audio_analysis.json / _finalize.py: qualifizierte Schlussfolgerungen,
+  Titelzuordnung, Timing, Frequenzübersicht und anschließender Tabellenvergleich.
+recording_all_audio_character_timings.tsv: Zeichen, Zeiten, Status und Begründung.
+recording_all_audio_video_summary.tsv: alle96 Videos mit Folge und Tempo.
+recording_all_audio_overview.png: sechs komplette Audioübersichten.
+recording_all_audio_unresolved_tails.png: die sechs offen gelassenen Schlussfarben.
+recording_all_audio_model_review.png: fünf korrigierte erste Modellentscheidungen.
+
+Die ursprüngliche recording_all_audio_blocks_independent.json ist eine erste
+Segmentierungsdiagnostik, die zur unabhängigen Titelzuordnung diente. Ihre
+erste17-Regionen-Zählung bei Video80 ist nicht das finale Ergebnis. Die
+abschließenden18 Regionen stehen in recording_all_audio_analysis.json.
+
+WIEDERHOLUNG
+Benötigt werden Python, NumPy, SciPy, Matplotlib und ffmpeg. Die sechs
+Original-MP4-Dateien unter ihrem vollständigen Namen in upload/ bereithalten.
+Sie bleiben getrennte Tobi-Uploads und sind nicht Bestandteil dieses Archivs.
+Die unabhängig erzeugte Titelzuordnungsdatei wird ebenfalls benötigt.
+
+1. python3 recording_all_audio_decode.py
+2. python3 recording_all_audio_decode.py --threshold-fraction .15 --output recording_all_audio_work/threshold15_independent.json
+3. python3 recording_all_audio_refine.py
+4. python3 recording_all_audio_finalize.py
+
+Der Ordner recording_all_audio_work/ enthält erzeugbare Zwischenprodukte.
+Neue Läufe überschreiben Ergebnisdateien und ihre Zeitstempel; den archivierten
+Originalstand daher vorher kopieren. Der Quelltranskript-Hash wird durch diese
+Auswertung nicht verändert.

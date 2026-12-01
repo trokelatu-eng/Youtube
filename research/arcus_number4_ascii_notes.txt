@@ -1,0 +1,113 @@
+ARCUS GRID – ZUSATZPRÜFUNG: 96 VIDEOS UND ASCII
+30. November 2026. Forschung für Tobi / Kai.
+
+FRAGE UND BEGRIFF
+Tobi schlägt vor, die Anzahl von 96 Videos mit einem ASCII-Zeichenbereich
+zu verbinden. ASCII 32 bis 126 enthält einschließlich des Leerzeichens
+95 druckbare Zeichen. Der Bereich 32 bis 127 hat zwar 96 Werte, doch 127
+ist DEL und kein druckbares Zeichen. Primärquellenbeleg: RFC 20, Codetabelle
+SP an 2/0, ~ an 7/14 und DEL an 7/15:
+https://www.rfc-editor.org/rfc/rfc20
+Der Hauptagent hat diese Quelle geprüft. Diese Datei dokumentiert die Rechnung
+und den Vergleich mit den Rätseldaten.
+
+Die Anzahl 96 macht eine Deutung als Zeichenmenge prüfenswert, bestimmt sie
+aber nicht. Sechs Ereignisse in 96 Videos sind ebenso eine Nachricht mit
+96 Blöcken oder 576 Einzelereignissen. Welche Ebene ein Zeichen darstellt,
+muss durch die Kodierung belegt werden.
+
+1. DIREKTE BESCHRIFTUNG DURCH DEN VIDEOINDEX
+Bei Code = Videonummer + 31 ergibt sich:
+  Video 1  -> ASCII 32, SPACE;
+  Video 95 -> ASCII 126, ~;
+  Video 96 -> ASCII 127, DEL.
+Damit entstehen 95 druckbare Zeichen und einmal DEL.
+
+Bei Code = Videonummer + 32 ergibt sich:
+  Video 1  -> ASCII 33, !;
+  Video 95 -> ASCII 127, DEL;
+  Video 96 -> 128, außerhalb von 7-Bit-ASCII.
+Hier bleiben 94 druckbare ASCII-Zeichen, einmal DEL und ein Wert außerhalb.
+
+Diese Zuordnungen sind mögliche vorgegebene Beschriftungen der Videos, keine
+Entschlüsselung: Sie verwenden kein einziges Bild- oder Morsezeichen. In
+aufsteigender Videoreihenfolge liefern sie nur die gewählte Zeichenreihenfolge.
+
+Eine zyklische Variante 32 + ((n-1+k) modulo 96) ist mathematisch konsistent.
+Alle 96 Verschiebungen k ergeben weiterhin dieselben 96 Codes, darunter
+95 druckbare und einmal DEL. Die Anzahl der Videos unterscheidet keine dieser
+Verschiebungen und liefert daher auch keinen bevorzugten Startwert.
+
+2. SIND DIE SECHSERBLÖCKE WIEDERHOLTE CODEWÖRTER?
+Geprüft wurde die unveränderte Transkription mit 96 Videos. Ein Codewort
+besteht hier exakt aus den sechs aufeinanderfolgenden Ereignissen eines Videos.
+Die Titelnummer wird nicht in das Codewort aufgenommen.
+
+Blockinhalt                         Verschiedene Folgen    Wiederholungen
+Sechs vollständige Bildtripel              96                    0
+Sechs Morsetripel                          96                    0
+Sechs Bildkoordinaten                      96                    0
+Sechs Morsekoordinaten                     96                    0
+Sechs Bildfarben                          96                    0
+Sechs Morsefarben                         96                    0
+
+Bei den Morsetripeln bzw. Morsefarben ist das einzige fehlende Farbzeichen
+B6? in Video 27 ausdrücklich berücksichtigt. Alle sieben möglichen
+Ergänzungen wurden geprüft. Jede Ergänzung lässt 96 unterschiedliche Folgen
+übrig. Bei vollständigen Morsetripeln folgt das schon aus den unterschiedlichen
+Koordinatenfolgen, unabhängig von jeder Farbergänzung.
+
+Die spätere Originaltonprüfung findet weitere teilweise mehrdeutige Endfarben.
+Der robuste Befund zu vollständigen Morsecodewörtern hängt nicht von diesen
+Farben ab, weil bereits die Koordinatenfolgen eindeutig verschieden sind.
+Die Zählung der reinen Morsefarbfolgen bleibt dagegen eine Rechnung am
+unveränderten Transkript und darf nicht pauschal als vollständiger eindeutiger
+Originaltonbefund bezeichnet werden.
+
+3. WAS DAS FÜR EIN VIDEO = EIN ZEICHEN BEDEUTET
+Eine solche Kodierung bleibt grundsätzlich möglich. Mit einer einfachen
+bijektiven Ersetzung wären jedoch alle 96 ausgegebenen Zeichen verschieden.
+Es gibt keine wiederholten Sechsercodewörter, aus denen sich ein wiederholtes
+Zeichen und dadurch ein Wort- oder Häufigkeitsmuster ableiten ließe.
+
+Wären die 96 Labels ausdrücklich die Codes 32..127, gäbe es ohne weitere
+Bindung 96! mögliche bijektive Belegungen. Jede hätte genau dieselbe Eigenschaft,
+dass alle Labels einmal vorkommen. Eine nur anhand dieser Einmaligkeit
+ausgewählte Belegung wäre nicht überprüfbar.
+
+Eine injektive Zuordnung von 96 Codewörtern zu lediglich 95 druckbaren
+ASCII-Zeichen ist dagegen schon wegen der Anzahl unmöglich. Mehrere verschiedene
+Codewörter könnten aber dasselbe Klartextzeichen bedeuten, etwa bei homophoner
+oder zustandsabhängiger Kodierung. Dann gelten die Grenzen einer einfachen
+bijektiven Ersetzung nicht. Auch ein zusätzliches Steuer-/Trennzeichen oder
+ein Codebuch mit einem Beispiel pro Zeichen wäre eine andere Interpretation.
+
+Insbesondere könnten die 96 Videos selbst 96 Alphabet- oder Codebucheinträge
+sein, statt eine Nachricht aus 96 Zeichen zu bilden. Dann wären fehlende
+Wiederholungen erwartbar und kein Gegenbeleg. Die Festlegung Video n = ASCII
+n+31 wäre dabei aber eine unbewiesene Known-Plaintext-Annahme: Man würde die
+Klartextlabels vorgeben, bevor die Regel ihrer Kodierung belegt ist. Weder die
+Farben noch die Rasterfolgen werden allein wegen ihrer Anzahl zum ASCII-Alphabet.
+
+Es wurde keine beliebige Zeichenbelegung gelernt und nicht nach passenden
+Wörtern gesucht. Der Test untersucht nur den Indexvorschlag und tatsächlich
+vorhandene Wiederholungen. Er erklärt weder die interne Struktur der sechs
+Ereignisse noch schließt er eine daraus ableitbare Zeichenkodierung aus.
+
+ERGEBNIS
+96 ist mit 95 druckbaren ASCII-Zeichen plus DEL zahlenmäßig vereinbar.
+Diese Übereinstimmung allein identifiziert das Alphabet nicht. Die direkte
+Indexzuordnung schreibt das Alphabet nur der Reihe nach an die Videos.
+Alle beobachteten Sechsercodewörter sind unterschiedlich; ohne eine begründete
+Regel für deren innere Struktur oder einen unabhängigen Schlüssel lässt sich
+aus den Blockwiederholungen keine feste Zeichenbelegung bestimmen.
+
+DATEIEN
+arcus_number4_ascii.py: reproduzierbare Zählung, Python-Standardbibliothek.
+arcus_number4_ascii.json: Codewortvergleiche, alle unbekannten Farbergänzungen,
+  Indexzuordnungen und 96 zyklische Indexvarianten.
+arcus_number4_ascii_notes.txt: dieser Bericht.
+Aufruf: python3 arcus_number4_ascii.py
+
+Quelle: arcus_data.json; Rohtranskript unverändert.
+CSV-SHA256: 2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113

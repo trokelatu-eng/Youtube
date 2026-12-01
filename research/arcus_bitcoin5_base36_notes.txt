@@ -1,0 +1,101 @@
+ARCUS GRID – BEGRENZTE BASE36-PROBE FÜR EINE BLOCKHÖHE JE VIDEO
+30. November 2026. Untersuchung für Tobi / Kai.
+
+ERGEBNIS
+Keine der 3.072 berechneten Zahlen liegt bei höchstens 1.000.000.
+Damit liegt auch keine bei höchstens 400.000. Das verwirft die hier genau
+definierte direkte Lesung als kleine Blockhöhe. Es widerlegt keinen anderen
+möglichen Zusammenhang des Rätsels mit Bitcoin oder sechs einzelnen Blöcken.
+
+Geprüfte Lesung:
+Aus jeder der sechs Koordinaten eines Videos wird genau eine Zahl q von
+0 bis 35. Für zeilenweise Nummerierung gilt q=6*(Zeile-1)+Spaltenindex,
+wobei A den Spaltenindex 0 und F den Spaltenindex 5 hat.
+Die sechs q werden als sechs Base36-Ziffern einer einzigen Zahl gelesen:
+
+  H = q1*36^5 + q2*36^4 + q3*36^3 + q4*36^2 + q5*36 + q6.
+
+Es wurden genau die acht Symmetrien des Quadrats und beide Leserichtungen
+geprüft, getrennt für Morse und Bild: 96*8*2*2=3.072 Zahlen.
+Spaltenweise Nummerierung q=6*Spaltenindex+(Zeile-1) ist bereits durch die
+Transposition unter den acht Symmetrien enthalten und wird nicht doppelt gezählt.
+Farben wurden in dieser Probe ausdrücklich nicht benutzt. Es gab keine
+Farbverschiebungen, Titeloffsets, frei angepassten Alphabete, Modulo-Reduktion,
+Sprachbewertung oder zusätzliche freie Permutation der sechs Ereignisse.
+
+SPANNWEITEN
+Kanal    Minimum       Maximum          Anzahl <=1.000.000   Anzahl <=400.000
+Morse    1.045.014     2.175.737.321     0                    0
+Bild     2.344.047     2.174.438.288     0                    0
+
+Das globale Minimum stammt aus Video 75, Morse, vorwärts, 270°-Orientierung:
+Base36-Ziffern [0,0,22,14,12,6] ergeben 1.045.014.
+Das Bild-Minimum stammt aus Video 34, rückwärts, 180°-Orientierung:
+[0,1,14,8,24,15] ergeben 2.344.047.
+Sämtliche Einzelwerte und die Spannweiten aller 32 Kanal/Orientierung/
+Leserichtung-Kombinationen stehen in der JSON-Datei.
+
+WARUM DIE ZAHLEN ZU GROSS WERDEN
+Schon eine führende Ziffer 1 hat das Gewicht 36^5=60.466.176.
+Selbst die zweite Stelle hat das Gewicht 36^4=1.679.616.
+Eine Zahl von höchstens 1.000.000 müsste deshalb mit zwei Nullen beginnen.
+
+Bei einer der acht Rasterorientierungen hat genau eine ursprüngliche Ecke
+den Wert 0. Die ersten beiden gelesenen Koordinaten müssten also zweimal
+dieselbe Ecke sein. Unter allen 96 Videos und beiden Kanälen erfüllt allein
+Morse in Video 75 vorwärts diese notwendige Bedingung: F1, F1.
+
+Nur zwei Orientierungen setzen diese Ecke auf 0:
+  270°:             [0,0,22,14,12,6] -> 1.045.014.
+  Links-rechts:     [0,0,27,14,2,1]  -> 1.277.929.
+
+Schon die dritte Ziffer reicht für den Ausschluss:
+  22*36^3 = 1.026.432 > 1.000.000;
+  27*36^3 = 1.259.712 > 1.000.000.
+Damit hängt dieser Ausschluss nicht von den folgenden drei Ereignissen ab.
+Die entscheidenden ersten drei Morsekoordinaten sind gewöhnlich identifiziert.
+
+EINFACHE GEGENBELEGE GEGEN EINE PASSENDE HÖHE IN JEDEM VIDEO
+Video 2, Position 1: Morse A3O und Bild F5B sind beide keine Ecken.
+Keine Rasterdrehung oder Spiegelung kann sie deshalb zur Ziffer 0 machen.
+Für vorwärts gelesene Zahlen gilt über alle acht Orientierungen:
+  Morse mindestens 2*36^5=120.932.352;
+  Bild mindestens 1*36^5=60.466.176.
+Alle drei Morsezeichen dieser Position sind gewöhnlich identifiziert.
+
+Für rückwärtige Lesung liefert Video 4, Position 6 einen vollständig
+gewöhnlich identifizierten Gegenbeleg: Morse D4R und Bild F3R.
+Über alle Orientierungen sind die entsprechenden Untergrenzen
+846.526.464 im Morsekanal und 120.932.352 im Bildkanal.
+Ein P1-Beleg allein könnte eine rückwärtige Lesung nicht ausschließen,
+weil P1 dort die niedrigste statt der höchsten Stellenwertposition besitzt.
+
+DATENQUALITÄT UND GRENZEN
+Alle 576 Koordinatenpaare sind in der Arbeitsdatei vorhanden.
+575 Morsekoordinatenpaare tragen bei beiden Zeichen den Status identified.
+Bei Video 95, Position 6, B2V ist die Zeile 2 mit
+identified_with_timing_distortion qualifiziert. Die Spalte B ist identified.
+Auch bei jeder anderen Zeile könnte diese Spalte keine Ecke bilden;
+der Ausschluss einer führenden Null bleibt daher davon unabhängig.
+
+Sechs unbekannte Morse-Endfarben und die weiteren Farbqualifikationen
+beeinflussen diese Rechnung nicht: Verwendet wurden nur Buchstabe und Ziffer.
+Die Berechnung greift weder auf Bitcoin-Blockdaten noch auf Datumsannahmen zu.
+400.000 und 1.000.000 sind hier nur feste numerische Vergleichsgrenzen.
+Welche Blockhöhen bis zu einem bestimmten Datum existierten, muss gesondert
+mit einer Primärquelle geprüft werden. Jeder kleinere Grenzwert scheitert
+mathematisch automatisch ebenfalls, also auch der vorläufig genannte 336.861.
+
+OFFEN BLEIBEN SECHS EINZELNE KLEINE HÖHEN
+Jede Koordinate einzeln könnte als q=0..35 auf einen von 36 frühen Blöcken
+zeigen. Mit einer Farbreihenfolge könnte ein ganzes Tripel als
+z=7*q+Farbindex einen Wert 0..251 bzw. nach Addition von 1 einen Wert 1..252
+ergeben. Das wäre eine andere Leseregel mit sechs kleinen Höhen pro Video.
+Sie ist durch die Größenprüfung nicht ausgeschlossen und liefert für sich
+noch keine Nachricht und keinen Nachweis einer Bitcoin-Verbindung.
+Unbekannte Farben müssten bei einer solchen Volltripel-Lesung offen bleiben.
+
+DATEIEN
+arcus_bitcoin5_base36_analysis.py: reproduzierbare Rechnung ohne Fremdcode.
+arcus_bitcoin5_base36_results.json: alle Zahlen, Quellenhash, Grenzen und Zeugen.
+arcus_bitcoin5_base36_notes.txt: diese Erläuterung.

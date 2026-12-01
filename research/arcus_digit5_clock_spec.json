@@ -1,0 +1,35 @@
+{
+  "user_hypothesis": "Six written title digits set six row/column states of a6x6 grid; the six event positions provide a clock.",
+  "literal_decimal_digits": true,
+  "conventions": {
+    "rotation_counts_mod6": "Each written digit is a number of circular rotations; only d modulo6 is retained in the complete starting state.",
+    "one_based_nonzero_zero_idle": "Explicit alternative:0 means no displacement; positive d means position(d-1)mod6. This is a separate assumption, not forced by the clue."
+  },
+  "necessary_form": "output = F_K(seed_vector, position, current_input), with a single fixed global key K permitted and no additional varying state.",
+  "planned_clock_formulas_logically_covered": [
+    "S_j(t)=d_j",
+    "S_j(t)=d_j+t",
+    "S_j(t)=d_j-t",
+    "S_j(t)=t*d_j",
+    "S_j(t)=(t+1)*d_j",
+    "S_j(t)=d_(j+t mod6)",
+    "S_j(t)=d_(j-t mod6)"
+  ],
+  "phase_definition": "t=position-1; all six line states interpreted modulo6.",
+  "geometries_logically_covered": [
+    "Column rotations",
+    "Row rotations",
+    "Any deterministic sequence or composition of both axes",
+    "Any fixed reassignment/reversal of the six seed components",
+    "Movement on the Morse side, visual side, or both, followed by any common fixed ground table"
+  ],
+  "explicit_clock_parameter_scan_performed": false,
+  "reason_not_scanned": "Equal seed/phase/input is a necessary equality for every member; verified contradictory outputs reject the whole stated class without enumerating geometries.",
+  "limits": [
+    "The reduced six-vector must be the complete changing initialization; unwrapped digits, winding counters, a second key derived from the full video number, and randomness are outside the claim.",
+    "History-dependent updates are not clock-only and remain outside the main modulo6 witness.",
+    "For the one-based alternative the phase1 witness also rejects subsequent within-video feedback as a repair, under independent reset and no other varying initialization.",
+    "A joint two-channel operation with both current Morse and current visual values as inputs is a different model.",
+    "No universal rejection of rotor or stream ciphers is claimed."
+  ]
+}

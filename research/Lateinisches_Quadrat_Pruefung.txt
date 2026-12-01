@@ -1,0 +1,99 @@
+ARCUS GRID: NAMENSSPUR UND LATEINISCHE QUADRATE
+30. November 2026. Hypothese von Tobi.
+
+SPRACHE UND BEGRIFF
+Arcus ist ein lateinisches Substantiv mit Bedeutungen wie Bogen, Rundbogen
+und Regenbogen. Grid ist das englische Wort für Raster/Gitter. Angesichts
+der sieben Regenbogenfarben ist Regenbogengitter eine plausible Deutung
+des Titels. Diese Deutung ist keine dokumentierte Aussage des Urhebers.
+Der Titel bedeutet nicht wörtlich lateinisches Quadrat.
+
+Ein lateinisches Quadrat der Ordnung n hat n mal n Felder und n Symbole.
+Jedes Symbol kommt in jeder Zeile und jeder Spalte genau einmal vor.
+Die Symbole können Zahlen, Buchstaben oder Farben sein. Ein gewöhnliches
+Quadrat der Ordnung 6 benutzt sechs Symbole. Die sieben beobachteten Farben
+erfordern deshalb eine zusätzliche Interpretation, wenn Latin-Square-
+Strukturen im Rätsel vorkommen sollen. Möglich wären andere Symbolrollen,
+Tabellenauswahl, eine Steuerfarbe oder zeitlich veränderliche Tabellen.
+Keine dieser Möglichkeiten ist derzeit als Lösung belegt.
+
+QUELLEN
+Lewis and Short, Eintrag arcus, bereitgestellt von Perseus/Tufts:
+https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:lat.ls.perseus-eng2-n3485/
+Queen Mary University of London, MTH6109 Combinatorics, Übung 29:
+https://webspace.maths.qmul.ac.uk/r.a.wilson/MTH6109-2010/MTH6109q.html
+Datengrundlage: arcus_data.json; mediengeprüfte Teilmenge recording_validation.json.
+
+DURCHGEFÜHRTE TESTS
+576 Beobachtungen, davon 575 mit vollständiger Morsefarbe. Die zwölf
+Beobachtungen der Videos 1/7 sind zusätzlich an Bild und Ton überprüft.
+Kanalübergreifende Tests verwenden die Zuordnung nach Reihenfolge der
+jeweils sechs Bildphasen und Morsegruppen.
+
+1. Feste Koordinate-Farbe-Tabelle
+Alle 36 visuellen Koordinaten haben im Transkript mehrere Farben. Das gilt
+ebenfalls für alle 36 Morsekoordinaten und ihre Morsefarben. Ein Feldwert,
+der über alle Videos unveränderlich bleibt, kann diese Beobachtungen nicht
+erklären. Originalgeprüftes Beispiel:
+  Video 1 Position 1: A6Y, also A6 gelb.
+  Video 7 Position 3: A6G, also A6 grün.
+Das verwirft die direkte Interpretation eines einzigen festen Farbgitters,
+nicht jedes mögliche Verfahren mit einem versteckten lateinischen Quadrat.
+
+2. Sechs Ereignisse als unmittelbare Transversale
+Eine Koordinaten-Transversale müsste jeden Zeilen- und Spaltenindex genau
+einmal verwenden. In keinem der 96 Videos ist das in einem der Kanäle der
+Fall. Video 1 zeigt bereits F5 und F2 sowie D5 und E2: Wiederholte Spalten
+und Zeilen bleiben bei bloßem Umordnen der Ereignisse erhalten. Auch die
+Farben sind nicht konsequent sechs unterschiedliche Symbole pro Video.
+Das schließt eine unmittelbare Transversale bzw. direkte vollständige
+Latin-Zeile als Interpretation der sechs Ereignisse aus. Es schließt nicht
+aus, dass beliebige sechs Zellen einer anderen Struktur abgelesen werden.
+
+3. Feste Koordinatenpermutationen, ausgewählt durch Farben
+Geprüft wurde eine beliebige 36-Felder-Permutation je Schlüssel, wobei
+der Schlüssel keine Farbe, die Morsefarbe, die sichtbare Farbe oder das
+geordnete Paar beider Farben ist. Funktion und Eindeutigkeit der Umkehrung
+wurden geprüft. Alle vier statischen Modelle widersprechen dem Transkript.
+
+Originalgeprüft gegen die Auswahl nur durch Morsefarbe:
+  B4G führt in V1 P5 zu D5G, in V7 P2 aber zu A2B.
+  Gleiche Morsekoordinate und gleiche Morsefarbe, verschiedene Zielkoordinaten.
+
+Originalgeprüft gegen eine Permutation nur nach sichtbarer Farbe:
+  V1 P6: F6B führt zu E2I.
+  V7 P6: D3V führt zu E2I.
+  Mit Auswahl I führen zwei verschiedene Morsekoordinaten zum selben Ziel.
+  Das widerspricht einer Permutation, nicht jeder nichtinjektiven Funktion.
+
+Auswahl durch beide Farben scheitert in der größeren Transkription ebenfalls:
+  V12 P6: F5R führt zu E5B.
+  V15 P3: F5R führt zu B1B.
+Diese beiden Stellen sind noch nicht anhand ihrer Medien überprüft.
+Die zwölf geprüften Beobachtungen allein widerlegen die Farbpaar-Variante nicht.
+
+4. Statische binäre Latin-Operation auf Koordinatenkomponenten
+Aus den vier Koordinatenkomponenten (Morsebuchstabe/-zahl und Bildbuchstabe/
+-zahl) wurden alle zwölf Modelle gewählt, die zwei verschiedene Komponenten
+als Eingabe und eine dritte als Ergebnis nutzen. Alle haben bereits innerhalb
+der Videos 1/7 widersprüchliche Eingabe-Ergebnis-Paare. Beispiel:
+  V1 P2: A3O / F5B.
+  V1 P3: E3O / F2B.
+Morsezahl 3 und Bildspalte F sind identisch, aber Morsebuchstabe A/E und
+Bildzeile 5/2 verschieden. Beide Farben O/B sind hier ebenfalls identisch.
+Diese beiden direkten Funktionen können auch durch Farbauswahl nicht
+eindeutig gemacht werden. Die vollständigen Modellzahlen stehen in der JSON.
+
+EINORDNUNG
+Die Namensdeutung über Regenbogen ist sprachlich begründet und passt zu den
+beobachteten Farben. Der Bezug zu einem lateinischen Quadrat ist eine
+zusätzliche, bislang unbestätigte Strukturhypothese. Einfache statische
+Ausprägungen sind ausgeschlossen; zeitlich veränderliche Tabellen,
+Positions-/Videonummernschlüssel, versteckte Zwischensymbole oder eine andere
+Verknüpfung von Ton und Bild sind damit nicht umfassend untersucht.
+Keine Entschlüsselung und kein Klartext durch diese Tests.
+
+REPRODUKTION
+node arcus_latin_static.mjs
+Eingaben: arcus_data.json und recording_validation.json.
+Ausgabe: arcus_latin_static_results.json.

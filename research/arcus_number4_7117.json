@@ -1,0 +1,512 @@
+{
+  "source": "arcus_data.json",
+  "source_csv_sha256": "2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113",
+  "source_status": "Unchanged community transcript. Visual full audit exists; final original audio status is handled separately by parent.",
+  "literal_under_test": "7117",
+  "provenance_limit": "Literal suffix of the currently observed handle @arcusgrid7117, as verified by parent; not a claim about a 2014 creator clue. The string007117 is a zero-padded construction, not the observed literal handle suffix.",
+  "all_eight_decimal_segmentations_checked": true,
+  "valid_video_number_segmentations": [
+    {
+      "partition": "71|17",
+      "numbers": [
+        71,
+        17
+      ],
+      "selected_videos_in_order": [
+        {
+          "video": 71,
+          "title": "Arcus Grid 000071",
+          "visual_triplets": [
+            "B6I",
+            "A4O",
+            "C5V",
+            "B2Y",
+            "C4R",
+            "D2B"
+          ],
+          "morse_triplets": [
+            "C1I",
+            "F4O",
+            "A5G",
+            "B2O",
+            "F2R",
+            "F4G"
+          ]
+        },
+        {
+          "video": 17,
+          "title": "Arcus Grid 000017",
+          "visual_triplets": [
+            "B2Y",
+            "D6B",
+            "D2Y",
+            "E3G",
+            "F5B",
+            "E5I"
+          ],
+          "morse_triplets": [
+            "B3I",
+            "E4G",
+            "B3R",
+            "D4G",
+            "A4O",
+            "F4G"
+          ]
+        }
+      ],
+      "stipulated_ASCII_n_plus_31": {
+        "codes": [
+          102,
+          48
+        ],
+        "text": "f0",
+        "labels": [
+          "f",
+          "0"
+        ],
+        "status": "Unproved index-label assumption; not extracted from any video signal."
+      }
+    },
+    {
+      "partition": "7|1|17",
+      "numbers": [
+        7,
+        1,
+        17
+      ],
+      "selected_videos_in_order": [
+        {
+          "video": 7,
+          "title": "Arcus Grid 000007",
+          "visual_triplets": [
+            "D2Y",
+            "A2B",
+            "A6G",
+            "F5B",
+            "D6R",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "B3R",
+            "B4G",
+            "B5B",
+            "A3O",
+            "E4G",
+            "D3V"
+          ]
+        },
+        {
+          "video": 1,
+          "title": "Arcus Grid 000001",
+          "visual_triplets": [
+            "A6Y",
+            "F5B",
+            "F2B",
+            "B3R",
+            "D5G",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "C5V",
+            "A3O",
+            "E3O",
+            "E5R",
+            "B4G",
+            "F6B"
+          ]
+        },
+        {
+          "video": 17,
+          "title": "Arcus Grid 000017",
+          "visual_triplets": [
+            "B2Y",
+            "D6B",
+            "D2Y",
+            "E3G",
+            "F5B",
+            "E5I"
+          ],
+          "morse_triplets": [
+            "B3I",
+            "E4G",
+            "B3R",
+            "D4G",
+            "A4O",
+            "F4G"
+          ]
+        }
+      ],
+      "stipulated_ASCII_n_plus_31": {
+        "codes": [
+          38,
+          32,
+          48
+        ],
+        "text": "& 0",
+        "labels": [
+          "&",
+          "SPACE",
+          "0"
+        ],
+        "status": "Unproved index-label assumption; not extracted from any video signal."
+      }
+    },
+    {
+      "partition": "7|11|7",
+      "numbers": [
+        7,
+        11,
+        7
+      ],
+      "selected_videos_in_order": [
+        {
+          "video": 7,
+          "title": "Arcus Grid 000007",
+          "visual_triplets": [
+            "D2Y",
+            "A2B",
+            "A6G",
+            "F5B",
+            "D6R",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "B3R",
+            "B4G",
+            "B5B",
+            "A3O",
+            "E4G",
+            "D3V"
+          ]
+        },
+        {
+          "video": 11,
+          "title": "Arcus Grid 000011",
+          "visual_triplets": [
+            "C6G",
+            "D6B",
+            "D4I",
+            "F5G",
+            "C3O",
+            "B2O"
+          ],
+          "morse_triplets": [
+            "D1O",
+            "E4G",
+            "B4V",
+            "A6Y",
+            "D2R",
+            "B3V"
+          ]
+        },
+        {
+          "video": 7,
+          "title": "Arcus Grid 000007",
+          "visual_triplets": [
+            "D2Y",
+            "A2B",
+            "A6G",
+            "F5B",
+            "D6R",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "B3R",
+            "B4G",
+            "B5B",
+            "A3O",
+            "E4G",
+            "D3V"
+          ]
+        }
+      ],
+      "stipulated_ASCII_n_plus_31": {
+        "codes": [
+          38,
+          42,
+          38
+        ],
+        "text": "&*&",
+        "labels": [
+          "&",
+          "*",
+          "&"
+        ],
+        "status": "Unproved index-label assumption; not extracted from any video signal."
+      }
+    },
+    {
+      "partition": "71|1|7",
+      "numbers": [
+        71,
+        1,
+        7
+      ],
+      "selected_videos_in_order": [
+        {
+          "video": 71,
+          "title": "Arcus Grid 000071",
+          "visual_triplets": [
+            "B6I",
+            "A4O",
+            "C5V",
+            "B2Y",
+            "C4R",
+            "D2B"
+          ],
+          "morse_triplets": [
+            "C1I",
+            "F4O",
+            "A5G",
+            "B2O",
+            "F2R",
+            "F4G"
+          ]
+        },
+        {
+          "video": 1,
+          "title": "Arcus Grid 000001",
+          "visual_triplets": [
+            "A6Y",
+            "F5B",
+            "F2B",
+            "B3R",
+            "D5G",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "C5V",
+            "A3O",
+            "E3O",
+            "E5R",
+            "B4G",
+            "F6B"
+          ]
+        },
+        {
+          "video": 7,
+          "title": "Arcus Grid 000007",
+          "visual_triplets": [
+            "D2Y",
+            "A2B",
+            "A6G",
+            "F5B",
+            "D6R",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "B3R",
+            "B4G",
+            "B5B",
+            "A3O",
+            "E4G",
+            "D3V"
+          ]
+        }
+      ],
+      "stipulated_ASCII_n_plus_31": {
+        "codes": [
+          102,
+          32,
+          38
+        ],
+        "text": "f &",
+        "labels": [
+          "f",
+          "SPACE",
+          "&"
+        ],
+        "status": "Unproved index-label assumption; not extracted from any video signal."
+      }
+    },
+    {
+      "partition": "7|1|1|7",
+      "numbers": [
+        7,
+        1,
+        1,
+        7
+      ],
+      "selected_videos_in_order": [
+        {
+          "video": 7,
+          "title": "Arcus Grid 000007",
+          "visual_triplets": [
+            "D2Y",
+            "A2B",
+            "A6G",
+            "F5B",
+            "D6R",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "B3R",
+            "B4G",
+            "B5B",
+            "A3O",
+            "E4G",
+            "D3V"
+          ]
+        },
+        {
+          "video": 1,
+          "title": "Arcus Grid 000001",
+          "visual_triplets": [
+            "A6Y",
+            "F5B",
+            "F2B",
+            "B3R",
+            "D5G",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "C5V",
+            "A3O",
+            "E3O",
+            "E5R",
+            "B4G",
+            "F6B"
+          ]
+        },
+        {
+          "video": 1,
+          "title": "Arcus Grid 000001",
+          "visual_triplets": [
+            "A6Y",
+            "F5B",
+            "F2B",
+            "B3R",
+            "D5G",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "C5V",
+            "A3O",
+            "E3O",
+            "E5R",
+            "B4G",
+            "F6B"
+          ]
+        },
+        {
+          "video": 7,
+          "title": "Arcus Grid 000007",
+          "visual_triplets": [
+            "D2Y",
+            "A2B",
+            "A6G",
+            "F5B",
+            "D6R",
+            "E2I"
+          ],
+          "morse_triplets": [
+            "B3R",
+            "B4G",
+            "B5B",
+            "A3O",
+            "E4G",
+            "D3V"
+          ]
+        }
+      ],
+      "stipulated_ASCII_n_plus_31": {
+        "codes": [
+          38,
+          32,
+          32,
+          38
+        ],
+        "text": "&  &",
+        "labels": [
+          "&",
+          "SPACE",
+          "SPACE",
+          "&"
+        ],
+        "status": "Unproved index-label assumption; not extracted from any video signal."
+      }
+    }
+  ],
+  "invalid_video_number_segmentations": [
+    {
+      "partition": "7117",
+      "numbers": [
+        7117
+      ],
+      "numbers_absent_from_1_to_96_dataset": [
+        7117
+      ]
+    },
+    {
+      "partition": "7|117",
+      "numbers": [
+        7,
+        117
+      ],
+      "numbers_absent_from_1_to_96_dataset": [
+        117
+      ]
+    },
+    {
+      "partition": "711|7",
+      "numbers": [
+        711,
+        7
+      ],
+      "numbers_absent_from_1_to_96_dataset": [
+        711
+      ]
+    }
+  ],
+  "unique_selected_videos": [
+    1,
+    7,
+    11,
+    17,
+    71
+  ],
+  "direct_position_or_coordinate_interpretation": {
+    "six_event_positions": "Digits7,1,1,7 cannot all be direct indices in1..6; the two7 values are outside the domain.",
+    "six_by_six_coordinate_pairs": "Pairs71 and17 each contain a7 and are outside a literal1..6 by1..6 coordinate alphabet.",
+    "limit": "Modulo reduction, linear cell numbering, offsets or another grid would be additional unproved rules, not implied by the literal digits."
+  },
+  "color_interpretation": {
+    "assumption": "One-based ROYGBIV, with1=R and7=V",
+    "result": "VRRV",
+    "limit": "This is one explicit coding convention. Other origins or palettes must not be silently substituted.",
+    "checks": [
+      {
+        "channel": "visualColor",
+        "pattern": "VRRV",
+        "within_video_windows_examined": 288,
+        "cross_boundary_windows_examined": 285,
+        "within_video_exact_matches": [],
+        "cross_boundary_exact_matches": [],
+        "unknown_compatible_windows": [],
+        "method": "Contiguous four-event windows in recorded video order. No sorting, deletion, skipping or arbitrary color permutation."
+      },
+      {
+        "channel": "morseColor",
+        "pattern": "VRRV",
+        "within_video_windows_examined": 288,
+        "cross_boundary_windows_examined": 285,
+        "within_video_exact_matches": [],
+        "cross_boundary_exact_matches": [],
+        "unknown_compatible_windows": [],
+        "method": "Contiguous four-event windows in recorded video order. No sorting, deletion, skipping or arbitrary color permutation."
+      }
+    ],
+    "posthoc_limit": "VRRV is proposed after seeing the handle suffix. A match would be a location of that pattern, not a significance test, key proof or message."
+  },
+  "possible_endpoint": {
+    "video7117_in_supplied_dataset": false,
+    "dataset_video_range": [
+      1,
+      96
+    ],
+    "global_video_existence_claimed": false,
+    "password7117_verified": false,
+    "password_limit": "No destination, password prompt, cryptographic verifier or expected artifact is specified. The digits cannot be validated as a password or final answer from these observations alone."
+  },
+  "conclusion": "Five literal video selections can be listed exactly, but none specifies how to read a message from their six-event contents. The stipulated ASCII labels are derived from video indices only, not decoded. No solution is established."
+}

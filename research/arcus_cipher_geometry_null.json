@@ -1,0 +1,22 @@
+{
+  "observed": 149,
+  "n": 575,
+  "iterations": 1000,
+  "seed": 246813579,
+  "pairShuffled": {
+    "mean": 127.004,
+    "min": 114,
+    "max": 138,
+    "q025": 120,
+    "q975": 134,
+    "atLeastObserved": 0
+  },
+  "gridLabelsPermuted": {
+    "mean": 148.709,
+    "min": 136,
+    "max": 163,
+    "q025": 140,
+    "q975": 158,
+    "atLeastObserved": 506
+  }
+}

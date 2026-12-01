@@ -1,0 +1,89 @@
+ARCUS GRID: SECOND DYNAMIC LATIN CHECK — 2026-11-30
+
+Files
+  arcus_latin_dynamic2.py: reproducible analysis; Python standard library only.
+  arcus_latin_dynamic2_results.json: all model definitions, scores and witnesses.
+  Run: python arcus_latin_dynamic2.py
+
+Scope and outcome
+No tested model yields an exact fit. This is a bounded rejection of explicit
+families, not a rejection of every possible Latin-square or changing-state cipher.
+
+1. Standard single-pass quasigroup e-transformation
+   Formula b_i = Q(b_(i-1), a_i), or its transpose, with a fixed Latin table Q.
+   Tested Morse -> visual and visual -> Morse; full 252-symbol triplets,
+   36 coordinates, 7 colors and all four mappings between 6-valued axes.
+   Continuous stream and independently chosen leader per video: 28 models.
+   All fail necessary determinism or Latin cancellation constraints.
+
+   Important: these tests assume the observed output itself is the recurrence
+   state, with no unknown projection, hidden state or unobserved intermediate
+   sequence. They do not test compositions of several quasigroup passes.
+   Arbitrary fixed one-to-one relabeling of symbols cannot repair cancellation.
+
+   Direct verified counterexample, from original videos 1 and 7:
+     Video 1, position 2: input A3O, output F5B; previous output A6Y.
+     Video 7, position 4: input A3O, output F5B; previous output A6G.
+   Therefore Q(A6Y,A3O)=Q(A6G,A3O)=F5B despite A6Y != A6G.
+   A Latin table cannot repeat an output in a column. Both positions lie inside
+   their video, so choosing a different starting leader cannot fix this.
+   Transposing Q exchanges row and column cancellation and also cannot fix it.
+
+   Reverse direction has the same verified obstruction:
+     Q(C5V,F5B)=A3O and Q(B5B,F5B)=A3O, with C5V != B5B.
+
+   The mathematical recurrence is documented by the sources-track agent in
+   Markovski/Gligoroski/Markovski, IJCAR 2004 proceedings, printed pp.92–93:
+   https://strathprints.strath.ac.uk/32301/1/10.1.1.114.3532.pdf
+   The implementation and the rejection here are our analysis of the transcript.
+
+2. Periodically selected quasigroup tables
+   Repeat the recurrence with one of 6 or 7 tables selected by event number or
+   video number. Full triplets, coordinates, colors; both directions; both
+   boundary conventions: 48 additional models. All fail a necessary condition.
+   For example, with 7 video phases and independent video leaders, the full
+   triplet model still has four distinct column-cancellation conflicts in each
+   direction. These broad-data contradictions are not all independently
+   verified against recordings; the fixed-table example above is verified.
+   No Latin completion search is claimed or needed for a failed condition.
+
+3. Periodically selected direct substitutions
+   The event number or video number modulo 2,3,6,7 selects an arbitrary fixed
+   Morse-triplet -> visual-triplet table: 8 models. All contradict themselves.
+   Even the sparsest 7-video-state model has 74 contradictory keys and predicts
+   only 7 of 88 chronological repeated-key observations correctly. Its 495/575
+   in-sample fit is mostly memorization of 487 distinct keys, not evidence.
+
+4. Explicit sparse coordinate movements
+   396 specified variants. Permutations undo known movements before testing
+   a fixed triplet substitution. Whole-row swaps, whole-column swaps, both;
+   separately, unit circular shifts of the row or column selected by the current
+   Morse or visual coordinate. Changes affect M side, V side, or both, after
+   every event or once after the first/last event of each video. Either shared
+   geometry for all colors, or seven layers updated by the M color, V color,
+   or each side's own color.
+   Whole-row/column permutations preserve Latin structure. Selected-line
+   shifts are only generic changing-grid models; they need not preserve an
+   arbitrary Latin square. We do not conflate these two cases.
+
+   All fail. The 99 shared-geometry variants use all 575 known triplets; their
+   best in-sample score is 252/575 versus 262/575 without movement, and best
+   chronological prediction count is 23 versus 39 without movement.
+   The 297 color-layer variants use the completely known 161-event prefix,
+   stopping before the unknown Morse color at video27 position6. Every one
+   already has at least 26 contradictory keys in this prefix, so assigning
+   the missing color cannot rescue the full run.
+   Best prefix in-sample fit is 127/161 versus baseline121/161, but one such fit
+   uses 124 independent keys and predicts only3/37 repeats correctly (baseline
+   24/67). Across all prefix models the best chronological correct count is23.
+   These partial fits provide no useful predictive improvement.
+
+Limitations and remaining possibilities
+- Arbitrary changing tables can explain finite observations by memorization;
+  fitting them without an independent update rule would not solve the puzzle.
+- Multiple quasigroup passes, an unobserved recurrent state, unknown output
+  projection, a nonperiodic update rule, or a separately encoded data payload
+  are outside this bounded check.
+- Most transcript observations remain transcript evidence. Only the explicit
+  video1/video7 counterexample is asserted here to be independently verified.
+- The first-pass property is substantially narrower than 'all Latin methods'.

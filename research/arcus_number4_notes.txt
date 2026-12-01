@@ -1,0 +1,183 @@
+ARCUS GRID – DIE SECHSSTELLIGEN VIDEONUMMERN
+Runde 4, 30. November 2026. Untersuchung für Tobi / Kai.
+
+ERGEBNIS
+Das Format 000001 bis 000096 ist ein tatsächliches Merkmal der Titelliste.
+Die sechs Stellen liefern jedoch nicht sechs unabhängig wechselnde Werte:
+Die ersten vier Dezimalstellen sind durchgehend 0. Die letzten zwei Stellen
+enthalten die vollständige wechselnde Zahl. Eine feste Breite ermöglicht
+außerdem dieselbe Reihenfolge beim Sortieren der Zeichenketten wie beim
+Sortieren der Zahlen. Das ist eine Eigenschaft des Formats, kein Beleg für
+die Absicht des Erstellers. Eine Verwendung der Nummer als Schlüssel bleibt
+grundsätzlich möglich, ist durch das Format allein aber nicht nachgewiesen.
+
+Die konkret geprüften direkten Ziffernschlüssel und einfachen nummerabhängigen
+Rasterverschiebungen liefern keine passende Regel. Eine besonders allgemeine
+Einschränkung ergibt sich schon aus Wiederholungen innerhalb eines Videos:
+Die Videonummer allein kann keine während des Videos feste direkte
+Morse-zu-Bild-Tabelle auswählen, wenn dasselbe Morse-Tripel in diesem Video
+verschiedene sichtbare Ausgaben begleitet. Genau solche Fälle enthält die
+Transkription. Die finale Medienkontrolle bestätigt insbesondere den internen Gegenbeleg
+aus Video 64 sowie den umgekehrten Gegenbeleg aus Video 48.
+
+DATEN- UND ORIGINALSTATUS
+Grundlage ist unverändert arcus_data.json: 96 Videos, 576 Ereignisse,
+575 vollständige Morse-/Bildpaare und einmal B6? in Video 27, Position 6.
+Die zugrunde liegende CSV hat SHA256:
+2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113
+
+Die gespeicherten öffentlichen Originalmetadaten bestätigen das sechsstellige
+Format für die Videos 1 bis 36. Zusätzlich enthält die unabhängig erstellte
+Titelzuordnung der neuen Aufnahmen alle Nummern 1 bis 96. Sämtliche darin
+zugeordneten wörtlichen Titelproben stimmen mit den sechsstelligen Zahlen
+überein. Das prüft das Nummernformat, nicht bereits die vollständigen Toninhalte.
+Die finale Beobachtungsliste recording_all_verified_observations.json wurde
+mit 563 streng akzeptierten vollständigen Tripelpaaren eingelesen. Sie schließt
+sechs offene Farben, sechs nur unter einer Abbruchannahme akzeptierte
+Komplettformen und einen Fall mit Timingverzerrung aus; sechs eindeutig
+identifizierbare Fragmente sind enthalten. Originalmarkierungen im Ergebnis-JSON
+folgen dieser Liste. Die Rechnung selbst benutzt weiterhin das unveränderte
+Transkript und kennzeichnet Belege, die über die strengere Liste hinausgehen.
+Diese Markierung ändert weder Rohdaten noch Modellanpassungen.
+
+1. DIE NUMMER ALS EINZIGER WECHSELNDER TABELLENSCHLÜSSEL
+Modell: V = F_n(M). Jede ganze Videonummer n darf eine beliebige eigene feste
+Tabelle F_n auswählen. Es wird keine bestimmte Geometrie, Farbnummerierung
+oder Bijektion vorgeschrieben. Innerhalb des Videos gibt es aber keinen
+zusätzlichen Positions- oder Verlaufszustand.
+
+Schon notwendige Funktionsbedingungen scheitern in der Transkription:
+  Video 64: A1R an Position 1 -> A3B, an Position 4 -> C5G.
+  Video 53: B1R an Position 4 -> A5O, an Position 6 -> A2O.
+  Video 28: C3G an Position 5 -> A1Y, an Position 6 -> B5I.
+
+Für den Originalbeleg wird Video 64 bevorzugt: Beide Ereignisse liegen vor
+der letzten Position und sind damit unabhängig von möglichen gekappten
+Schlussfarben. Video 28 wird nicht allein wegen einer passenden vorläufigen
+Decodierung als vollständig originalbestätigt gewertet; insbesondere ein
+gekürztes G kann je nach erhaltenem Signal mehrdeutig sein. Der finale
+Originalstatus stammt ausschließlich aus der genannten geprüften Beobachtungsliste.
+
+Auch die umgekehrte Richtung ist betroffen:
+  Video 48: Bild C5B an Position 3 -> Morse B3G,
+            Bild C5B an Position 5 -> Morse A2V.
+
+Eine pro Video konstante Rotation, Spiegelung, Verschiebung oder beliebige
+permutierte Tabelle ist eine Teilfamilie solcher festen Funktionen. Sie kann
+den jeweiligen internen Widerspruch ebenfalls nicht beheben. Dafür ist kein
+Durchprobieren aller möglichen Schlüssel oder Tabellen nötig.
+
+Grenze: Zusätzliche Positionen, vorherige Ereignisse, interne Zustände oder
+eine andere als die ordinale Paarung können die Funktion verändern. Der
+Befund schließt keine generelle Beteiligung der Videonummer aus.
+
+2. EINE TITELZIFFER FÜR JEDE DER SECHS POSITIONEN
+Die wörtliche Hypothese wurde großzügig formuliert: Für jede Position p und
+ihre zugeordnete Titelziffer d ist eine eigene beliebige feste Tabelle F_p,d
+erlaubt. Es gibt also weder eine vorgegebene Caesar-Verschiebung noch ein
+vorgegebenes Alphabet. Geprüft wurden sechs zyklische Ausrichtungen der
+Titelziffern in beiden Richtungen. Zusammen mit beiden Kanalrichtungen sind
+das 24 Modelle.
+
+Alle 24 Modelle widersprechen sich. Selbst das am wenigsten widersprüchliche
+Modell hat 59 verschiedene Eingabeschlüssel mit unvereinbaren Ausgaben.
+
+Für die direkte und die umgekehrte Ziffernfolge gibt es bereits einen früher
+originalgeprüften Beleg: An Position 3 ist die zugeordnete Titelziffer bei
+Video 000001 und 000020 jeweils 0. Trotzdem begleitet das Morsetripel E3O
+einmal F2B und einmal B5B. Selbst eine frei gewählte Tabelle für genau diese
+Position und Ziffer müsste E3O in beiden Fällen gleich behandeln.
+
+Die Prüfung lässt feste Umbenennungen der Ziffern implizit zu: Eine Umbenennung
+ändert nicht, welche Ziffern gleich sind. Beliebige Positionspermutationen
+außer den zwölf ausdrücklich geprüften zyklischen/umgekehrten Zuordnungen
+sind hier nicht vollständig aufgezählt. Es wird kein universeller Ausschluss
+aller denkbaren Verwendungen der sechsstelligen Zeichenkette behauptet.
+
+3. EINFACHE RASTERVERSCHIEBUNGEN NACH VIDEOINDEX
+Zusätzlich wurden konkrete Regeln geprüft, die sowohl die ganze Nummer als
+auch ihre grobe Blocklage nutzen können. Die Zielkoordinaten und Zielfarbe
+werden vor einer unbekannten Übersetzung zurückverschoben:
+
+  Ziel_normalisiert = Ziel - (a*f(n), b*f(n), c*f(n)) modulo (6, 6, 7).
+
+Danach ist für jede der sechs Ereignispositionen eine eigene unbekannte feste
+Tabelle erlaubt. Die Koordinatenachsen nutzen A..F und 1..6 als 0..5, die
+Farben ROYGBIV als 0..6. Alle a und b aus 0..5 sowie c aus 0..6 werden geprüft.
+
+Fünf ausdrücklich festgelegte Zähler f(n):
+  n-1: fortlaufende Videonummer ab 0;
+  n modulo 10: Einerziffer der geschriebenen Nummer;
+  ganzzahlig n/10: Zehnerziffer;
+  ganzzahlig (n-1)/6: Nummer des Sechserblocks;
+  ganzzahlig (n-1)/24: Nummer des 24erblocks.
+
+Sechserblöcke sind durch die sechs Positionen motiviert. Der 24erblock ist
+durch den bereits dokumentierten stündlichen Veröffentlichungsrhythmus im
+Originalmetadatenbereich motiviert; eine Bestätigung dieses Rhythmus für alle
+96 Videos wird damit nicht behauptet. Das sind Testentscheidungen, keine
+gefundenen Urheberhinweise.
+
+Je fünf Zähler, 252 Koeffizientenkombinationen und zwei Kanalrichtungen:
+2520 Varianten. Keine ergibt eine widerspruchsfreie Übersetzung. Die kleinste
+Zahl widersprüchlicher Schlüssel beträgt 99 in Richtung Morse -> Bild und
+96 in Richtung Bild -> Morse. Ein Wechsel zwischen n und n-1 im linearen
+Zähler addiert nur eine konstante Verschiebung, die die unbekannte Tabelle
+bereits aufnehmen kann; dafür wird kein zusätzlicher Test gezählt.
+
+VORHERSAGEVERGLEICH
+Die Tabellen wurden ausschließlich aus Videos 1 bis 48 gelernt. Pro Schlüssel
+gilt die dort häufigste Ausgabe; Zahlengleichstände werden nach dem kleinsten
+Ausgabecode aufgelöst. Die Modellparameter werden ebenfalls ausschließlich
+nach der Anpassung an diesen ersten Teil gewählt. Die Tabellen werden dann
+eingefroren und auf Videos 49 bis 96 angewandt.
+
+Richtung       Am Anfang ausgewähltes Modell       Ohne Nummernverschiebung
+Morse -> Bild  0/51 vorhersagbare Wiederholungen    3/51
+Bild -> Morse  0/59 vorhersagbare Wiederholungen    2/59
+
+Der zweite Teil umfasst jeweils 288 Ereignisse. Die übrigen Eingabeschlüssel
+wurden im ersten Teil nie gesehen und sind somit nicht vorhersagbar. Selbst
+das erst nach Betrachtung der zweiten Hälfte gewählte Maximum beträgt nur
+3 bzw. 4 richtige Ausgaben. Diese Maxima sind kein unabhängiger Erfolgstest.
+
+Die erste Hälfte lässt sich scheinbar gut anpassen (256/287 bzw. 261/287),
+enthält aber bereits 247 bzw. 252 unterschiedliche Tabellenplätze. Ein großer
+Teil dieses Fits ist bloß das Merken einmaliger Eingaben. Die ausbleibende
+spätere Vorhersage zeigt, warum diese Anpassung kein Lösungsbeleg ist.
+
+Beide Hälften waren in früheren Projektphasen schon untersucht worden.
+Der Vergleich ist daher eine nachvollziehbare Trennung von Modellanpassung
+und anschließender Vorhersage, aber kein vollständig unangetasteter Test und
+kein statistischer Signifikanznachweis.
+
+GRENZEN UND BEDEUTUNG
+Die Nummern können weiterhin einen komplexeren Schlüssel, einen Startzustand
+oder die Reihenfolge festlegen. Diese Untersuchung findet dafür keine konkrete
+Regel. Eingangsverschiebungen, beliebige nichtlineare Nummernfunktionen und
+interne Verlaufszustände liegen außerhalb der endlichen Verschiebungsfamilie.
+
+Eine völlig freie Tabelle mit Videonummer UND Position als Eingaben könnte
+praktisch alle 576 Beobachtungen einzeln speichern. Das wäre eine Beschreibung
+des Transkripts, keine Erklärung des Mechanismus. Ein brauchbarer neuer Ansatz
+muss zusätzliche, nicht zum Anpassen benutzte Beobachtungen korrekt vorhersagen
+oder eine unabhängig prüfbare Nutzlast liefern.
+
+Es gibt keinen bestätigten Klartext aus der Nummernspur. Die Tests schwächen
+die naheliegenden direkten Schlüsselmodelle, nicht die bloße Möglichkeit,
+dass der Urheber die sechs Stellen aus einem Rätselgrund gewählt hat.
+
+DATEIEN UND WIEDERHOLUNG
+arcus_number4_analysis.py: reproduzierbare Tests, Python-Standardbibliothek.
+arcus_number4_results.json: sämtliche Modelle, Zahlen und Gegenbelege.
+arcus_number4_summary.json: kompakte Übersicht.
+arcus_number4_notes.txt: dieser Methodenbericht.
+
+Aufruf für den dokumentierten finalen Stand:
+  python3 arcus_number4_analysis.py --verified-observations recording_all_verified_observations.json
+Optional kann stattdessen eine andere geprüfte Liste mit
+--verified-observations datei.json eingelesen werden.
+Format dafür: Liste von Objekten mit video, position, morse, visual.
+Es dürfen nur ausreichend sicher originalgeprüfte vollständige Tripelpaare
+eingetragen werden. Die resultierenden Originalmarkierungen sind in den
+Zeugenobjekten separat von der Modellrechnung erkennbar.

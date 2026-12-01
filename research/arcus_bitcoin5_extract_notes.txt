@@ -1,0 +1,34 @@
+ARCUS GRID: vorab festgelegte Auslesung aus Bitcoin-Blockhash und Merkle-Wurzel
+
+Zuordnung: Video n -> Blockhöhe n, n=1..96. Genesisblock 0 wird nicht ausgelesen. Keine Offsetsuche.
+Die Spezifikation lag vor der Auswertung separat vor; keine Textbewertung oder Suche nach lesbaren Fragmenten.
+
+Hexpositionen: 64 Einstellungen = 2 Felder x 8 D4-Rasterorientierungen x 2 Ereignisrichtungen x 2 Byteordnungen.
+Jeweils 6 Hexstellen pro Video ergeben 288 Bytes je Kanal. Die Byteumkehr vertauscht vollständige Bytes, keine einzelnen Hexzeichen.
+Bitpositionen: 512 Einstellungen = 2 Felder x 2 Indexformeln x 2 Farbrichtungen x 8 D4 x 2 Byteordnungen x 2 Bitrichtungen x 2 Ereignisrichtungen.
+Jeweils 6 Bits pro Video ergeben 72 Bytes; zusätzlich wurde das positionsweise XOR von Morse- und Bildbit ausgewertet.
+
+Qualifikation: 570 akzeptierte bzw. 563 vollständig streng belegte Morsetripel. Bei unbekannten Farben werden alle sieben Werte geprüft; ein Extraktionswert gilt nur als bekannt, wenn alle Möglichkeiten übereinstimmen.
+Für die strenge Variante werden unsichere Komponenten einzeln variiert. Dadurch können auch Teilbeobachtungen ein sicheres Bit liefern. Video 95 Position 6 hat eine unsichere Zeilenziffer: akzeptiert wird 2 verwendet, streng werden alle sechs Zeilen geprüft. Die 576 Bildtripel bleiben verfügbar.
+
+Direkte Zeichenausgabe: druckbares ASCII 32..126 sowie Tab 9, LF 10 und CR 13 werden getrennt gezählt. Andere Steuerzeichen und Bytes 128..255 widersprechen dieser direkten Lesung.
+Hex/morse_accepted: {"excluded_by_known_forbidden_byte": 64}
+Hex/morse_strict: {"excluded_by_known_forbidden_byte": 64}
+Hex/visual: {"excluded_by_known_forbidden_byte": 64}
+Bit/morse_accepted: {"excluded_by_known_forbidden_byte": 512}
+Bit/morse_strict: {"excluded_by_known_forbidden_byte": 512}
+Bit/visual: {"excluded_by_known_forbidden_byte": 512}
+Bit/xor_accepted: {"excluded_by_known_forbidden_byte": 512}
+Bit/xor_strict: {"excluded_by_known_forbidden_byte": 512}
+
+Notwendige Bild/Ton-Relationen, ausschließlich auf den 563 vollständig streng belegten Paaren:
+all_Mbit_equals_Vbit: 0 von 512 Einstellungen ohne Widerspruch.
+xor_globally_constant: 0 von 512 Einstellungen ohne Widerspruch.
+xor_constant_at_each_position: 0 von 512 Einstellungen ohne Widerspruch.
+Jedes gescheiterte Modell enthält genaue Gegenbeispiele im Ergebnis-JSON. Es gibt keine Rangliste der Trefferquoten.
+
+Reine Byteadressierung: 24 von 24 Kombinationen aus D4 und Kanalqualifikation haben nachgewiesene Indizes außerhalb der 32 Bytes. q=32..35 wird nicht durch Modulo repariert.
+
+Die Interpretation jeder Sechserbitgruppe als Base64-Zeichen erzeugt konstruktionsbedingt 96 Alphabetzeichen. Das allein wäre kein Fund; dieselben 576 Bits werden hier direkt zu 72 Bytes gepackt.
+Diese Auslesetests schließen andere Blockzuordnungen, zusätzliche Decodierschritte oder andere Verbindungen zwischen Bild und Ton nicht aus. Sie sind keine kryptographische Lösung.
+Ausgewertet wurden bekannte Daten, kein frischer Holdout. Die ursprüngliche CSV blieb unverändert.

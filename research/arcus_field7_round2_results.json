@@ -1,0 +1,156 @@
+{
+  "hypothesis": "The six coordinate values are nonzero elements of GF(7), while seven rainbow colors supply all seven field values. Check fixed low-degree algebraic relations and homogeneous/projective interpretations.",
+  "encoding": {
+    "axes": "A..F ->1..6 and rows1..6",
+    "colors": "ROYGBIV ->0..6"
+  },
+  "scope": "Exact fixed polynomial invariants of total degree<=3 in the six observed components; arbitrary hidden symbol permutations or dynamic coefficients are not covered. Affine relabelings of components do not change existence of a relation in the full monomial spaces tested.",
+  "tests": [
+    {
+      "degree": 1,
+      "subset": "all",
+      "n": 575,
+      "monomials": 7,
+      "rank": 7,
+      "nonzeroExactPolynomialRelations": 0
+    },
+    {
+      "degree": 1,
+      "subset": "first_48_videos",
+      "n": 287,
+      "monomials": 7,
+      "rank": 7,
+      "nonzeroExactPolynomialRelations": 0
+    },
+    {
+      "degree": 1,
+      "subset": "last_48_videos",
+      "n": 288,
+      "monomials": 7,
+      "rank": 7,
+      "nonzeroExactPolynomialRelations": 0
+    },
+    {
+      "degree": 2,
+      "subset": "all",
+      "n": 575,
+      "monomials": 28,
+      "rank": 28,
+      "nonzeroExactPolynomialRelations": 0
+    },
+    {
+      "degree": 2,
+      "subset": "first_48_videos",
+      "n": 287,
+      "monomials": 28,
+      "rank": 28,
+      "nonzeroExactPolynomialRelations": 0
+    },
+    {
+      "degree": 2,
+      "subset": "last_48_videos",
+      "n": 288,
+      "monomials": 28,
+      "rank": 28,
+      "nonzeroExactPolynomialRelations": 0
+    },
+    {
+      "degree": 3,
+      "subset": "all",
+      "n": 575,
+      "monomials": 84,
+      "rank": 84,
+      "nonzeroExactPolynomialRelations": 0
+    },
+    {
+      "degree": 3,
+      "subset": "first_48_videos",
+      "n": 287,
+      "monomials": 84,
+      "rank": 84,
+      "nonzeroExactPolynomialRelations": 0
+    },
+    {
+      "degree": 3,
+      "subset": "last_48_videos",
+      "n": 288,
+      "monomials": 84,
+      "rank": 84,
+      "nonzeroExactPolynomialRelations": 0
+    }
+  ],
+  "projective": {
+    "n": 575,
+    "inputs": 42,
+    "conflictingInputs": 42,
+    "bestFixedMapFit": 106,
+    "identicalNormalizedPoints": 9
+  },
+  "simple": [
+    {
+      "channel": "morse",
+      "operation": "sum",
+      "n": 575,
+      "inputs": 7,
+      "conflictingInputs": 7,
+      "bestFixedMapFit": 142
+    },
+    {
+      "channel": "morse",
+      "operation": "difference",
+      "n": 575,
+      "inputs": 7,
+      "conflictingInputs": 7,
+      "bestFixedMapFit": 136
+    },
+    {
+      "channel": "morse",
+      "operation": "product",
+      "n": 575,
+      "inputs": 6,
+      "conflictingInputs": 6,
+      "bestFixedMapFit": 133
+    },
+    {
+      "channel": "morse",
+      "operation": "ratio",
+      "n": 575,
+      "inputs": 6,
+      "conflictingInputs": 6,
+      "bestFixedMapFit": 150
+    },
+    {
+      "channel": "visual",
+      "operation": "sum",
+      "n": 575,
+      "inputs": 7,
+      "conflictingInputs": 7,
+      "bestFixedMapFit": 124
+    },
+    {
+      "channel": "visual",
+      "operation": "difference",
+      "n": 575,
+      "inputs": 7,
+      "conflictingInputs": 7,
+      "bestFixedMapFit": 120
+    },
+    {
+      "channel": "visual",
+      "operation": "product",
+      "n": 575,
+      "inputs": 6,
+      "conflictingInputs": 6,
+      "bestFixedMapFit": 118
+    },
+    {
+      "channel": "visual",
+      "operation": "ratio",
+      "n": 575,
+      "inputs": 6,
+      "conflictingInputs": 6,
+      "bestFixedMapFit": 117
+    }
+  ],
+  "missing": "Video27 position6 omitted because Morse color is unknown"
+}

@@ -1,0 +1,209 @@
+{
+  "date": "2026-11-30",
+  "source": {
+    "filename": "ScreenRecording_11-30-2026 19-55-19_1.mp4",
+    "library_file_id": "libfile_fde3_f-deface68e9f081919539a09ab9507380_d403610a66ec8191a7470834ef566028",
+    "bytes": 5025745,
+    "sha256": "8575145a69e23631f89c79875c42d9d8fb0599a77cee845464c6f907994e25c3"
+  },
+  "videosConfirmedByVisibleTitle": [
+    1,
+    7
+  ],
+  "pairing": "Ordinal pairing of six visual phases and six Morse triplets. Their time boundaries are not identical; intended puzzle relation remains unknown.",
+  "checks": [
+    {
+      "video": 1,
+      "position": 1,
+      "visualVerified": "A6Y",
+      "morseVerified": "C5V",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        1.3666666666666667,
+        2.2666666666666666
+      ],
+      "morseSeconds": [
+        1.3839909297052153,
+        2.2263492063492065
+      ]
+    },
+    {
+      "video": 1,
+      "position": 2,
+      "visualVerified": "F5B",
+      "morseVerified": "A3O",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        2.3,
+        3.2666666666666666
+      ],
+      "morseSeconds": [
+        2.3936507936507936,
+        3.2343310657596374
+      ]
+    },
+    {
+      "video": 1,
+      "position": 3,
+      "visualVerified": "F2B",
+      "morseVerified": "E3O",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        3.3,
+        4.266666666666667
+      ],
+      "morseSeconds": [
+        3.4017460317460317,
+        4.146439909297052
+      ]
+    },
+    {
+      "video": 1,
+      "position": 4,
+      "visualVerified": "B3R",
+      "morseVerified": "E5R",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        4.3,
+        5.3
+      ],
+      "morseSeconds": [
+        4.313809523809524,
+        4.866621315192743
+      ]
+    },
+    {
+      "video": 1,
+      "position": 5,
+      "visualVerified": "D5G",
+      "morseVerified": "B4G",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        5.333333333333333,
+        6.3
+      ],
+      "morseSeconds": [
+        5.033968253968254,
+        5.8750113378684805
+      ]
+    },
+    {
+      "video": 1,
+      "position": 6,
+      "visualVerified": "E2I",
+      "morseVerified": "F6B",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        6.333333333333333,
+        7.433333333333334
+      ],
+      "morseSeconds": [
+        6.042131519274377,
+        6.882993197278911
+      ]
+    },
+    {
+      "video": 7,
+      "position": 1,
+      "visualVerified": "D2Y",
+      "morseVerified": "B3R",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        13.266666666666667,
+        14.4
+      ],
+      "morseSeconds": [
+        13.527891156462585,
+        14.370204081632654
+      ]
+    },
+    {
+      "video": 7,
+      "position": 2,
+      "visualVerified": "A2B",
+      "morseVerified": "B4G",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        14.433333333333334,
+        15.4
+      ],
+      "morseSeconds": [
+        14.53750566893424,
+        15.378253968253969
+      ]
+    },
+    {
+      "video": 7,
+      "position": 3,
+      "visualVerified": "A6G",
+      "morseVerified": "B5B",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        15.433333333333334,
+        16.4
+      ],
+      "morseSeconds": [
+        15.545691609977323,
+        16.338616780045353
+      ]
+    },
+    {
+      "video": 7,
+      "position": 4,
+      "visualVerified": "F5B",
+      "morseVerified": "A3O",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        16.433333333333334,
+        17.4
+      ],
+      "morseSeconds": [
+        16.50591836734694,
+        17.34671201814059
+      ]
+    },
+    {
+      "video": 7,
+      "position": 5,
+      "visualVerified": "D6R",
+      "morseVerified": "E4G",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        17.433333333333334,
+        18.4
+      ],
+      "morseSeconds": [
+        17.513990929705216,
+        18.16269841269841
+      ]
+    },
+    {
+      "video": 7,
+      "position": 6,
+      "visualVerified": "E2I",
+      "morseVerified": "D3V",
+      "visualMatchesTranscript": true,
+      "morseMatchesTranscript": true,
+      "visualObservedSeconds": [
+        18.433333333333334,
+        19.566666666666666
+      ],
+      "morseSeconds": [
+        18.330090702947846,
+        19.170884353741496
+      ]
+    }
+  ],
+  "result": "All 12 visual symbols and all 12 Morse triplets agree with the community transcript. B4G/D5G at video1 p5 and B4G/A2B at video7 p2 confirmed. A3O/F5B remains stable in both videos."
+}

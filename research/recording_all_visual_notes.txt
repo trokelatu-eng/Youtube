@@ -1,0 +1,110 @@
+ARCUS GRID – VISUELLE VOLLKONTROLLE ALLER 96 VIDEOS
+Stand: 30. November 2026. Untersuchung für Tobi / Kai.
+
+ERGEBNIS
+Alle sechs neuen Bildschirmaufnahmen wurden vollständig ausgewertet.
+Die sichtbaren Titel identifizieren tatsächlich sämtliche Videos 000001
+bis 000096. Alle 576 sichtbaren Koordinate/Farbe-Tripel stimmen mit der
+Community-Transkription überein. Kein Bildzeichen fehlt oder bleibt unklar.
+Dies ist eine Aussage über die Bildspur; die Tonprüfung wird separat geführt.
+
+Die Dateien enthalten folgende vollständige Bereiche:
+  22-18-37: 1–15
+  22-23-33: 16–30
+  22-32-14: 31–45
+  22-37-26: 46–60
+  22-41-43: 61–75
+  22-45-47: 76–96
+
+Eine zusätzliche kurze Wiedergabe steht in der vierten Datei zwischen den
+vollständigen Videos 57 und 58: Video 59 wird bei ungefähr 127,773–128,142 s
+kurz geöffnet. Sichtbar sind Titel 000059 und das erste gelbe Feld F3Y.
+Danach folgen Video 58 vollständig, dann 59 vollständig und schließlich 60.
+Dieser zusätzliche Block darf die folgenden Nummern nicht verschieben.
+
+METHODEN UND UNABHÄNGIGKEIT
+Das Raster wurde nach tatsächlichen Bildschirmbildern festgelegt:
+x=144, y=111, Breite/Höhe=224 Pixel; sechs Zeilen und sechs Spalten.
+Die Titelzeile liegt im Ausschnitt x=8, y=384, 300×36 Pixel.
+Titel wurden bei 1 Bild/s per OCR gelesen, das Raster bei 10 Bildern/s.
+Je Rasterfeld wurde ein zentraler Pixelbereich ausgewertet. Das einzige
+farbige Feld bestimmt die Koordinate; die relativen RGB-Kanäle bestimmen
+die Farbe durch Vergleich mit den sieben Regenbogenfarbmustern.
+
+Die Extraktion liest das Community-Transkript nicht. Die erste gemeinsame
+Ausgabe wurde vor dem maschinellen Sollvergleich gespeichert. Unabhängig
+gemessene Audioblockanfänge dienen lediglich zum Auffinden der Wiedergaben
+und der ungefähren Phasenmitten. Die Titel werden im jeweiligen Block gelesen;
+eine lückenlose Reihenfolge der Nummern wird nicht als Eingabe angenommen.
+
+Alle Titel und alle sechs Rasterkontaktbögen wurden anschließend visuell
+kontrolliert. Die menschliche Kontrolle war NICHT vollständig verblindet:
+Einzelne frühere Folgen waren aus der bisherigen Arbeit bekannt, und die
+Sollwerte von Video 28 wurden vor dieser Kontrolle von einem anderen Agenten
+genannt. Die algorithmische Bildauslesung verwendet diese Sollwerte nicht.
+
+Die mittleren Probenfenster liegen bei Audiobeginn +0,35 s + Positionsindex,
+jeweils mit ±0,19 s Konsensfenster. Alle 576 Positionen haben mindestens drei
+übereinstimmende Proben, jeweils nur ein erkanntes Symbol. Die tatsächlich
+gemessenen Rasterereignisse bestätigen, dass diese Fenster innerhalb
+stabiler Farbphasen liegen. Neun zusätzliche Kombinationen aus anderen
+Pixelbereichsgrößen und Farbschwellen bestätigen alle 576 Klassifikationen.
+
+Die erste Farbansicht kann schon als Vorschaubild vor dem Tonstart erscheinen;
+die letzte kann als Standbild bestehen bleiben. Sichtbarkeitsgrenzen sind
+deshalb keine exakten Medien- oder Tongrenzen. Die Abstände der inneren
+Rasterwechsel liegen bei der 10-Hz-Abtastung zwischen 1,0 und 1,1 Sekunden,
+Median 1,0 Sekunden. Die erste Grenze wurde bei dieser Kontrolle ausgelassen.
+
+FARBEN UND INDIGO/VIOLETT
+Die beobachteten RGB-Werte sind durch die Aufnahme gegenüber idealen
+Farbnamenwerten verschoben, bilden aber klar getrennte Gruppen. Besonders
+Indigo und Violett überlappen nicht. Für die zentralen Proben gilt R/B:
+  Indigo: 0,550000 bis 0,576271
+  Violett: 0,671569 bis 0,694836
+Zwischen beiden Bereichen liegt eine Lücke von ungefähr 0,0953.
+Das bedeutet nicht, dass Farbnamen aus einer physikalischen Wellenlänge
+gemessen wurden; geprüft wurden ausschließlich die RGB-Bildwerte.
+Vollständige Kanalstatistiken und Proben stehen in recording_all_visual_analysis.json.
+
+RELEVANTE GEGENPRÜFUNGEN
+Video 3: B6I E5V F1O F5G C5B D1R.
+Damit sind die sichtbaren Übergänge I→V und G→B dieses Videos erstmals
+an Tobis Originalaufnahme bestätigt. Die frühere Frage, ob diese beiden
+Farbschritte lediglich ein Transkriptartefakt seien, ist für Video 3 geklärt.
+
+Video 28: F6O D3V E3R A1V A1Y B5I.
+Die letzten beiden Bilder sind tatsächlich A1Y und B5I. Welche Morsezeichen
+sie begleiten, wird durch die unabhängige Tonanalyse bestimmt; diese visuelle
+Prüfung setzt kein erwartetes Morsezeichen voraus.
+
+SECHSSTELLIGE TITEL
+Alle 96 überprüften vollständigen Wiedergaben tragen die sichtbare Form
+Arcus Grid 000001 bis Arcus Grid 000096, also stets sechs Dezimalziffern mit
+führenden Nullen. Das bestätigt die Formatbeobachtung. Es belegt keine
+bestimmte Bedeutung der Nullen, keine weitere unbekannte Videomenge und
+keine kryptographische Regel. Nummernhypothesen werden separat geprüft.
+
+DATEIEN
+recording_all_visual_extract.py: OCR und Rasterauslesung ohne Transkript.
+recording_all_visual_independent.json: ursprüngliche Titel-/Rasterereignisse.
+recording_all_visual_align.py: Zuordnung zu unabhängigen Audioblockfenstern.
+recording_all_visual_title_alignment_independent.json: Titel und sechs Bildphasen.
+recording_all_visual_finalize.py: nachträglicher Transkriptabgleich und Farbkontrollen.
+recording_all_visual_analysis.json: endgültige 576 Beobachtungen samt Prüfgrenzen.
+recording_all_visual_evidence_01.png bis _06.png: sämtliche Titel und Rasterphasen.
+
+Die Evidenzbilder enthalten nur Titel- und Rasterausschnitte. Der Arbeitsordner
+recording_all_visual_work/ enthält temporäre Zwischendaten und teilweise ganze
+Handyoberflächen aus dem anfänglichen Layoutcheck; diesen Ordner NICHT archivieren.
+Die sechs Originalaufnahmen bleiben als separate Uploads erhalten.
+
+WIEDERHOLUNG
+Python mit NumPy und Pillow, ffmpeg sowie Tesseract werden benötigt.
+Die sechs Originaldateien unter ihren Namen in upload/ neben die Skripte legen.
+Zuerst recording_all_visual_extract.py ausführen. Für die Ausrichtung muss
+recording_all_audio_blocks_independent.json aus der Tonsegmentierung vorliegen.
+Danach recording_all_visual_align.py und recording_all_visual_finalize.py.
+Die Wiederholung erzeugt den temporären Arbeitsordner erneut. Schon vorhandene
+unabhängige Extraktionscaches werden wiederverwendet; für eine vollständige
+Neuberechnung einen frischen Auswertungsordner verwenden.

@@ -1,0 +1,14 @@
+{
+  "task": "Necessary byte-availability condition for a block-derived difference or XOR key.",
+  "mapping": "Video n -> Bitcoin mainnet block height n, n1..96.",
+  "input_records": "Only the563 strictly_supported_for_constraint_tests pairs.",
+  "coordinate": "q=6*(row-1)+columnIndex, column A..F=0..5. No grid rotations in this additional test.",
+  "color": "f=ROYGBIV.index(color),0..6; no color permutations.",
+  "encodings": ["7*q+f", "36*f+q"],
+  "required_keys": ["visual XOR morse", "(visual-morse) mod252", "(visual-morse) mod256"],
+  "candidate_byte_pools": ["block_hash", "merkle_root", "either_hash", "80byte_serialized_header_plus_32byte_block_hash"],
+  "mod252_rule": "For a modular252 key, each source byte is also reduced modulo252 before testing membership.",
+  "necessary_condition": "Every required key must occur somewhere in its block byte pool. This permits even a different arbitrary byte selection for each event; a missing required value disproves every index-selection rule within this pool/encoding/operation.",
+  "count": "2 encodings *3 operations *4 pools =24 necessary-condition checks. No independent query-key search is claimed.",
+  "limits": ["Does not test combinations of several source bytes, non-byte fields, additional offsets, different video/block correspondence, other symbol alphabets, or downstream decoding.", "A passing availability test would not identify any consistent selector. These known data are not an untouched holdout."]
+}

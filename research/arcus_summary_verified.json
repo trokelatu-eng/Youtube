@@ -1,0 +1,122 @@
+{
+  "sourceSHA256": "2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113",
+  "videos": 96,
+  "records": 576,
+  "complete": 575,
+  "uniqueMorse": 205,
+  "repeatedKeys": 150,
+  "contradictedKeys": 144,
+  "maxFixedSubstitutionFit": 262,
+  "windows": [
+    {
+      "start": 1,
+      "end": 12,
+      "pairCount": 25,
+      "exact": 18,
+      "coordinate": 23,
+      "repeatObservations": 20,
+      "correct": 14
+    },
+    {
+      "start": 13,
+      "end": 24,
+      "pairCount": 18,
+      "exact": 1,
+      "coordinate": 6,
+      "repeatObservations": 16,
+      "correct": 1
+    },
+    {
+      "start": 25,
+      "end": 36,
+      "pairCount": 16,
+      "exact": 2,
+      "coordinate": 3,
+      "repeatObservations": 15,
+      "correct": 2
+    },
+    {
+      "start": 37,
+      "end": 48,
+      "pairCount": 8,
+      "exact": 0,
+      "coordinate": 0,
+      "repeatObservations": 8,
+      "correct": 0
+    },
+    {
+      "start": 49,
+      "end": 60,
+      "pairCount": 20,
+      "exact": 2,
+      "coordinate": 3,
+      "repeatObservations": 16,
+      "correct": 0
+    },
+    {
+      "start": 61,
+      "end": 72,
+      "pairCount": 15,
+      "exact": 0,
+      "coordinate": 3,
+      "repeatObservations": 12,
+      "correct": 0
+    },
+    {
+      "start": 73,
+      "end": 84,
+      "pairCount": 14,
+      "exact": 0,
+      "coordinate": 1,
+      "repeatObservations": 12,
+      "correct": 0
+    },
+    {
+      "start": 85,
+      "end": 96,
+      "pairCount": 13,
+      "exact": 0,
+      "coordinate": 0,
+      "repeatObservations": 10,
+      "correct": 0
+    }
+  ],
+  "metadataVideosVerified": 36,
+  "corrections": [
+    {
+      "video": 9,
+      "sheetRow": 10,
+      "sourceURL": "https://www.youtube.com/watch?v=ZivF2PfkLog",
+      "verifiedURL": "https://www.youtube.com/watch?v=W0BwD4l8YAE",
+      "verifiedTitle": "Arcus Grid 000009",
+      "verifiedChannel": "UCuLI-e6_R5Zg7xc3wpoe03w",
+      "verification": "Original public Watch-page metadata; audiovisual transcription content not reverified"
+    },
+    {
+      "video": 10,
+      "sheetRow": 11,
+      "sourceURL": "https://www.youtube.com/watch?v=yB--1SKhFjg",
+      "verifiedURL": "https://www.youtube.com/watch?v=ZivF2PfkLog",
+      "verifiedTitle": "Arcus Grid 000010",
+      "verifiedChannel": "UCuLI-e6_R5Zg7xc3wpoe03w",
+      "verification": "Original public Watch-page metadata; audiovisual transcription content not reverified"
+    }
+  ],
+  "remainingUnknown": [
+    {
+      "type": "missing",
+      "record": {
+        "index": 161,
+        "video": 27,
+        "position": 6,
+        "sheetRow": 28,
+        "visualCoord": "C2",
+        "visualColor": "I",
+        "visual": "C2I",
+        "morse": "B6?",
+        "morseCoord": "B6",
+        "morseColor": "?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+ARCUS GRID: ORIGINALKONTROLLE DER VIDEOS 1 UND 7
+30. November 2026. Tobi / Kai.
+
+ERGEBNIS
+Der erste auffällige Unterschied zwischen Bild- und Morse-Paaren ist im
+Original bestätigt. Beide vollständigen Videos sind in Tobis Aufnahme
+enthalten, inklusive gut auswertbarem Ton. Alle zwölf sichtbaren Zeichen
+und alle zwölf Morse-Tripel stimmen mit der Community-Tabelle überein.
+Die Rohquelle benötigt an diesen Stellen keine Korrektur.
+
+AUFNAHME UND HERKUNFT
+Dateiname: ScreenRecording_11-30-2026 19-55-19_1.mp4
+Dauer: 21,0667 Sekunden; Bild: 512 × 1112; Ton: AAC, 44100 Hz, stereo.
+Die sichtbaren Videotitel lauten Arcus Grid 000001 und Arcus Grid 000007.
+Die Quelle ist die vom Nutzer unmittelbar hochgeladene Bildschirmaufnahme.
+Originalaufnahme: https://chatgpt.com/library?file_id=libfile_fde3_f-deface68e9f081919539a09ab9507380_d403610a66ec8191a7470834ef566028&account_id=personal
+SHA256 und genaue Herkunftsmetadaten stehen in recording_validation.json.
+
+VOLLSTÄNDIGER ABGLEICH NACH REIHENFOLGE
+Position       Video 1 Bild/Morse       Video 7 Bild/Morse
+1              A6Y / C5V               D2Y / B3R
+2              F5B / A3O               A2B / B4G
+3              F2B / E3O               A6G / B5B
+4              B3R / E5R               F5B / A3O
+5              D5G / B4G               D6R / E4G
+6              E2I / F6B               E2I / D3V
+
+SCHLÜSSELBELEG
+Video 1, fünfte Gruppe: B4G / D5G.
+  D5G bedeutet Spalte D (vierte von links), Zeile 5 von oben, Grün.
+Video 7, zweite Gruppe: B4G / A2B.
+  A2B bedeutet Spalte A (erste von links), Zeile 2 von oben, Blau.
+Das Morse-Tripel ist in beiden Fällen eindeutig:
+  B = -...     4 = ....-     G = --.
+
+Gleichzeitig bleibt A3O / F5B in beiden Videos unverändert:
+  Video 1 Position 2 und Video 7 Position 4.
+Die Beziehung zwischen den Kanälen ist somit teilweise stabil, während die
+geprüfte B4G-Zuordnung abweicht. Dies ist kein Transkriptionsfehler dieser
+beiden Videos. Es beweist für sich genommen noch keinen dynamischen Schlüssel.
+
+ZEITEN RELATIV ZUR AUFNAHME
+V1 Morse B4G: 5,034–5,875 s.
+V1 sichtbares D5G: ungefähr 5,33–6,30 s.
+V7 Morse B4G: 14,538–15,378 s.
+V7 sichtbares A2B: ungefähr 14,43–15,40 s.
+
+Die sechs Morsegruppen und sechs Bildphasen wurden nach ihrer Reihenfolge
+verglichen. Die Grenzen sind zeitlich nicht identisch: Bildphasen dauern
+ungefähr eine Sekunde, Morsegruppen je nach Zeichen unterschiedlich lange.
+Damit ist die Reihenfolge geprüft; die beabsichtigte mathematische oder
+zeitliche Verknüpfung beider Kanäle bleibt eine offene Rätselaufgabe.
+
+AUDIOPRÜFUNG
+Die Tonanalyse erfolgte zunächst unabhängig ohne Nachschlagen der Tabelle.
+134 Impulse ergeben 36 Morsezeichen, gegliedert in zwölf Tripel.
+Dominanter Ton: ungefähr 1000 Hz.
+Basiseinheit der Morse-Zeitstruktur: ungefähr 24,003 ms in beiden Clips.
+Neun verschiedene Erkennungsschwellen ergaben dieselbe Punkt-Strich-Folge.
+Keine abgeschnittenen Tonimpulse, unvollständigen Zeichen oder fehlenden
+inneren Trennpausen festgestellt. Kein erkennbarer Geschwindigkeitswechsel
+innerhalb oder zwischen den ausgewerteten Tonfolgen. Die absolute
+Wiedergabeeinstellung ist allein aus dem Ton nicht feststellbar.
+
+BILDPRÜFUNG
+Bildfolge mit 30 Stichproben pro Sekunde ausgewertet. Das Puzzle-Gitter
+liegt bei x=144, y=111 und umfasst 224 × 224 Pixel. Die Zellmittelpunkte
+wurden auf Farbe geprüft. Bei eingeblendeten Playerbedienelementen werden
+Farben dunkler: Die ersten beiden Phasen von Video 7 sind davon betroffen.
+Helligkeitsnormalisierung und Sichtprüfung bestätigen Gelb und Blau.
+Die beiden strittigen Felder D5G und A2B wurden zusätzlich einzeln angesehen.
+Screenshots mit sonstigen App-Inhalten sind nicht Bestandteil des Archivs.
+
+DATEIEN UND WIEDERHOLUNG
+recording_validation.json enthält die beiden Quellenfolgen, ihren vollständigen
+Abgleich mit dem Transkript und sämtliche relevanten Herkunftsangaben.
+recording_audio_analysis.json enthält Zeichen, Impulse und Zeitgrenzen.
+recording_audio_character_timings.tsv enthält die lesbare Zeichen-Zeitliste.
+recording_audio_waveform.png zeigt die gemessene Tonspur mit Beschriftungen.
+recording_visual_events.json enthält die zwölf beobachteten Bildphasen.
+
+Die ergänzenden Python-Skripte benötigen NumPy, SciPy, Matplotlib und ffmpeg.
+Die Originalaufnahme ist separat hochgeladen und nicht nochmals im Archiv.
+Ihr Dateipfad kann als erstes Argument übergeben werden, zum Beispiel:
+  python recording_audio_analyze.py '/Pfad/zur/Aufnahme.mp4'
+  python recording_visual_analyze.py '/Pfad/zur/Aufnahme.mp4'
+Die Audioanalyse erzeugt recording_audio_mono.wav bei Bedarf selbst.
+Die Bildanalyse ist auf Bildgröße und Gitterposition dieser Aufnahme bezogen.
+
+OFFEN
+Keine Entschlüsselung oder bestätigter Klartext. Andere Videos bleiben in
+ihren Bild-/Toninhalten ungeprüft. Video 28 Positionen 5/6 sind weiterhin
+ein gezielter Kontrollpunkt für zwei direkt aufeinanderfolgende C3G-Gruppen.

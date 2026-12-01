@@ -1,0 +1,131 @@
+ARCUS GRID – BEGRENZTE PRÜFUNG DER ZIFFERNFOLGE 7117
+30. November 2026. Forschung für Tobi / Kai.
+
+AUSGANGSPUNKT
+Geprüft wird die wörtliche Endung 7117 des aktuell vom Hauptagenten geprüften
+Handles @arcusgrid7117. 007117 ist dagegen eine nachträglich mit Nullen
+aufgefüllte Schreibweise, nicht die beobachtete wörtliche Endung. Aus dem
+heutigen Handle wird hier kein Beleg für einen ursprünglichen Hinweis aus
+dem Veröffentlichungsjahr 2014 abgeleitet. Die zeitliche Quellenprüfung des
+Handles wird im Hauptbericht geführt.
+
+Diese Ergänzung untersucht ausschließlich die vorgeschlagenen Videoauswahlen,
+direkte Raster-/Farbindizes und die Behauptung einer möglichen Endlösung.
+Es wird keine beliebige Ausleseregel an die gewünschten Ziffern angepasst.
+
+1. ALLE ZERLEGUNGEN IN VORHANDENE VIDEONUMMERN
+Eine vierstellige Zeichenfolge hat drei mögliche Schnittstellen, also acht
+Dezimalzerlegungen. Von 7117 ergeben genau fünf ausschließlich Nummern aus
+dem vorhandenen Bereich 1 bis 96:
+
+Zerlegung       Videoauswahl in dieser Reihenfolge
+71|17           71, 17
+7|1|17          7, 1, 17
+7|11|7          7, 11, 7
+71|1|7          71, 1, 7
+7|1|1|7         7, 1, 1, 7
+
+Die übrigen drei Zerlegungen sind 7117, 7|117 und 711|7. Sie verlangen
+Nummern außerhalb des vorhandenen 96er-Datensatzes. Wiederholte Nummern
+in den zulässigen Auswahlen werden nicht entfernt.
+
+Für alle fünf Auswahlen werden nur die Videos 1, 7, 11, 17 und 71 benötigt.
+Ihre sechs Bild- und Morse-Tripel laut unverändertem Transkript lauten:
+
+Video 1
+  Bild:  A6Y F5B F2B B3R D5G E2I
+  Morse: C5V A3O E3O E5R B4G F6B
+Video 7
+  Bild:  D2Y A2B A6G F5B D6R E2I
+  Morse: B3R B4G B5B A3O E4G D3V
+Video 11
+  Bild:  C6G D6B D4I F5G C3O B2O
+  Morse: D1O E4G B4V A6Y D2R B3V
+Video 17
+  Bild:  B2Y D6B D2Y E3G F5B E5I
+  Morse: B3I E4G B3R D4G A4O F4G
+Video 71
+  Bild:  B6I A4O C5V B2Y C4R D2B
+  Morse: C1I F4O A5G B2O F2R F4G
+
+Die finale Tonprüfung weist bei manchen Videos gekappte Schlusszeichen aus.
+Die Morsefolgen oben sind daher ausdrücklich eine getreue Wiedergabe der
+Tabelle, nicht die pauschale Behauptung, jedes Schlusszeichen sei allein aus
+dem neuen Originalton eindeutig. Der vollständige Originalstatus steht im
+Medienbericht. Die Rohquelle wird nicht durch einen Wunschwert verändert.
+
+Die Videoauswahl allein sagt noch nicht, welches der sechs Ereignisse, welche
+Koordinate, welcher Farbkanal oder welche Rechenoperation gelesen werden soll.
+Es wird deshalb aus diesen Folgen keine Nachricht behauptet.
+
+2. NUR UNTER DER ZUSÄTZLICHEN ASCII-ANNAHME
+Wird die zuvor untersuchte, unbewiesene Beschriftung Code = Videonummer + 31
+vorgegeben, ergeben die fünf Videoauswahlen:
+
+Zerlegung       Vorgegebene ASCII-Codes       Ausgabe
+71|17           102, 48                      f0
+7|1|17          38, 32, 48                   & SPACE 0
+7|11|7          38, 42, 38                   &*&
+71|1|7          102, 32, 38                  f SPACE &
+7|1|1|7         38, 32, 32, 38               & SPACE SPACE &
+
+SPACE bezeichnet genau ein Leerzeichen. Im JSON stehen die unveränderten
+Zeichenketten einschließlich dieser Leerzeichen. Diese Ausgaben entstehen
+allein aus den gewählten Nummern und der zusätzlich gesetzten ASCII-Regel.
+Sie sind keine Decodierung der Videozeichen und kein belegtes Passwort.
+Es wurde nicht nach nachträglichen Bedeutungen dieser kurzen Ausgaben gesucht.
+
+3. RASTERPOSITIONEN, KOORDINATEN UND FARBEN
+Als unmittelbare Ereignispositionen sind 7,1,1,7 unzulässig: Jedes Video hat
+sechs Positionen, also liegen beide Siebenen außerhalb von 1..6. Ebenso sind
+die unmittelbaren Koordinatenpaare 7/1 und 1/7 außerhalb eines 6-mal-6-Rasters.
+Eine Modulo-Reduktion, ein Versatz oder eine andere Feldnummerierung wäre
+jeweils eine zusätzliche, noch unbelegte Regel.
+
+Unter genau einer ausdrücklich festgelegten Farbkonvention, ROYGBIV = 1..7,
+ergibt 7117 die Folge V R R V, also Violett, Rot, Rot, Violett. Eine andere
+Zählung oder Palettenreihenfolge darf nicht stillschweigend eingesetzt werden.
+
+Diese konkrete Viererfolge wurde im unveränderten Transkript gesucht:
+  Bildfarben:  0 Treffer innerhalb von Videos, 0 über Videogrenzen.
+  Morsefarben: 0 Treffer innerhalb von Videos, 0 über Videogrenzen.
+
+Je Kanal wurden 288 inneren Viererfenster und 285 Fenster über Videogrenzen
+geprüft, insgesamt jeweils 573. Die einzige in der Tabelle bereits als ?
+markierte Farbe könnte ebenfalls keinen passenden VRRV-Treffer ergänzen.
+Später erkannte Originaltonmehrdeutigkeiten sind davon getrennt: Die negative
+Farbsuche ist hier ein Transkriptbefund, keine zusätzliche Entscheidung über
+unsichere Schlusszeichen.
+
+Es wurden weder Ereignisse übersprungen noch Videos umsortiert oder beliebige
+Farbenpermutationen angepasst. Das Muster wurde nach Betrachtung der Kennung
+vorgeschlagen. Selbst ein Treffer wäre daher zunächst nur eine Fundstelle,
+kein statistischer Nachweis eines Schlüssels. Das Fehlen eines direkten
+Treffers schließt eine indirekte Verwendung der Farben nicht allgemein aus.
+
+4. VIDEO 7117 ODER ENDPASSWORT 7117
+Ein Video mit der Nummer 7117 ist im vorliegenden Datensatz 1..96 nicht
+enthalten. Daraus folgt keine Aussage, ob irgendwo eine weitere öffentliche
+Datei, ein anderes Video oder eine verborgene Folgestufe existiert.
+
+7117 lässt sich ohne ein konkretes Ziel nicht als Passwort bestätigen:
+Es gibt hier keine angegebene Passwortabfrage, keinen kryptographischen
+Prüfwert und kein erwartetes Ergebnisartefakt. Eine kurze plausible Ziffernfolge
+ist allein kein Nachweis einer Endlösung. Es wurde kein Passwort ausprobiert.
+
+ERGEBNIS
+Die fünf Videoauswahlen sind vollständig und exakt dokumentiert. Keine davon
+liefert schon eine Ausleseregel. Der direkte Rasterindex scheitert an der 7;
+die ausdrücklich geprüfte Farblesung VRRV hat im Transkript keinen direkten
+Treffer. Video 7117 liegt außerhalb der vorhandenen Sammlung, und die
+Passwortdeutung hat derzeit keinen Prüfer. Eine Lösung ist nicht nachgewiesen.
+
+DATEIEN
+arcus_number4_7117.py: reproduzierbare vollständige Zerlegungs- und Mustersuche.
+arcus_number4_7117.json: alle Auswahlen mit den vollständigen Videozeichen,
+  ASCII-Ausgaben, Ausschlüssen und Suchfensterzahlen.
+arcus_number4_7117_notes.txt: dieser Bericht.
+Aufruf: python3 arcus_number4_7117.py
+
+Quelle: arcus_data.json; Rohtranskript unverändert.
+CSV-SHA256: 2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113

@@ -1,0 +1,37 @@
+ARCUS GRID – TEMPO UND PAUSEN IN ALLEN 96 VIDEOS
+
+Quelle: sechs Bildschirmaufnahmen, unabhängig extrahierte Zeichenregionen
+und sichtbare Titel. Keine zusätzliche Ton- oder Zeicheninterpretation durch
+diese Auswertung. Die Textlängen stammen ausdrücklich aus dem unveränderten
+Transkript; unbekannte/abgeschnittene Endfarben werden damit nicht ergänzt.
+
+Die 59 vollständig transkribierten Folgen mit höchstens247 Einheiten
+haben Punkteinheiten nahe24ms. Alle 36 Folgen ab249 Einheiten liegen
+darunter. Das entspricht einer Grenze nahe sechs Sekunden bei24ms. Der
+Zusammenhang ist deskriptiv und spricht für einen Effekt der Nachrichtenlänge.
+Welcher Erzeugungs-/Verarbeitungsschritt ihn verursacht, bleibt unbewiesen.
+Gleich lange transkribierte Folgen haben unterschiedliche Tempi, beispielsweise
+die Videos20,40,75 und94 mit jeweils261 Einheiten. Eine universelle exakte
+Regel allein aus dieser Zeichenlänge reicht daher nicht aus. Insbesondere
+ist dies kein Verfahren zur Ergänzung vonB6? in Video27.
+
+Alle1632 Pausen zwischen den18 Zeichen wurden gemessen:1152 Zeichenpausen
+und480 Gruppenpausen. Wegen der RMS-Hüllkurve liegen die gewöhnlichen
+gemessenen Lücken bei ungefähr2,7 bzw6,7 Einheiten statt den idealen3/7.
+Diese Messgrenze darf nicht als neue Kodierungsregel ausgegeben werden.
+
+Video69 hat zwischen dem fünften und sechsten Tripel eine zusätzliche Pause
+von ungefähr vier Einheiten: Ende der Region des15.Zeichens89,058s, Beginn
+des16.Zeichens89,315s in Datei22-41-43. Das sind ungefähr257ms bzw10,70
+gemessene Einheiten. Die anderen Gruppenpausen liegen um6,7 Einheiten.
+Das erklärt, weshalb seine Tonspanne rund96ms länger als die einfache
+Standardrechnung ist, obwohl die gelesenen Zeichen mit der Tabelle stimmen.
+Die Ursache bleibt offen; ein einzelner längerer Abstand ist kein Klartext.
+
+Video56 besitzt außerdem eine kürzere lokale Messlücke vor Zeichen17
+(45ms). Aus einer solchen Signalabweichung allein folgt keine absichtliche
+Kürzung einer Morse-Einheit. Die Zeichenprüfung bleibt beim Audioaudit.
+
+Dateien: arcus_timing4_results.json enthält alle96 Tempozeilen und1632 Lücken;
+arcus_timing4_observed.png visualisiert den Längenzusammenhang und Video69.
+Wiederholung: python3 arcus_timing4_analysis.py; benötigt NumPy/Matplotlib.

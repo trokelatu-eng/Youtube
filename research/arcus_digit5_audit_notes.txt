@@ -1,0 +1,186 @@
+ARCUS GRID – UNABHÄNGIGE GEGENPRÜFUNG DER SECHS STELLUNGEN
+Runde 5, 30. November 2026. Untersuchung für Tobi / Kai.
+
+DATEN
+Die allgemeinen Belege in Abschnitten 1 bis 5 verwenden ausschließlich die ersten fünf
+Positionen aller 96 Videos: 480 vollständig gewöhnlich identifizierte Paare.
+Kein Schlussfragment, keine Abschlussannahme und keine unsichere Farbe geht
+in die folgenden Widerspruchsbelege ein. Die Rohquelle wird nicht verändert.
+
+MODELLANNAHME
+Die sechs Titelziffern können Stellungen bzw. beliebige Bewegungen von sechs
+Zeilen oder sechs Spalten festlegen. Nach Rückrechnung dieser Bewegungen
+soll eine einzige unbekannte Grundtabelle F die beiden Tripelkanäle verbinden:
+
+    B_i^(-1)(Bild_i) = F(A_i^(-1)(Morse_i)).
+
+A_i und B_i dürfen beliebige zur geprüften Geometrie passende Bewegungen
+haben. Die Ziffernzuordnung, Uhrzeit, bisherige Ereignisse oder Farben dürfen
+die Bewegungsbeträge beliebig beeinflussen. Die Grundtabelle muss nicht
+bijektiv sein. Die Farben werden von den räumlichen Bewegungen nicht geändert
+und sind Teil der über die Grundtabelle übersetzten Tripel.
+
+1. KAPAZITÄTSBELEG FÜR REINE SPALTENBEWEGUNGEN
+Bei einer Bewegung innerhalb einer Spalte bleiben Spalte und Farbe erhalten.
+Zur gleichen Klasse (Spalte,Farbe) gehören genau sechs mögliche Grundadressen,
+eine pro Zeile. Eine feste Funktion kann diesen sechs Grundadressen höchstens
+sechs verschiedene Ausgabeklassen (Spalte,Farbe) zuweisen. Auch beliebige
+Bewegungen der Ausgabe innerhalb ihrer Spalten ändern diese Klassen nicht.
+
+Ein Gegenbeleg mit sieben verschiedenen Ausgabeklassen:
+Video/Position    Morse    Bild    Bildklasse (Spalte,Farbe)
+6/1               A5Y     C5B     C/B
+11/4              A6Y     F5G     F/G
+12/3              A4Y     E1B     E/B
+12/5              A3Y     D4Y     D/Y
+13/4              A5Y     C5G     C/G
+15/5              A6Y     E6G     E/G
+24/1              A3Y     D5I     D/I
+
+Alle Eingaben gehören zur Klasse A/Y. Sie könnten durch jede erlaubte
+Eingabebewegung nur auf die sechs latenten Adressen A1Y bis A6Y gelangen.
+Die sieben verschiedenen Ausgabeklassen sind deshalb unmöglich, solange
+die beschriebene gemeinsame Grundtabelle und Geometrie gelten.
+
+Dieser Beleg ist stärker als ein endlicher Test bestimmter Schrittweiten:
+Er gilt für beliebige Rotationen und sogar beliebige Umordnungen innerhalb
+der Spalten, auch für getrennte Bewegungen der sieben Farbebenen.
+
+2. ENTSPRECHENDE ZEILEN- UND ACHSENKOMBINATIONEN
+Für Bewegungen innerhalb von Zeilen bleibt (Zeile,Farbe) erhalten. Derselbe
+Beweis funktioniert dann mit den sechs möglichen Spalten als Grundadressen.
+Er funktioniert auch, wenn der Eingabekanal nur Spaltenbewegungen und der
+Ausgabekanal nur Zeilenbewegungen erhält oder umgekehrt.
+
+Geprüft sind damit vier reine Achsenkombinationen in beiden Kanalrichtungen.
+Alle acht verletzen die Sechsergrenze. Konkrete siebenklassige Originalbelege
+und sämtliche beobachteten Gruppengrößen stehen in der Ergebnisdatei.
+
+3. NUR EIN KANAL WIRD RÄUMLICH BEWEGT
+Wenn ausschließlich die Ausgabe beliebig räumlich bewegt wird, muss ihre
+Farbe für dieselbe exakte Eingabe gleich bleiben. Die räumliche Bewegung
+kann Farbe nicht verändern. Auch diese Bedingung widerspricht den Daten.
+
+Wenn ausschließlich die Eingabe beliebig räumlich bewegt wird, gibt es pro
+Eingabefarbe nur 36 latente Grundadressen. Eine feste Grundtabelle kann daraus
+höchstens 36 verschiedene vollständige Ausgaben erzeugen. Die Beobachtungen
+überschreiten diese Grenze. Für beide Richtungen sind vollständige Belege
+mit 37 verschiedenen Ausgaben gespeichert.
+
+Diese einseitigen Belege erlauben auch gemischte Zeilen-/Spaltenbewegungen
+oder andere beliebige räumliche Permutationen auf der jeweils bewegten Seite.
+
+4. UNABHÄNGIGE KONTROLLE DER SEED-KOLLISIONEN
+Die Root-/Clock-Belege wurden separat aus den Original-Lesungen nachgerechnet:
+
+Wörtliche Rotation um d Schritte auf einem Sechserring, also d modulo 6:
+  Video 4 und 64: gleiche Stellungen 000004, gleiche Position 3,
+  gleiches Morse C5V, aber Bilder A6Y und E3G.
+  Das schließt jede deterministische zeitgesteuerte Funktion aus genau
+  diesen Stellungen, der Position und dem aktuellen Morsewert aus.
+
+  Video 1 und 61: gleiche Stellungen 000001, erstes Bild A6Y,
+  aber Morse C5V bzw. B6Y.
+  Video 15 und 75: gleiche Stellungen 000015, erstes Bild A6V,
+  aber Morse B6B bzw. F1Y.
+  Diese umgekehrten Gegenbelege liegen bereits am ersten Schritt und können
+  deshalb nicht durch unterschiedliche Vorgeschichten repariert werden.
+
+Alternative einbasige Stellung: 0 bleibt 0, positive d werden (d−1) modulo 6:
+  Video 40 und 47: gleiche Stellungen 000030, Position 3,
+  gleiches Morse B1Y, aber E2B bzw. A6B.
+  Video 20 und 81: gleiche Stellungen 000010, erstes Morse F6Y,
+  aber A6I bzw. E1O. Der zweite Beleg liegt schon am ersten Schritt.
+
+Die Kollisionsaussagen setzen einen vollständigen Reset aus diesen sechs
+Stellungen voraus. Wer die ganze Videonummer, ungekürzte Ziffern oder einen
+Zähler vollständiger Umdrehungen zusätzlich speichert, hat einen größeren
+Zustand und damit ein anderes Modell. Unterschiedliche Vorgeschichten
+bleiben beim gewöhnlichen Modulo-6-Modell in Morse→Bild ausdrücklich offen:
+Ein gleicher aktueller Eingang an Position 3 beweist keine gleiche Vorgeschichte.
+
+5. WAS DAMIT NICHT AUSGESCHLOSSEN IST
+Die Achtfach-Achsenprüfung erfasst keine beidseitige Mischung von Zeilen-
+und Spaltenbewegungen. Solche Bewegungen können beide Koordinaten ändern.
+Sie erfasst auch keine veränderlichen Farblabels, keine zusätzlich wechselnde
+Grundtabelle und keine allgemeine gemeinsame Berechnung aus zwei Kanälen.
+Wenn Farben nur Befehle sind und die Nutzdaten allein aus Koordinaten bestehen,
+muss das entsprechende Projektionsmodell separat geprüft werden.
+
+Die Belege erklären nicht die Absicht des Erstellers und beweisen nicht,
+dass die gemeinsame Zahl sechs bedeutungslos ist. Sie bestimmen genau,
+welche konkreten Interpretationen einer gemeinsamen festen Grundtabelle
+mit räumlichen Sechserstellungen nicht mit den Aufnahmen vereinbar sind.
+
+6. UNABHÄNGIGER NACHLAUF DES FEEDBACK-SIMULATORS
+Ein zweiter, unabhängig geschriebener Simulator kontrolliert 14 ausgewählte
+der 18.432 vorher spezifizierten Feedback-Modelle. Er importiert keinen Code
+des Suchprogramms. Während das Suchprogramm an jeder physischen Zelle deren
+ursprüngliche Grundzelle speichert, verfolgt die Gegenprüfung für jedes
+ursprüngliche Zelltoken dessen aktuelle physische Koordinate. Erst beim
+Ablesen wird das Token an der beobachteten Stelle gesucht. Damit wird die
+Inverse nach gemischten Zeilen- und Spaltenbewegungen unabhängig kontrolliert.
+
+Die Auswahl deckt alle zwölf Ziffernordnungen, alle sechs Betragsregeln,
+alle vier bewegten Seitenkombinationen, alle vier Linienquellen, beide
+Vorzeichen und beide Richtungen des Achswechsels ab. Die gesondert vom
+Feedback-Agenten bereitgestellten Modelle 194 und 3267 sind enthalten.
+
+Für jedes dieser 14 Modelle wurden alle 563 streng gestützten Paare erneut
+normalisiert und drei Projektionen geprüft: Tripel→Tripel, Koordinate→Koordinate
+und Tripel→Koordinate. Sämtliche 42 Ergebnisse stimmen in allen Kennzahlen
+und im ersten gespeicherten Widerspruch exakt mit dem Suchprogramm überein.
+Das ist eine Stichprobe der Implementierung, keine zweite vollständige
+Enumeration aller 18.432 Parameterkombinationen.
+
+Alle 14 ausgewählten Modelle scheitern zusätzlich auf den 557 gewöhnlich
+identifizierten Paaren und auch auf den 480 Paaren der Positionen 1 bis 5.
+Kein Ergebnis der Stichprobe hängt dadurch von einer Schlussannahme ab.
+
+Eine zusätzliche analytische Kontrolle erstreckt diese Robustheit auf die
+vollständige Suchfamilie: Die gespeicherten globalen Mindestlöschungsabstände
+zur Konsistenz einer festen Funktion betragen 300, 412 und 258 Paare für die
+drei Projektionen. Unter den 563 Paaren sind nur 83 an Position 6. Entfernt
+man diese 83 Beobachtungen vollständig aus der Konsistenzprüfung, kann jeder
+Abstand höchstens um 83 sinken. Daher bleiben Untergrenzen von 217, 329 und
+175 Widerspruchsentfernungen bereits auf den 480 Positionen 1 bis 5. Das
+sind hergeleitete Untergrenzen, keine separat gemessenen Minima. Position 6
+löst keine relevante Fortbewegung mehr aus, und jedes Video beginnt neu;
+das Weglassen ihrer Prüfung ändert also keine übrige normalisierte Adresse.
+
+Anschaulicher Gegenbeleg für Modell 194:
+Direkte Ziffernordnung, Anfangsverschiebung jeder Zeile um minus ihre
+Titelziffer. Nach jedem Ereignis wird die vom Morse-Spaltenbuchstaben
+bezeichnete Spalte um minus einen Schritt verschoben. Beide Kanäle bewegen
+sich gleich. Abgelesen wird vor dem jeweiligen Update.
+
+  Video 1, Position 4: Morse E5R normalisiert zu F6R;
+                      Bild B3R normalisiert zu B3R.
+  Video 5, Position 3: Morse A6R normalisiert zu F6R;
+                      Bild D1I normalisiert zu D1I.
+
+Eine einzige feste Grundtabelle müsste damit F6R zugleich nach B3R und D1I
+übersetzen. Die Zeugen sind beide gewöhnlich identifiziert und nichtterminal.
+
+Für Modell 3267 wurden auch die gegensinnige Bewegung beider Seiten,
+die zyklisch verschobene Ziffernordnung und der Achswechsel bestätigt:
+Video 3, Position 4 und Video 5, Position 6 haben beide rohe Tripel
+Morse D3B und Bild F5G. Die Rückrechnung liefert jeweils D3B als Eingang,
+aber C4G beziehungsweise F5G als Ausgabe. Auch diese konkreten Zeugen
+tragen ausschließlich den Status identified.
+
+METHODISCHE GRENZE
+Die Aufnahmen und Tabellen waren aus der bisherigen Arbeit bereits bekannt.
+Eine vor dem neuen Lauf gespeicherte Parameterspezifikation macht sie nicht
+nachträglich zu einem unangetasteten Testsatz. Hier werden harte notwendige
+Bedingungen bzw. exakte Widersprüche geprüft; die Ergebnisse sind keine
+statistischen Evidenzen für einen bevorzugten noch passenden Entschlüsseler.
+Die Zahl gescheiterter Varianten misst nicht die Wahrscheinlichkeit, dass
+der Ersteller die gemeinsame Zahl sechs absichtlich oder zufällig verwendete.
+
+DATEIEN
+arcus_digit5_audit_invariants.py: unabhängige Berechnung ohne Agenten-Helfer.
+arcus_digit5_audit_results.json: Beweise, Originalzeugen, Gruppen und Scope.
+arcus_digit5_audit_replay.py: unabhängiger physischer Token-Simulator.
+arcus_digit5_audit_replay.json: 14 Parameterfälle, 42 Projektionen und Zeugen.
+arcus_digit5_audit_notes.txt: diese Erläuterung.

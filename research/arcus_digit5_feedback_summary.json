@@ -1,0 +1,436 @@
+{
+  "specification_file": "arcus_digit5_feedback_specification.json",
+  "strict_records": 563,
+  "actual_parameter_normalizations": 18432,
+  "distinct_normalization_arrays": 18432,
+  "reverse_family_proof": {
+    "videos": [
+      1,
+      61
+    ],
+    "position": 1,
+    "seed_mod6": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "same_visual_input": "A6Y",
+    "different_morse_outputs": [
+      "C5V",
+      "B6Y"
+    ],
+    "different_morse_coordinates": [
+      "C5",
+      "B6"
+    ],
+    "proof": "Identical normalized seed and first visible input imply identical normalized input. Different Morse coordinates remain different under the same permutation. Feedback has not yet occurred. Therefore V->M fixed shared deterministic lookup fails for every listed state specification, also for coordinate targets.",
+    "limitation": "Depends on the seed containing only the six title digits reduced modulo6, no extra unreduced video index or global running history."
+  },
+  "summary": {
+    "triplet_to_triplet": {
+      "tested_parameter_combinations": 18432,
+      "exact_models": 0,
+      "exact_on_videos1_to48": 0,
+      "minimum_conflicting_input_keys": 132,
+      "minimum_required_record_removals": 300,
+      "fewest_conflicts_example": {
+        "spec": {
+          "id": 6200,
+          "order_id": 4,
+          "seed_sign": -1,
+          "initial_axis": "row",
+          "update_axis": "row",
+          "line_source": "M_row",
+          "amount": "title_digit_on_line",
+          "update_sign": -1,
+          "moving_sides": "M"
+        },
+        "metrics_row": [
+          6200,
+          6200,
+          214,
+          132,
+          300,
+          71,
+          210,
+          21,
+          26,
+          17,
+          26
+        ],
+        "witness": {
+          "normalized_input": 210,
+          "normalized_outputs": [
+            21,
+            26
+          ],
+          "first": {
+            "video": 3,
+            "position": 6,
+            "morse": "A6R",
+            "visual": "D1R",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "second": {
+            "video": 5,
+            "position": 3,
+            "morse": "A6R",
+            "visual": "D1I",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "record_indices": [
+            17,
+            26
+          ]
+        }
+      },
+      "mixed_axis_both_sides_audit_example": {
+        "spec": {
+          "id": 194,
+          "order_id": 0,
+          "seed_sign": -1,
+          "initial_axis": "row",
+          "update_axis": "column",
+          "line_source": "M_column",
+          "amount": "one",
+          "update_sign": -1,
+          "moving_sides": "both_same"
+        },
+        "metrics_row": [
+          194,
+          194,
+          214,
+          147,
+          328,
+          77,
+          245,
+          91,
+          26,
+          3,
+          26
+        ],
+        "witness": {
+          "normalized_input": 245,
+          "normalized_outputs": [
+            91,
+            26
+          ],
+          "first": {
+            "video": 1,
+            "position": 4,
+            "morse": "E5R",
+            "visual": "B3R",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "second": {
+            "video": 5,
+            "position": 3,
+            "morse": "A6R",
+            "visual": "D1I",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "record_indices": [
+            3,
+            26
+          ]
+        }
+      }
+    },
+    "coord_to_coord": {
+      "tested_parameter_combinations": 18432,
+      "exact_models": 0,
+      "exact_on_videos1_to48": 0,
+      "minimum_conflicting_input_keys": 36,
+      "minimum_required_record_removals": 412,
+      "fewest_conflicts_example": {
+        "spec": {
+          "id": 2988,
+          "order_id": 1,
+          "seed_sign": 1,
+          "initial_axis": "column",
+          "update_axis": "column",
+          "line_source": "V_column",
+          "amount": "title_digit_on_line",
+          "update_sign": 1,
+          "moving_sides": "M"
+        },
+        "metrics_row": [
+          2988,
+          2988,
+          36,
+          36,
+          412,
+          36,
+          35,
+          10,
+          18,
+          5,
+          9
+        ],
+        "witness": {
+          "normalized_input": 35,
+          "normalized_outputs": [
+            10,
+            18
+          ],
+          "first": {
+            "video": 1,
+            "position": 6,
+            "morse": "F6B",
+            "visual": "E2I",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "second": {
+            "video": 2,
+            "position": 4,
+            "morse": "F6G",
+            "visual": "A4V",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "record_indices": [
+            5,
+            9
+          ]
+        }
+      },
+      "mixed_axis_both_sides_audit_example": {
+        "spec": {
+          "id": 194,
+          "order_id": 0,
+          "seed_sign": -1,
+          "initial_axis": "row",
+          "update_axis": "column",
+          "line_source": "M_column",
+          "amount": "one",
+          "update_sign": -1,
+          "moving_sides": "both_same"
+        },
+        "metrics_row": [
+          194,
+          194,
+          36,
+          36,
+          458,
+          36,
+          35,
+          13,
+          34,
+          3,
+          12
+        ],
+        "witness": {
+          "normalized_input": 35,
+          "normalized_outputs": [
+            13,
+            34
+          ],
+          "first": {
+            "video": 1,
+            "position": 4,
+            "morse": "E5R",
+            "visual": "B3R",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "second": {
+            "video": 3,
+            "position": 1,
+            "morse": "C6O",
+            "visual": "B6I",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "record_indices": [
+            3,
+            12
+          ]
+        }
+      }
+    },
+    "triplet_to_coord": {
+      "tested_parameter_combinations": 18432,
+      "exact_models": 0,
+      "exact_on_videos1_to48": 0,
+      "minimum_conflicting_input_keys": 128,
+      "minimum_required_record_removals": 258,
+      "fewest_conflicts_example": {
+        "spec": {
+          "id": 6200,
+          "order_id": 4,
+          "seed_sign": -1,
+          "initial_axis": "row",
+          "update_axis": "row",
+          "line_source": "M_row",
+          "amount": "title_digit_on_line",
+          "update_sign": -1,
+          "moving_sides": "M"
+        },
+        "metrics_row": [
+          6200,
+          6200,
+          214,
+          128,
+          266,
+          66,
+          136,
+          27,
+          6,
+          4,
+          37
+        ],
+        "witness": {
+          "normalized_input": 136,
+          "normalized_outputs": [
+            27,
+            6
+          ],
+          "first": {
+            "video": 1,
+            "position": 5,
+            "morse": "B4G",
+            "visual": "D5G",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "second": {
+            "video": 7,
+            "position": 2,
+            "morse": "B4G",
+            "visual": "A2B",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "record_indices": [
+            4,
+            37
+          ]
+        }
+      },
+      "mixed_axis_both_sides_audit_example": {
+        "spec": {
+          "id": 194,
+          "order_id": 0,
+          "seed_sign": -1,
+          "initial_axis": "row",
+          "update_axis": "column",
+          "line_source": "M_column",
+          "amount": "one",
+          "update_sign": -1,
+          "moving_sides": "both_same"
+        },
+        "metrics_row": [
+          194,
+          194,
+          214,
+          146,
+          308,
+          75,
+          245,
+          13,
+          3,
+          3,
+          26
+        ],
+        "witness": {
+          "normalized_input": 245,
+          "normalized_outputs": [
+            13,
+            3
+          ],
+          "first": {
+            "video": 1,
+            "position": 4,
+            "morse": "E5R",
+            "visual": "B3R",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "second": {
+            "video": 5,
+            "position": 3,
+            "morse": "A6R",
+            "visual": "D1I",
+            "morse_character_statuses": [
+              "identified",
+              "identified",
+              "identified"
+            ]
+          },
+          "record_indices": [
+            3,
+            26
+          ]
+        }
+      }
+    }
+  },
+  "row_columns": [
+    "spec_id",
+    "normalization_canonical_spec_id",
+    "distinct_input_keys",
+    "conflicting_input_keys",
+    "minimum_record_removals",
+    "conflicting_training_keys_videos1_to48",
+    "witness_input",
+    "witness_output1",
+    "witness_output2",
+    "witness_record_index1",
+    "witness_record_index2"
+  ],
+  "elapsed_seconds": 24.572656631469727,
+  "limitations": [
+    "Unknown arbitrary line permutations beyond cyclic/reversed title orders",
+    "Global uninterrupted state between videos",
+    "Multiple rotations per event",
+    "Separate geometry per color layer",
+    "Arbitrary hidden rotor alphabet or nonlinear stepping",
+    "Whole-number base6 conversion",
+    "No claim that all stateful or rotor ciphers are impossible.",
+    "Coordinate projection changes what the colors are assumed to mean.",
+    "The data were known in earlier work; no untouched validation set is claimed."
+  ],
+  "forward_parameter_projection_cases": 55296,
+  "distinct_forward_score_calculations": 55296
+}

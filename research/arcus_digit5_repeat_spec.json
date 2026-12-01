@@ -1,0 +1,57 @@
+{
+  "task": "Six written decimal digits give repetition counts for the six paired events of that video.",
+  "input": "recording_all_validation.json",
+  "source_unchanged": "arcus_source.csv",
+  "specification_saved_before_evaluation": true,
+  "title_digits": "d_p = int(str(video).zfill(6)[p-1]); p=1..6; literal decimal counts, not residues modulo6.",
+  "canonical_encoding": {
+    "formula": "z = 7 * (6 * (row - 1) + column_index) + color_index",
+    "columns": "A..F -> 0..5",
+    "rows": "1..6",
+    "colors": "ROYGBIV -> 0..6",
+    "range": [0, 251],
+    "status": "An explicitly chosen numerical convention, not a recovered creator alphabet."
+  },
+  "formulas": [
+    {"id": "S_M", "formula": "sum_p d_p * z(M_p)", "reduction": "none"},
+    {"id": "S_V", "formula": "sum_p d_p * z(V_p)", "reduction": "none"},
+    {"id": "D252", "formula": "(S_V - S_M) mod252"},
+    {"id": "D256", "formula": "(S_V - S_M) mod256"},
+    {"id": "W_XOR", "formula": "S_M bitwise-XOR S_V", "reduction": "none"},
+    {"id": "X_M", "formula": "XOR_p over d_p repeated copies of z(M_p); equivalent to XOR over odd d_p"},
+    {"id": "X_V", "formula": "XOR_p over d_p repeated copies of z(V_p); equivalent to XOR over odd d_p"},
+    {"id": "X_PAIR", "formula": "X_M bitwise-XOR X_V"}
+  ],
+  "data_variants": {
+    "accepted": "Accept complete morse tokens from the final validation, including its qualified accepted readings; unresolved tokens remain unknown. All visual tokens remain usable.",
+    "strict": "Only strictly_supported_for_constraint_tests Morse tokens are numerical inputs; every other Morse token is unknown. All verified visual tokens remain usable."
+  },
+  "unknown_rules": {
+    "weighted_sum": "Weight0 discards a token. Any unknown token with positive weight makes the sum unknown; no guessed terminal color or invented residue.",
+    "repeated_XOR": "An even number of identical copies cancels symbolically, including an unknown token. Only unknown tokens with odd weight make the result unknown.",
+    "combined_outputs": "An unknown required channel result makes the combined output unknown. No cancellation between separate unknown events is assumed."
+  },
+  "direct_ASCII_reading": {
+    "order": "Video000001,000002,...,000096; one formula value per video is interpreted directly as one character code.",
+    "printable_ASCII_inclusive": [32, 126],
+    "controls": "Codes0..31 and127",
+    "outside_7bit_ASCII": "Any value above127",
+    "unknown": "Preserve as unknown; never replace with an ASCII character.",
+    "extra_transformations": "None: no offset, additional modulus, alphabet permutation, rotation, reversal, transposition, keyword or substring search."
+  },
+  "reported_metrics": [
+    "known and unknown output count",
+    "printable ASCII, controls, outside7bit ASCII counts",
+    "number of distinct known values and observed range",
+    "explicit integer outputs for all96 titles",
+    "preselected illustrations for000001,000002,000010,000012",
+    "all-even-digit cancellation proof and list of affected titles"
+  ],
+  "scope": [
+    "These are eight chosen arithmetic interpretations of repetition/weighting, not every possible decoder.",
+    "No complete direct printable ASCII message means only that the predefined one-value-per-video reading fails that narrow requirement.",
+    "Codebook labels are a different task from a plaintext message. A repeated-XOR-only output cannot give96 distinct labels when24 titles are forced to0, but weighted labels or another decoding stage are not generally excluded.",
+    "Repetitions that update a cipher state are outside this arithmetic task and are handled separately.",
+    "These are checks of existing known data, not a fresh holdout or predictive validation."
+  ]
+}

@@ -1,0 +1,196 @@
+ARCUS GRID – REGENBOGEN, FARBKANÄLE UND VERÄNDERLICHE TABELLEN
+Stand: 30. November 2026. Untersuchung für Tobi / Kai.
+
+ERGEBNIS UND DATENGRENZE
+Es gibt weiterhin keine bestätigte Entschlüsselung. Die Regenbogenidee ergibt
+konkrete statistische Struktur und prüfbare Modelle, aber noch keinen Klartext.
+Die Untersuchung verwendet 576 Ereignisse aus 96 Videos der Community-Tabelle.
+Vollständig unabhängig an Tobis Aufnahme geprüft sind die Videos 1 und 7.
+Bei Video 27, Position 6 fehlt die Morsefarbe: B6? / sichtbar C2I. Die bekannten
+Koordinaten und die sichtbare Farbe bleiben auch an dieser Stelle verwendbar.
+Das unbekannte Zeichen wird nicht geraten. Modellgrenzen stehen jeweils dabei.
+
+1. GLASFASER UND WDM: 2014 LÄNGST VORHANDEN
+Tobis historische Gegenprüfung schließt diese Spur nicht aus:
+- 1970 gelang Corning die erste verlustarme Glasfaser für Telekommunikation.
+- In den 1990er Jahren wurde Wellenlängenmultiplex bereits eingesetzt.
+- ITU-T G.694.1 wurde am 13. Juni 2002 beschlossen. Der Titel lautet
+  "Spectral grids for WDM applications: DWDM frequency grid".
+- Eine ITU-Broschüre vom Mai 2004 nennt Anwendungen mit 4, 8, 12 und 16
+  Wellenlängen und weitere Beispiele mit 2 oder 6 Kanälen.
+
+Bei WDM tragen verschiedene Lichtwellenlängen getrennte Datenströme auf einer
+gemeinsamen Faser. Für das Rätsel ist daraus die Hypothese ableitbar, die
+Beobachtungen anhand ihres Farbbuchstabens in getrennte Folgen aufzuteilen.
+Das ist eine eigene Modellidee, kein gefundener Hinweis des Rätselerstellers.
+Die Technik verlangt weder genau sieben Kanäle noch die sichtbaren Farben
+ROYGBIV. Die zeitgenössischen ITU-Beispiele verwenden Wellenlängen im Infrarot,
+unter anderem um 1310 und 1550 nm. Auch das tatsächliche Fachwort "Grid" ist
+nur eine Namensähnlichkeit; daraus folgt keine bestimmte Kodierung.
+
+Primärquellen:
+https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-basics/lesson-in-a-box.html
+https://www.corning.com/worldwide/en/markets/Optical-Communications-Market/streamlined-connectivity/timeline-1995.html
+https://www.itu.int/ITU-T/recommendations/rec.aspx?lang=en&rec=6051
+https://www.itu.int/dms_pub/itu-t/oth/0B/04/T0B040000150009PDFE.pdf
+https://www.itu.int/rec/dologin_pub.asp?id=T-REC-G.694.2-200312-I!!PDF-E&lang=e&type=items
+Weitere Quellen und historische Verfahren: arcus_rainbow_sources2.json.
+
+2. FARBVIELFALT UND REGENBOGENREIHENFOLGE
+Die sichtbaren Farben verteilen sich innerhalb einzelner Videos auffällig
+gleichmäßig. 22 der 96 Videos enthalten sechs verschiedene Farben. Bei 5000
+zufälligen Neuverteilungen innerhalb der acht 12-Video-Blöcke waren es im
+Mittel 4,2812. Der größte Vergleichswert betrug 12. Über alle 15 Positionspaare
+je Video gibt es 107 gleichfarbige Paare; die Vergleichsläufe ergaben im Mittel
+201,5204 und mindestens 153. Die Blockumordnung erhält die Farbhäufigkeiten
+innerhalb jedes Blocks, aber nicht die Auswahl der Farben je Einzelvideo.
+
+Eine zweite Kontrolle erhält deshalb das genaue Farbinventar jedes Videos
+und vertauscht nur dessen sechs Positionen. Damit sind die 40 gleichfarbigen
+direkten Nachbarpaare unauffällig gegenüber etwa 35,71 im Vergleich. Die
+vermiedenen Farbwiederholungen betreffen vor allem die Auswahl je Video.
+
+Eine zusätzliche Ordnungsspur bleibt: Unter den 480 direkten Nachbarpaaren
+der sichtbaren Folge gibt es 91 Schritte R->O, O->Y, Y->G, G->B, B->I oder
+I->V. Der Übergang V->R wird hier ausdrücklich nicht mitgezählt. Bei 10000
+Umordnungen innerhalb der Einzelvideos liegt der Mittelwert bei etwa 66,56;
+fünf Umordnungen erreichen mindestens 91. Beide nachträglich betrachteten
+Hälften zeigen denselben Richtungseffekt: 45 gegenüber etwa 34,69 in den
+ersten 48 Videos und 46 gegenüber etwa 31,87 in den letzten 48.
+
+Diese Vergleiche sind explorativ. Die Hälften waren kein unangetasteter
+Prüfdatensatz; es wurden mehrere Statistiken untersucht. Ein Vergleich gegen
+diese konkrete Umordnung ist keine allgemeine Wahrscheinlichkeit, dass das
+Rätsel zufällig entstanden sei. Die Daten bestimmen auch nicht, welche
+Erzeugungsregel die Häufigkeiten verursacht. Keine der 96 sichtbaren Folgen
+ist eine vollständige Folge von fünf durchgehend vorwärts gerichteten
+Regenbogenschritten. Daraus folgt noch keine Auslese- oder Entschlüsselungsregel.
+
+Code und genaue Kontrollwerte: arcus_rainbow2_analysis.py,
+arcus_rainbow2_results.json, arcus_rainbow2_followup.py und
+arcus_rainbow2_followup_results.json.
+
+3. EINE KLASSISCHE VERKETTETE LATIN-TABELLE IST AUSGESCHLOSSEN
+Historisch belegter Ansatz: b_i = Q(b_(i-1), a_i). Dabei ist a_i die aktuelle
+Eingabe, b_i die Ausgabe und Q eine feste Quasigruppen- bzw. Latin-Tabelle.
+In einer solchen Tabelle erscheint jeder Ausgabewert in jeder Zeile und jeder
+Spalte genau einmal. Die direkt beobachtete Ausgabe bildet hier den Zustand.
+
+Bereits die geprüften Originalvideos verlangen in der Richtung Morse -> Bild:
+  Video 1, Position 2: vorher A6Y, Eingabe A3O, Ausgabe F5B.
+  Video 7, Position 4: vorher A6G, Eingabe A3O, Ausgabe F5B.
+Also Q(A6Y,A3O)=Q(A6G,A3O)=F5B trotz A6Y != A6G. Das wiederholt einen
+Ausgabewert in derselben Spalte und widerspricht der Latin-Eigenschaft.
+Beide Positionen liegen innerhalb ihrer Videos. Ein anderer Startwert je
+Video kann diesen Widerspruch nicht beseitigen. Auch die umgekehrte Richtung
+und die vertauschte Reihenfolge der beiden Tabellenargumente scheitern.
+
+Der begrenzte Modellvergleich umfasst:
+- 28 feste einzelne Quasigruppen-Durchläufe auf Tripeln, Koordinaten, Farben
+  oder Einzelachsen, in beiden Richtungen und mit zwei Randkonventionen;
+- 48 entsprechende Varianten mit Tabellenwahl nach Ereignis- oder
+  Videonummer modulo 6 oder 7;
+- 8 direkte Tripelsubstitutionen mit Perioden 2, 3, 6 oder 7;
+- 396 definierte Zeilen-/Spaltenbewegungsmodelle.
+Keine Variante erfüllt alle notwendigen Bedingungen. Bewegungsmodelle mit
+farbabhängigen Zuständen wurden auf dem vollständig bekannten Präfix von
+161 Ereignissen geprüft. Ihre Widersprüche liegen vor dem unbekannten Zeichen.
+Höhere nachträgliche Anpassung einzelner Modelle führte zu keiner tragfähigen
+Verbesserung bei der Vorhersage erneut auftretender Schlüssel.
+
+Das ist kein Ausschluss aller dynamischen Latin-Verfahren. Mehrere Durchläufe,
+ein zusätzlicher verborgener Zustand, eine unbekannte Projektion der Ausgabe
+oder andere Aktualisierungsregeln sind nicht durch diesen Test erfasst.
+Ganze Zeilen-/Spaltenvertauschungen erhalten Latin-Struktur; die zusätzlich
+geprüften zyklischen Verschiebungen einzelner Zeilen/Spalten sind allgemeine
+Rasterbewegungen und müssen die Latin-Eigenschaft nicht erhalten.
+
+Details und konkrete Widersprüche: arcus_latin_dynamic2_notes.txt,
+arcus_latin_dynamic2_results.json und arcus_latin_dynamic2.py.
+Historischer Primärbeleg für die Rekursion:
+https://strathprints.strath.ac.uk/32301/1/10.1.1.114.3532.pdf
+
+4. SECHS KOORDINATENWERTE UND SIEBEN FARBEN ALS RECHNUNG MODULO 7
+Eine weitere begrenzte Idee: A..F und 1..6 stehen für die von null verschiedenen
+Werte 1..6 modulo 7; ROYGBIV steht für 0..6. Geprüft wurde, ob zwischen allen
+sechs Komponenten eines Morse-/Bild-Paares eine feste Gleichung bis zum
+Gesamtgrad 3 gilt. Das umfasst insbesondere einfache Summen, Produkte und
+Kreuzprodukte in diesem Wertebereich.
+
+Die Matrizen aller Monome haben in den 575 vollständigen Beobachtungen vollen
+Spaltenrang: 7 bei Grad 1, 28 bei Grad 2 und 84 bei Grad 3. Es gibt damit keine
+von null verschiedene feste Polynomrelation dieser Grade in der gewählten
+Kodierung. Dasselbe gilt getrennt für die ersten und letzten 48 Videos.
+Auch die geprüfte projektive Normalisierung und einfache Farbregeln über
+Koordinatensumme, -differenz, -produkt oder -quotient liefern keine feste Regel.
+
+Beliebige nichtlineare Umbenennungen der Symbole und veränderliche Koeffizienten
+liegen außerhalb dieses Tests. Affine Umbenennungen ändern die Existenz einer
+Relation in den jeweils vollständigen Monomräumen nicht. Dies ist ein Test
+algebraischer Konsistenz und keine allgemeine Suche nach jedem möglichen Text.
+Code und Ergebnisse: arcus_field7_round2.mjs / arcus_field7_round2_results.json.
+
+5. AUFTEILUNG IN SIEBEN FARBKANÄLE
+Getestet wurde die chronologische Aufteilung einmal nach der Morsefarbe und
+einmal nach der sichtbaren Farbe. Innerhalb jedes Farbkanals wurden die Morse-
+und Bildkoordinaten sowie zwei einfache Koordinatendifferenzen betrachtet.
+Der Vergleich umfasst 288 Kombinationen aus Auswahl, Wertereihe und Abstand
+von 1 bis 36. Die Kontrollumordnungen erhalten Farbkanal und 12-Video-Block.
+
+Die Auswahl nach sichtbarer Farbe verwendet alle 576 Ereignisse, weil auch
+bei B6? die sichtbare Farbe und beide Koordinaten bekannt sind. Bei der Auswahl
+nach Morsefarbe sind es 575; dort kann die unbekannte Farbe einen Kanalindex
+nach der Lücke verschieben. Ein periodisches Modell darf diese Unsicherheit
+nicht einfach als bekanntes Zeichen behandeln.
+
+Die stärkste beobachtete Abstandsregel ist Morsekoordinate im sichtbaren
+Farbkanal bei Abstand 17: 28 gleiche Koordinaten gegenüber einem Mittel von
+etwa 13,90 in den ersten 1000 Kontrollen. Im Vergleich des jeweils stärksten
+standardisierten Ausschlags aller 288 Tests beträgt der explorative Anteil
+mindestens so großer Ausschläge etwa 0,053 (mit Plus-eins-Korrektur).
+Es handelt sich nicht um eine bestätigte Periode oder Entschlüsselung.
+
+Eine nachträgliche Kontrolle mit 10000 Umordnungen ergibt ebenfalls etwa
+13,84 Treffer im Mittel. Die ersten 48 Videos tragen 8 Treffer bei, die letzten
+48 tragen 14 bei und die übergreifenden Paare 6. Das Signal ist im ersten
+Abschnitt unauffällig. Die Vielfachen 34, 51 und 68 ergeben 13, 6 und 1 Treffer;
+das stützt keinen durchgehend wiederkehrenden Zyklus. Da Abstand 17 auf allen
+Daten ausgewählt wurde, sind diese Nachprüfungen keine unabhängige Bestätigung.
+Die längsten mehrfach auftretenden zusammenhängenden Koordinatenstücke in
+den untersuchten Kanälen haben nur drei Werte. Aus der Aufteilung entsteht
+bislang keine belastbare Ausleseregel. Damit ist nicht jedes beliebige Modell
+aus mehreren verschachtelten Datenkanälen ausgeschlossen.
+
+6. REGENBOGENKETTEN, ENDPUNKTE UND DIREKTE FARBBITS
+Die wörtliche Deutung von sechs Morse-/Bildfarbpaaren als sechs Kanten eines
+Weges durch alle sieben verschiedenen Farben funktioniert nur in Video 14,
+nicht durchgehend. Das rechtfertigt keine allgemeine Regel "nimm die fehlende
+Farbe" oder "lies das Ende des Regenbogens".
+
+Auch eine durch die Position im Video ausgewählte feste Tripelzuordnung
+widerspricht dem Transkript in beiden Richtungen und bei den geprüften
+Nachbarversätzen -1, 0 und +1. Für die direkte Zuordnung Morse -> Bild ohne
+Versatz gibt es bei gleichem vollständigem Morsezeichen und gleicher Position
+124 Wiederholungsbeobachtungen: 13 stimmen mit der ersten Ausgabe überein,
+111 nicht. Das verwirft diese unmittelbare Zustandsdeutung einer Rainbow-Table-
+Kette. Verborgene Zustände, Projektionen und andere Gruppierung liegen außerhalb.
+
+Schließlich wurden 4480 natürliche 3-Bit-Kodierungen der Farben geprüft:
+ROYGBIV in beiden Richtungen und mit zyklisch verschobenem Start, Werte 0..6
+oder 1..7, verschiedene Bit- und Leserichtungen, Bytephasen und einfache
+Verknüpfungen beider Farbkanäle. Das unbekannte Morsezeichen blieb an seiner
+Position als unbekannte Bits erhalten. Der beste vollständige ASCII-Anteil
+liegt bei 116 von 213 bekannten Bytes (54,46 Prozent, einschließlich Tabulator
+und Zeilenumbrüchen). Kein fortlaufend lesbarer Text. Beliebige geheime
+Farbpermutationen, Kompression oder zusätzliche Verschlüsselung wurden damit
+nicht ausgeschlossen; einzelne zufällige Wortfragmente wurden nicht als
+Entschlüsselung gewertet.
+
+WIEDERHOLUNG DER ANALYSE
+Die Python-Skripte im entpackten Ordner ausführen. Die Latin-Analyse verwendet
+nur die Standardbibliothek; die Regenbogenanalyse zusätzlich NumPy und SciPy.
+Die mjs-Datei benötigt Node.js und dessen Standardmodule. Die CSV bleibt
+unverändert. Ergebnisse werden in separaten JSON-Dateien neu geschrieben.
+
+Die Hauptdatei Arcus_Arbeitsstand_2026-11-30.txt enthält die früheren Tests,
+die Herkunft der Daten und die noch offenen Originalkontrollen.

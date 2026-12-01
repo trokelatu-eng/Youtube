@@ -1,0 +1,137 @@
+{
+  "scope": "Descriptive repeat prediction after excluding sixth events; not a new held-out experiment. This checks whether only final-character truncation can explain the observed loss of correspondence.",
+  "results": {
+    "positions_1_to_5": [
+      {
+        "videos": [
+          1,
+          12
+        ],
+        "repeated_inputs": 13,
+        "correct_last_seen": 10
+      },
+      {
+        "videos": [
+          13,
+          24
+        ],
+        "repeated_inputs": 12,
+        "correct_last_seen": 0
+      },
+      {
+        "videos": [
+          25,
+          36
+        ],
+        "repeated_inputs": 10,
+        "correct_last_seen": 2
+      },
+      {
+        "videos": [
+          37,
+          48
+        ],
+        "repeated_inputs": 5,
+        "correct_last_seen": 0
+      },
+      {
+        "videos": [
+          49,
+          60
+        ],
+        "repeated_inputs": 11,
+        "correct_last_seen": 1
+      },
+      {
+        "videos": [
+          61,
+          72
+        ],
+        "repeated_inputs": 10,
+        "correct_last_seen": 0
+      },
+      {
+        "videos": [
+          73,
+          84
+        ],
+        "repeated_inputs": 8,
+        "correct_last_seen": 0
+      },
+      {
+        "videos": [
+          85,
+          96
+        ],
+        "repeated_inputs": 7,
+        "correct_last_seen": 0
+      }
+    ],
+    "positions_1_to_6": [
+      {
+        "videos": [
+          1,
+          12
+        ],
+        "repeated_inputs": 20,
+        "correct_last_seen": 14
+      },
+      {
+        "videos": [
+          13,
+          24
+        ],
+        "repeated_inputs": 16,
+        "correct_last_seen": 1
+      },
+      {
+        "videos": [
+          25,
+          36
+        ],
+        "repeated_inputs": 15,
+        "correct_last_seen": 2
+      },
+      {
+        "videos": [
+          37,
+          48
+        ],
+        "repeated_inputs": 8,
+        "correct_last_seen": 0
+      },
+      {
+        "videos": [
+          49,
+          60
+        ],
+        "repeated_inputs": 16,
+        "correct_last_seen": 0
+      },
+      {
+        "videos": [
+          61,
+          72
+        ],
+        "repeated_inputs": 12,
+        "correct_last_seen": 0
+      },
+      {
+        "videos": [
+          73,
+          84
+        ],
+        "repeated_inputs": 12,
+        "correct_last_seen": 0
+      },
+      {
+        "videos": [
+          85,
+          96
+        ],
+        "repeated_inputs": 10,
+        "correct_last_seen": 0
+      }
+    ]
+  }
+}

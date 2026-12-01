@@ -1,0 +1,142 @@
+ARCUS GRID – FARBEN ALS BEFEHLE FÜR EIN VERÄNDERLICHES GITTER
+Prüfrunde 3, 30. November 2026, für Tobi / Kai.
+
+ERGEBNIS
+Die hier konkret definierten Farbbefehle erklären den allmählichen Verlust
+der frühen Morse-/Bildzuordnung nicht. Kein Modell bleibt im vollständig
+bekannten Anfang von 161 Ereignissen widerspruchsfrei. Auch wenn die Farben
+nur als Befehle und nicht als zu übersetzende Nutzdaten betrachtet werden,
+passt keine der geprüften Regeln durchgehend.
+
+WARUM DIESE MODELLE?
+Frühere Runden prüften konstante Verschiebungen und Vertauschungen anhand der
+beobachteten Koordinaten. Neu sind Farbbuchstaben als Verschiebungsbetrag
+oder als Auswahl zwischen sieben lokalen Bewegungsbefehlen. Solche lokalen
+Änderungen könnten grundsätzlich viele frühe Zuordnungen zunächst erhalten
+und sie dann nach und nach verändern.
+
+DATEN UND AUSWERTUNG
+- Rohdaten: arcus_data.json; SHA256 der zugrunde liegenden CSV:
+  2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113
+- Für die laufenden Zustände wird nur der Anfang bis unmittelbar vor
+  Video 27, Position 6 benutzt. Dort fehlt erstmals die Morsefarbe.
+  Es wird kein unbekanntes Zustandsupdate stillschweigend übersprungen.
+- Jedes Modell führt bekannte Permutationen der 6 x 6 x 7 Adressen mit.
+  Nach dem Rückrechnen dieser Bewegungen müsste eine feste Anfangstabelle
+  beide beobachteten Folgen verbinden. Diese Anfangstabelle darf unbekannt
+  sein; es wird kein Wunschalphabet und kein Wunschtext vorgegeben.
+- Updates nach einem Ereignis dürfen dessen beide beobachtete Tripel nutzen.
+  Updates vor einem Ereignis nutzen ausschließlich die aktuelle Morseingabe.
+  Die Abfrage des Eingabeschlüssels benutzt niemals die aktuelle Zielausgabe.
+- Ein Teil der Modelle wird ausschließlich anhand der ersten 72 Ereignisse
+  eingestuft. Die darauf folgenden 89 Ereignisse dienen zum Vergleich.
+  Dieser Abschnitt wurde in früheren Runden schon betrachtet; es handelt
+  sich deshalb nicht um einen vollständig unangetasteten Prüfdatensatz.
+
+GEPRÜFTE ZUSTANDSREGELN
+1. 4704 Varianten farbabhängiger Zeilen-/Spaltenrotationen.
+   ROYGBIV erhält Werte 0..6 oder 1..7, mit zyklischem Start und beiden
+   Richtungen. Der Betrag wird modulo 6 auf eine ausgewählte Zeile oder
+   Spalte angewandt. Die Zeile/Spalte stammt aus der aktuellen Morse- oder
+   Bildkoordinate. Alle Farbschichten werden gemeinsam oder eine durch
+   Morse-/Bildfarbe ausgewählte Schicht bewegt. Updates betreffen eine oder
+   beide Seiten, nach jedem Ereignis oder an der letzten Videoposition.
+
+2. 2520 Varianten mit sieben Nachbarbefehlen.
+   Die Befehle sind Leerlauf sowie plus/minus eine Position auf den drei
+   Adressachsen mit Größen 6, 6 und 7. Der betroffene Punkt wird mit seinem
+   Nachbarn vertauscht. Geprüft sind die sechs Achsenreihenfolgen sowie
+   zyklische Starts und Umkehrung der vorgegebenen Regenbogenreihenfolge.
+   Es werden keine beliebigen 7! Farbbefehlstabellen angepasst.
+
+3. 1440 gezielte Varianten für die neu beobachteten Farbpaare O/Y, G/B, I/V.
+   R ist fest der Leerlauf. Jedes der drei Paare wird als plus/minus eine
+   Position auf einer Adressachse interpretiert. Geprüft sind sechs
+   Achsenzuordnungen und acht Richtungsbelegungen, ohne andere Farbpaarungen
+   anzupassen. Die übrigen Beobachtungs- und Updatekonventionen bleiben gleich.
+
+4. 864 Varianten direkter Bitsteuerung.
+   ROYGBIV=1..7 legt die drei Bits eines Werts fest. Jedes gesetzte Bit löst
+   eine Verschiebung des gesamten Adressrasters um eine Position auf seiner
+   zugeordneten Achse aus. Damit unterscheiden sich O/Y, G/B und I/V jeweils
+   um den ersten Achsenbefehl. Achsenzuordnung, Richtungen, Eingabe- oder
+   Bildfarbe und Updatezeitpunkt sind explizite endliche Modellparameter.
+
+Zusammen: 9528 ausdrücklich definierte Aktualisierungsregeln. Die letzten
+beiden Familien sind eine gezielte Nachprüfung der Farbpaare aus dem parallel
+laufenden Regenbogen-Track. Sie wurden auch ohne Betrachtung der Farben als
+Ausgabenutzdaten geprüft. Die fehlende ASCII-Lesbarkeit einer Farbfolge war
+also kein Grund, Bits als Steuerbefehle auszuschließen.
+
+ERGEBNISSE FÜR DREI BEOBACHTUNGSARTEN
+Die gleichen Regeln wurden mit drei möglichen Bedeutungen der Farben geprüft:
+
+Normalisierte Eingabe -> Ausgabe       Exakt passende Regeln   Kleinste Zahl
+                                                             widersprüchlicher
+                                                             Eingabeschlüssel
+Vollständiges Tripel -> Tripel                  0                   21
+Koordinate -> Koordinate                        0                   24
+Vollständiges Tripel -> Koordinate               0                   15
+
+Die letzte Zeile lässt die Eingabefarbe eine Anfangstabelle auswählen, verlangt
+aber keine fest zugehörige Ausgabefarbe. Damit wird ausdrücklich berücksichtigt,
+dass Farben Bedienbefehle statt Nutzdaten sein könnten. Dort wird keine
+globale Eins-zu-eins-Zuordnung von 252 Eingaben zu 36 Ausgaben verlangt.
+
+Beim vollständigen Tripelmodell erreicht der nach Trainingswert beste Ansatz
+in den nachfolgenden 89 Ereignissen nur 8 richtige Vorhersagen bei 26 anhand
+der eingefrorenen Anfangstabelle vorhersagbaren Eingaben. Die unveränderte
+Zuordnung ohne Bewegung erreicht 12 von 37. Kein vollständiges Modell erreicht
+über alle 161 Ereignisse mehr richtige fortlaufende Wiederholungsvorhersagen
+als die einfache Ausgangszuordnung (24 richtige).
+
+Bei Tripel -> Koordinate erreicht der nach demselben Verfahren bestplatzierte
+Ansatz 18 von 37 eingefrorenen Vorhersagen, die unveränderte Zuordnung 20 von 37.
+15 Regeln passen zwar ohne Funktionswiderspruch zu den ersten 72 Ereignissen,
+scheitern jedoch sämtlich in der anschließenden Auswertung. Ein guter Fit
+auf wenigen Wiederholungen genügt hier also nicht für eine tragfähige Regel.
+
+Die Resultate sagen nichts gegen beliebige andere Bewegungen, mehrstufige
+Verfahren, zusätzliche verborgene Zustände oder eine andere Rollenverteilung
+der Beobachtungen aus. Sie verwerfen diese konkreten Farbkommandos unter der
+Annahme einer danach festen Anfangszuordnung.
+
+ZUSÄTZLICHE ALLGEMEINE SCHRANKEN
+Eine Auswertung ohne konkrete Bewegungsregel ergibt:
+- Dasselbe Morsetripel besitzt im Transkript bis zu sieben verschiedene
+  Bildtripel als Gegenstücke.
+- Dasselbe Bildtripel C5B besitzt acht verschiedene Morsetripel: A3V, A1I,
+  A5Y, B3G, A2V, A4G, F3Y und A2G.
+  Wer beide Richtungen mit einer Familie fester bijektiver Tripeltabellen
+  erklären will, benötigt deshalb mindestens acht solche Tabellen/Zustände.
+  Nur sieben feste Permutationen genügen nicht, unabhängig von ihrer Auswahl.
+  Diese Schranke gilt nicht für nicht-injektive Funktionen, Projektionen
+  oder Modelle mit weiteren Eingaben. Die späteren Belegstellen sind bisher
+  nur transkribiert, nicht unabhängig an Aufnahmen geprüft.
+- Werden nur Koordinaten betrachtet, liegen die entsprechenden notwendigen
+  Schranken bei 14 Funktionen für Morse -> Bild und 15 für die Gegenrichtung.
+
+Außerdem wurde die Hypothese "Nur eine bestimmte Farbe löst irgendein
+Zustandsupdate aus" geprüft. Wenn ein wiederholtes Eingabezeichen eine andere
+Ausgabe erhält, muss zwischen den beiden Beobachtungen mindestens ein Update
+liegen. Für jede einzelne Farbe gibt es ein Gegenbeispiel ohne diese Farbe
+im maßgeblichen Updateintervall. Ein alleiniger Violett-Endpunkt oder eine
+andere einzige Auslösefarbe genügt daher in dieser direkten Zustandsdeutung
+nicht. Mehrere Auslösefarben und andere Updatebedingungen bleiben möglich.
+Das unbekannte Morsefarbzeichen wurde hierbei konservativ als jede mögliche
+Farbe behandelt; die Schranke erfindet keine Ergänzung.
+
+DATEIEN UND WIEDERHOLUNG
+arcus_state3_commands.py / arcus_state3_commands_results.json:
+  Vollständige Spezifikationen, Tripeltests, Vorhersagewerte, Gegenbeispiele.
+arcus_state3_projections.py / arcus_state3_projections_results.json:
+  Dieselben Regeln für Koordinatenprojektionen; Modellnummern wie oben.
+arcus_state3_constraints.py / arcus_state3_constraints_results.json:
+  Schranken für feste Tabellen und Auslösefarben samt konkreten Belegstellen.
+
+Alle Programme verwenden ausschließlich die Python-Standardbibliothek und
+lesen arcus_data.json aus ihrem eigenen Ordner. Reihenfolge bei Wiederholung:
+  python3 arcus_state3_commands.py
+  python3 arcus_state3_projections.py
+  python3 arcus_state3_constraints.py
+Die *_console.json sind lediglich Konsolenausgaben und nicht erforderlich.

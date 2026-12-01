@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-30",
+  "purpose": "Primary-source checks for the user's ASCII and7117 handle hypotheses; media findings have separate local provenance.",
+  "sources": [
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc20",
+      "title": "RFC20: ASCII format for Network Interchange",
+      "publisher": "RFC Editor / IETF",
+      "published": "1969-10-16",
+      "web_reference": "turn208490320view0",
+      "supports": "The7-bit table places SPACE at32, tilde at126, DEL at127. The customary printable range32..126 has95 entries including SPACE;32..127 has96 entries including non-printing DEL."
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCuLI-e6_R5Zg7xc3wpoe03w",
+      "title": "Arcus Grid",
+      "publisher": "YouTube channel",
+      "web_reference": "turn826907892youtube12",
+      "local_metadata_evidence": "Previously saved original channel HTML contains vanityChannelUrl http://www.youtube.com/@arcusgrid7117 and canonicalBaseUrl /@arcusgrid7117. Original video1 HTML independently contains the same channel handle.",
+      "supports": "Current observed handle is @arcusgrid7117, not007117. Two leading zeroes are added by the six-digit hexadecimal interpretation.",
+      "raw_page_included": false
+    },
+    {
+      "url": "https://blog.youtube/news-and-events/introducing-handles-a-new-way-to-identify-your-youtube-channel/",
+      "title": "Introducing handles: A new way to identify your YouTube channel",
+      "publisher": "The YouTube Team",
+      "published": "2022-10-10",
+      "web_reference": "turn627204350search0",
+      "supports": "YouTube introduced handles in2022. Existing personalized URLs could become default handles.",
+      "limit": "This does not prove that the digits7117 never appeared in an earlier username or URL. No such2014 evidence has been established here."
+    },
+    {
+      "url": "https://support.google.com/youtube/thread/183284252/",
+      "title": "Announcing YouTube handles: a unique identifier to discover and connect on YouTube",
+      "publisher": "Sarah, TeamYouTube, Google Employee",
+      "published": "2022-10-10",
+      "update": "2022-11-14",
+      "web_reference": "turn627204350search3",
+      "supports": "YouTube announced automatic assignment of unchosen handles based on channel names beginning14November2022.",
+      "limit": "Whether this particular handle or its numeric suffix was auto-assigned is unknown."
+    }
+  ]
+}

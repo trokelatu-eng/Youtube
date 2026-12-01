@@ -1,0 +1,40 @@
+ARCUS GRID / BITCOIN – QUELLENPRÜFUNG, RUNDE 5
+30. November 2026. Abgegrenzte Quellenrecherche, keine Walletsuche.
+
+ERGEBNIS
+Ein Ursprung des Rätsels im Jahr 2014 ist durch indexierte Metadaten der ursprünglichen YouTube-Videos gestützt. Ein Bitcoin-Bezug des Rätselerstellers wurde nicht belegt. Bitcoin hatte 2014 bereits die besprochenen Header-, Hash- und Coinbase-Strukturen; die technische Möglichkeit allein legt aber noch keine Ausleseregel für das 6×6-Gitter fest.
+
+ORIGINALQUELLEN ZUM RÄTSEL
+Kanal: https://www.youtube.com/channel/UCuLI-e6_R5Zg7xc3wpoe03w
+Indexierter Handle: @arcusgrid7117. Der alleinstehende Name 007117 ist hiermit nicht bestätigt; eine zweistellige Nullergänzung wäre eine eigene Deutung. Historie des Handles nicht geprüft.
+Video 1: https://www.youtube.com/watch?v=uObp38iudfk – indexiertes Veröffentlichungsdatum 2014-05-31.
+Video 88: https://www.youtube.com/watch?v=kxDyH9nvAhQ – indexiertes Veröffentlichungsdatum 2014-06-05.
+Die Videodaten stammen aus dem Suchindex der Originalplattform. Ein frischer vollständiger Liveabruf war gedrosselt; die Kanalseite lieferte nur spärliche Inhalte. Deshalb kein Anspruch, sämtliche Kanalbeschreibung oder mögliche alte Verweise gelesen zu haben.
+
+Gesucht wurde nach dem exakten Rätselnamen, dem ermittelten Handle und Bitcoin/BTC sowie einer Originalwebsite. Es wurde keine originale Bitcoin-Ankündigung oder Projektwebsite gefunden. Viele Treffer betreffen eine heutige Handelsplattform mit ähnlichem Namen; sie belegen keinen Zusammenhang mit dem Rätsel. Dieses Nichtfinden ist ausdrücklich kein Abwesenheitsbeweis.
+
+HISTORISCH PASSENDE STRUKTUR
+Der serialisierte Header hat 80 Bytes in sechs Feldern:
+Version 4; vorheriger Blockhash 32; Merkle-Root 32; Zeit 4; nBits 4; Nonce 4.
+In Hex sind das 8/64/64/8/8/8 Zeichen, insgesamt 160. Der davon berechnete doppelte SHA256-Blockhash hat 32 Bytes bzw. 64 Hexzeichen. Der Blockhash ist ein abgeleiteter Wert und kein zusätzliches siebtes Headerfeld.
+Die Blockhöhe steht nicht als eigenes Feld im 80-Byte-Header. BIP 34 fügte sie als ersten Eintrag des Coinbase-scriptSig ein. BIP 34 wurde 2012 vorgeschlagen; der letzte Version-1-Block 227835 stammt vom 24.03.2013. Für die historischen Blöcke 1–96 darf diese spätere Pflicht nicht einfach angenommen werden.
+
+Die historischen Primärdateien des Bitcoin-Core-Tags v0.9.0 wurden direkt abgerufen und mit Hashes gespeichert. Die offizielle Veröffentlichung war am 19.03.2014. core.h enthält genau die sechs Headerfelder; miner.cpp führt in IncrementExtraNonce Höhe, extraNonce und Coinbase-Flags zusammen, prüft die 100-Byte-Grenze und berechnet danach die Merkle-Root neu. Das belegt, dass extraNonce damals schon vorhanden war. extraNonce ist nicht die 4-Byte-Header-Nonce und kein separat standardisiertes siebtes Headerfeld.
+
+DIE ZAHL 96
+Bei den im Jahr 2014 üblichen Blockhöhen benötigt die BIP 34-Höhe vier Scriptbytes: ein Push-Präfix plus drei Höhenbytes. Von maximal 100 Coinbase-Scriptbytes bleiben höchstens 96 für andere Daten. Das ist eine passende Zahl, aber nur eine Obergrenze für variable Bytes, keine Pflichtlänge, keine Aussage über druckbare Zeichen und keine bestätigte Erklärung der 96 Videos. Bei Blöcken 1–96 ist gerade die angenommene BIP 34-Höhenpflicht historisch unpassend.
+
+BEWERTUNG DER 6×6-IDEE
+Sechs Headerfelder könnten theoretisch eine von sechs Auswahlmöglichkeiten liefern. Ihre Breiten sind jedoch verschieden, und keine zweite Achse aus genau sechs Positionen ist dadurch festgelegt. Auch sieben Regenbogenfarben erhalten durch das Headerformat keine standardisierte Auslesefunktion.
+Hex und Base36 sind verschieden: Hex benutzt 16 Symbole; Base36 benutzt 36. Ein 6×6-Raster kann 36 Zeichen aufnehmen, aber das ist erst eine mögliche eigene Kodierung. Zur Auswertung braucht es zusätzlich eine festgelegte Symbolreihenfolge, Darstellungsbasis, Byte-Reihenfolge, Feld-/Zeichenauswahl und Farbregel. Sechs Base36-Ziffern können Werte bis 2176782335 darstellen; diese mathematische Kapazität belegt keine historischen Blockhöhen. Bitcoin-Adressen der damaligen üblichen P2PKH/P2SH-Form verwendeten Base58Check; daraus folgt ebenfalls keine Base36-Zuordnung.
+
+QUELLEN
+https://developer.bitcoin.org/reference/block_chain.html
+https://github.com/bitcoin/bips/blob/master/bip-0034.mediawiki
+https://developer.bitcoin.org/reference/transactions.html#coinbase-input-the-input-of-the-first-transaction-in-a-block
+https://developer.bitcoin.org/devguide/mining.html
+https://bitcoin.org/en/release/v0.9.0
+https://raw.githubusercontent.com/bitcoin/bitcoin/v0.9.0/src/core.h
+https://raw.githubusercontent.com/bitcoin/bitcoin/v0.9.0/src/miner.cpp
+
+Die JSON-Begleitdatei ordnet genaue Aussagen, URLs, vorhandene Suchreferenzen, Zugriffsbeschränkungen und SHA256-Hashes zu. Die beiden historischen Quelldateien liegen unverändert bei. Die aktuellen BIP-/Entwicklertexte enthalten auch spätere Ergänzungen; für die tatsächliche 2014-Implementierung wurden deshalb die historischen Quelldateien zusätzlich geprüft.

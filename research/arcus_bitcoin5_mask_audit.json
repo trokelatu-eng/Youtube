@@ -1,0 +1,230 @@
+{
+  "method": "Independent reconstruction from raw records and block JSON; no import of root mask script. Coordinate table explicitly enumerated; header assembled with int.to_bytes.",
+  "scope": "Same 24 necessary byte-membership conditions only: 2 encodings x 3 operations x 4 pools. Each pool permits arbitrary event-specific byte selection.",
+  "checked_source_pairs": 563,
+  "checks_matching_root": 24,
+  "all_have_ordinary_P1_to_P5_failures": true,
+  "main_witness": {
+    "video": 1,
+    "position": 4,
+    "morse": "E5R",
+    "visual": "B3R",
+    "morse_value": 196,
+    "visual_value": 91,
+    "xor_key_decimal": 159,
+    "xor_key_hex": "0x9f",
+    "strict": true,
+    "statuses": [
+      "identified",
+      "identified",
+      "identified"
+    ],
+    "available_in_pools": {
+      "block_hash": false,
+      "merkle_root": false,
+      "either_hash": false,
+      "80byte_serialized_header_plus_32byte_block_hash": false
+    },
+    "block1_hash": "00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048",
+    "block1_merkle_root": "0e3e2357e806b6cdb1f70b54c3a3a17b6714ee1f0e68bebb44a74b1efd512098"
+  },
+  "comparisons": [
+    {
+      "encoding": "7*q+f",
+      "operation": "xor",
+      "pool": "block_hash",
+      "incompatible_pairs": 514,
+      "ordinary_P1_to_P5_failures": 438,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "xor",
+      "pool": "merkle_root",
+      "incompatible_pairs": 492,
+      "ordinary_P1_to_P5_failures": 418,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "xor",
+      "pool": "either_hash",
+      "incompatible_pairs": 449,
+      "ordinary_P1_to_P5_failures": 382,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "xor",
+      "pool": "80byte_serialized_header_plus_32byte_block_hash",
+      "incompatible_pairs": 392,
+      "ordinary_P1_to_P5_failures": 335,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "difference252",
+      "pool": "block_hash",
+      "incompatible_pairs": 513,
+      "ordinary_P1_to_P5_failures": 442,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "difference252",
+      "pool": "merkle_root",
+      "incompatible_pairs": 503,
+      "ordinary_P1_to_P5_failures": 427,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "difference252",
+      "pool": "either_hash",
+      "incompatible_pairs": 460,
+      "ordinary_P1_to_P5_failures": 395,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "difference252",
+      "pool": "80byte_serialized_header_plus_32byte_block_hash",
+      "incompatible_pairs": 397,
+      "ordinary_P1_to_P5_failures": 343,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "difference256",
+      "pool": "block_hash",
+      "incompatible_pairs": 507,
+      "ordinary_P1_to_P5_failures": 433,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "difference256",
+      "pool": "merkle_root",
+      "incompatible_pairs": 502,
+      "ordinary_P1_to_P5_failures": 424,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "difference256",
+      "pool": "either_hash",
+      "incompatible_pairs": 452,
+      "ordinary_P1_to_P5_failures": 383,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "7*q+f",
+      "operation": "difference256",
+      "pool": "80byte_serialized_header_plus_32byte_block_hash",
+      "incompatible_pairs": 390,
+      "ordinary_P1_to_P5_failures": 334,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "xor",
+      "pool": "block_hash",
+      "incompatible_pairs": 498,
+      "ordinary_P1_to_P5_failures": 421,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "xor",
+      "pool": "merkle_root",
+      "incompatible_pairs": 490,
+      "ordinary_P1_to_P5_failures": 411,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "xor",
+      "pool": "either_hash",
+      "incompatible_pairs": 434,
+      "ordinary_P1_to_P5_failures": 361,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "xor",
+      "pool": "80byte_serialized_header_plus_32byte_block_hash",
+      "incompatible_pairs": 371,
+      "ordinary_P1_to_P5_failures": 306,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "difference252",
+      "pool": "block_hash",
+      "incompatible_pairs": 513,
+      "ordinary_P1_to_P5_failures": 436,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "difference252",
+      "pool": "merkle_root",
+      "incompatible_pairs": 499,
+      "ordinary_P1_to_P5_failures": 424,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "difference252",
+      "pool": "either_hash",
+      "incompatible_pairs": 456,
+      "ordinary_P1_to_P5_failures": 386,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "difference252",
+      "pool": "80byte_serialized_header_plus_32byte_block_hash",
+      "incompatible_pairs": 393,
+      "ordinary_P1_to_P5_failures": 335,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "difference256",
+      "pool": "block_hash",
+      "incompatible_pairs": 498,
+      "ordinary_P1_to_P5_failures": 419,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "difference256",
+      "pool": "merkle_root",
+      "incompatible_pairs": 492,
+      "ordinary_P1_to_P5_failures": 419,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "difference256",
+      "pool": "either_hash",
+      "incompatible_pairs": 435,
+      "ordinary_P1_to_P5_failures": 366,
+      "all_compared_metrics_and_first_witness_match": true
+    },
+    {
+      "encoding": "36*f+q",
+      "operation": "difference256",
+      "pool": "80byte_serialized_header_plus_32byte_block_hash",
+      "incompatible_pairs": 372,
+      "ordinary_P1_to_P5_failures": 311,
+      "all_compared_metrics_and_first_witness_match": true
+    }
+  ],
+  "limits": [
+    "Difference operation is specifically visual minus morse modulo252/256; opposite sign is not a tested difference condition.",
+    "A modular252 key tests source bytes reduced modulo252.",
+    "Results exclude the stated one-source-byte formulas for video n mapped to block n, not arbitrary Bitcoin ciphers, multi-byte combinations, new encodings, rotations, alternate block indices or plaintext extraction."
+  ]
+}

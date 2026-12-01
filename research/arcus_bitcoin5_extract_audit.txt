@@ -1,0 +1,114 @@
+ARCUS GRID – UNABHÄNGIGE STICHPROBE DER BITCOIN-AUSLESE
+30. November 2026. Untersuchung für Tobi / Kai.
+
+ERGEBNIS
+Die getrennte Gegenrechnung stimmt in allen ausgewählten Fällen exakt mit
+den gespeicherten Ergebnissen des Ausleseprogramms überein. Kontrolliert
+wurden acht feste Bit-Einstellungen und sechs daraus abgeleitete, verschiedene
+Nibble-Einstellungen, jeweils über alle 576 Ereignisse.
+
+Insgesamt stimmen 40 Bitstreamberichte und 18 verschiedene Nibblestreamberichte
+in sämtlichen Ausgabebytes, unbekannten Masken, Zählungen, erstem verbotenen
+Byte und Ergebnisstatus überein. Auch alle gespeicherten Gegenbeispiele der
+ausgewählten Modelle zur Bitgleichheit, zum globalen konstanten XOR und zum
+positionsabhängigen konstanten XOR wurden direkt nachgerechnet.
+
+UMFANG
+Ausgewählte Bitmodellnummern: 0, 128, 256, 384, 239, 341, 511 und 26.
+Enthalten sind Block-ID und Merkle-Wurzel, beide vorgegebenen Indexformeln,
+beide Farbreihenfolgen, verschiedene Rasterorientierungen, beide Byte- und
+Bitreihenfolgen sowie beide Ereignisrichtungen.
+
+Die sechs verschiedenen Nibblemodelle haben die Nummern 0, 32, 23, 43, 63
+und 12. Bitparameter wie Farbreihenfolge oder Bitreihenfolge verändern die
+Nibblelesung nicht und werden dort nicht als zusätzliche Modelle gezählt.
+
+Es handelt sich um eine Implementierungsstichprobe. Die vollständige
+Enumeration von 64 Nibble- und 512 Bitkonfigurationen wurde nicht wiederholt.
+Es wurden keine neuen Ausleseregeln oder Suchvarianten eingeführt.
+
+UNABHÄNGIGE METHODE
+Der Audit importiert keine Funktionen des ursprünglichen Ausleseprogramms.
+Er verwendet geschlossene Formeln für die acht Rasterorientierungen,
+zerlegt die angezeigten Hexfelder in Bytepaare und baut die adressierten
+Bitfolgen als Zeichenketten auf. Eine umgekehrte Bytereihenfolge kehrt nur
+die 32 Bytepaare um, nicht die 64 einzelnen Hex-Zeichen. Die LSB-Variante
+kehrt getrennt davon die acht Bitzeichen jedes einzelnen Bytes um.
+
+Unbekannte Zeichen werden als vollständige Kandidatenmengen behandelt.
+Erst nach der Auslese wird eine Menge zu einem bekannten Wert zusammengefasst,
+und zwar ausschließlich dann, wenn alle Kandidaten denselben Wert ergeben.
+Beim Packen der Ausgabe wird das erste ausgewählte Bit bzw. Nibble an die
+höhere Stelle gesetzt. Die sechs Bits eines Videos werden vor dem Packen
+an die sechs Bits des folgenden Videos angehängt: 576 Bits ergeben 72 Bytes.
+Sechs Nibbles ergeben dagegen drei Bytes je Video und insgesamt 288 Bytes.
+
+KANONISCHES BEISPIEL VIDEO 1
+Ohne Rasterorientierung, mit q=6*(Zeile-1)+Spaltenindex:
+  Morse q: 26,12,16,28,19,35.
+  Bild q:  30,29,11,13,27,10.
+
+Auswahl dieser sechs Hex-Zeichen aus der normal angezeigten Block-ID:
+  Morse: 6,8,8,4,b,2 -> Bytes 68 84 b2.
+  Bild:  1,1,a,e,f,9 -> Bytes 11 ae f9.
+
+Auswahl aus der normal angezeigten Merkle-Wurzel:
+  Morse: a,b,b,a,7,4 -> Bytes ab ba 74.
+  Bild:  7,1,6,6,3,0 -> Bytes 71 66 30.
+
+Direkt nachgerechnete Bitfolgen für ROYGBIV=0..6 und MSB-Adressierung:
+Feld           Index        Morse V1   Bild V1
+Block-ID       7*q+f        001001     101100
+Block-ID       36*f+q       111001     111011
+Merkle-Wurzel  7*q+f        100000     110101
+Merkle-Wurzel  36*f+q       110011     101111
+
+Diese sechsstelligen Folgen sind jeweils Bits eines einzelnen Videos,
+keine bereits vollständig gepackten Ausgabebytes.
+
+Im kanonischen Modell 0 bestätigt V1P1 den Unterschied:
+  Morse C5V -> Index188 -> Bit0;
+  Bild A6Y  -> Index212 -> Bit1.
+V1P2 adressiert Index85 bzw.207 und ergibt zweimal0.
+V4P1 adressiert Index211 bzw.239 und ergibt ebenfalls zweimal0.
+Damit wechseln sowohl globales XOR als auch XOR an Position1.
+
+Im Modell 511 bestätigt V1P6 die komplexere Kombination aus Spiegelung,
+drei Vierteldrehungen, umgekehrten Farben und Bytes sowie LSB-Adressierung:
+  Morse F6B -> Index107 -> Bit1;
+  Bild E2I  -> Index61  -> Bit0.
+Die Ereignisrichtung dieses Modells ist rückwärts; die Aussage bezieht
+sich auf die ursprüngliche Position6, die dann Ausgabeereignis1 ist.
+
+UNBEKANNTE FARBE IN VIDEO 2, POSITION 6
+Der Morsewert C3? wurde ausdrücklich mit allen sieben Farben ausgewertet.
+Im kanonischen Modell0 entstehen die Bitadressen98..104 mit den Werten
+  1,0,1,1,0,0,0.
+Der extrahierte Bitwert bleibt deshalb unbekannt. Die Unbekannt-Maske wird
+in den betroffenen Morse- und XOR-Ausgabebytes erhalten.
+
+Im ausgewählten Modell26 ergeben dagegen sämtliche sieben Farben Bit0.
+Hier ist die extrahierte0 trotz unbekannter Farbe tatsächlich bestimmt;
+dies ist keine Ergänzung oder Vermutung einer Farbe. Die kontrollierten
+Kandidatenwerte sind 0,0,0,0,0,0,0 an den Adressen140..146.
+
+Die reine Nibblelesung ignoriert die Farbe. Für C3? bleibt der ausgewählte
+Hexwert daher trotz unbekannter Farbe bestimmt, soweit die Koordinate sicher ist.
+
+Auch die timingqualifizierte Zeile in V95P6 B2V wurde geprüft: Die strenge
+Variante verwendet alle sechs möglichen Zeilen statt automatisch die2.
+Die akzeptierte und die strenge Variante stimmen jeweils getrennt mit ihren
+gespeicherten vollständigen Streams überein.
+
+GRENZEN DER AUSSAGE
+Das Fehlen einer direkten ASCII-Ausgabe schließt beliebige nachfolgende
+Kodierungen oder andere Blockzuordnungen nicht aus. Die Bitgleichheits- und
+XOR-Gegenbeispiele beziehen sich auf die genau beschriebenen Ausleseregeln.
+Die Stichprobe ist eine unabhängige Implementierungskontrolle, keine zweite
+vollständige Suche und kein unangetasteter statistischer Testsatz.
+
+DATEIEN
+arcus_bitcoin5_extract_audit.py: eigenständiger Nachlauf der acht Einstellungen.
+arcus_bitcoin5_extract_audit.json: vollständige Stichprobenergebnisse,
+Ausgabestreams, Kandidatenlisten, Gegenbelege und Hashes der Eingabedateien.
+arcus_bitcoin5_extract_audit.txt: diese Erläuterung.

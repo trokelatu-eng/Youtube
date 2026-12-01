@@ -1,0 +1,397 @@
+{
+  "provenance": "Existing saved public player HTML; no new fetch or media verification. Metadata only, not a deciphering clue.",
+  "videos": [
+    {
+      "video": 1,
+      "url": "https://www.youtube.com/watch?v=uObp38iudfk",
+      "publishDate": "2014-05-31T17:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000001"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T00:00:01+00:00"
+    },
+    {
+      "video": 2,
+      "url": "https://www.youtube.com/watch?v=eGE3CDbxVtY",
+      "publishDate": "2014-05-31T18:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000002"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T01:00:01+00:00"
+    },
+    {
+      "video": 3,
+      "url": "https://www.youtube.com/watch?v=2QQ5mVYNAhU",
+      "publishDate": "2014-05-31T19:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000003"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T02:00:01+00:00"
+    },
+    {
+      "video": 4,
+      "url": "https://www.youtube.com/watch?v=GdoJhu8jOTk",
+      "publishDate": "2014-05-31T20:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000004"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T03:00:01+00:00"
+    },
+    {
+      "video": 5,
+      "url": "https://www.youtube.com/watch?v=FgC8pIaeDB4",
+      "publishDate": "2014-05-31T21:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000005"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T04:00:01+00:00"
+    },
+    {
+      "video": 6,
+      "url": "https://www.youtube.com/watch?v=2tVLdPg5M0s",
+      "publishDate": "2014-05-31T22:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000006"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T05:00:01+00:00"
+    },
+    {
+      "video": 7,
+      "url": "https://www.youtube.com/watch?v=XYviVzg6UUA",
+      "publishDate": "2014-05-31T23:00:02-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000007"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T06:00:02+00:00"
+    },
+    {
+      "video": 8,
+      "url": "https://www.youtube.com/watch?v=AZ-HaSiuTbs",
+      "publishDate": "2014-06-01T00:00:02-07:00",
+      "description": "",
+      "keywords": null,
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T07:00:02+00:00"
+    },
+    {
+      "video": 9,
+      "url": "https://www.youtube.com/watch?v=W0BwD4l8YAE",
+      "publishDate": "2014-06-01T01:00:03-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000009"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T08:00:03+00:00"
+    },
+    {
+      "video": 10,
+      "url": "https://www.youtube.com/watch?v=ZivF2PfkLog",
+      "publishDate": "2014-06-01T02:00:02-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000010"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T09:00:02+00:00"
+    },
+    {
+      "video": 11,
+      "url": "https://www.youtube.com/watch?v=yB--1SKhFjg",
+      "publishDate": "2014-06-01T03:00:04-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000011"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T10:00:04+00:00"
+    },
+    {
+      "video": 12,
+      "url": "https://www.youtube.com/watch?v=3k7zY1PDsh8",
+      "publishDate": "2014-06-01T04:00:04-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000012"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T11:00:04+00:00"
+    },
+    {
+      "video": 13,
+      "url": "https://www.youtube.com/watch?v=_hdjbVMCQ8Y",
+      "publishDate": "2014-06-01T05:00:03-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000013"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T12:00:03+00:00"
+    },
+    {
+      "video": 14,
+      "url": "https://www.youtube.com/watch?v=PsbHmQZhgd0",
+      "publishDate": "2014-06-01T06:00:06-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000014"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T13:00:06+00:00"
+    },
+    {
+      "video": 15,
+      "url": "https://www.youtube.com/watch?v=kX3y7eiwvLg",
+      "publishDate": "2014-06-01T07:00:05-07:00",
+      "description": "",
+      "keywords": null,
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T14:00:05+00:00"
+    },
+    {
+      "video": 16,
+      "url": "https://www.youtube.com/watch?v=Gqnnj-iJ6Ds",
+      "publishDate": "2014-06-01T08:00:04-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000016"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T15:00:04+00:00"
+    },
+    {
+      "video": 17,
+      "url": "https://www.youtube.com/watch?v=OJhB6oD8BWA",
+      "publishDate": "2014-06-01T09:00:07-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000017"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T16:00:07+00:00"
+    },
+    {
+      "video": 18,
+      "url": "https://www.youtube.com/watch?v=abyNF0BnTmY",
+      "publishDate": "2014-06-01T10:00:05-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000018"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T17:00:05+00:00"
+    },
+    {
+      "video": 19,
+      "url": "https://www.youtube.com/watch?v=DJ6oDaKY3Gk",
+      "publishDate": "2014-06-01T11:00:03-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000019"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T18:00:03+00:00"
+    },
+    {
+      "video": 20,
+      "url": "https://www.youtube.com/watch?v=UVgW5974jBY",
+      "publishDate": "2014-06-01T12:00:04-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000020"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T19:00:04+00:00"
+    },
+    {
+      "video": 21,
+      "url": "https://www.youtube.com/watch?v=Bz60l8XYQfI",
+      "publishDate": "2014-06-01T13:00:03-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000021"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T20:00:03+00:00"
+    },
+    {
+      "video": 22,
+      "url": "https://www.youtube.com/watch?v=z_ocimaL31U",
+      "publishDate": "2014-06-01T14:00:02-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000022"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T21:00:02+00:00"
+    },
+    {
+      "video": 23,
+      "url": "https://www.youtube.com/watch?v=JeAPF1_6M2Y",
+      "publishDate": "2014-06-01T15:00:02-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000023"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T22:00:02+00:00"
+    },
+    {
+      "video": 24,
+      "url": "https://www.youtube.com/watch?v=nc9F8GK7UDY",
+      "publishDate": "2014-06-01T16:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000024"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-01T23:00:01+00:00"
+    },
+    {
+      "video": 25,
+      "url": "https://www.youtube.com/watch?v=PuePkXfw0j8",
+      "publishDate": "2014-06-01T17:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000025"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T00:00:01+00:00"
+    },
+    {
+      "video": 26,
+      "url": "https://www.youtube.com/watch?v=sV_8zYx7BoM",
+      "publishDate": "2014-06-01T18:00:00-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000026"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T01:00:00+00:00"
+    },
+    {
+      "video": 27,
+      "url": "https://www.youtube.com/watch?v=yvtegOHRQUY",
+      "publishDate": "2014-06-01T19:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000027"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T02:00:01+00:00"
+    },
+    {
+      "video": 28,
+      "url": "https://www.youtube.com/watch?v=9H27aJyZgbo",
+      "publishDate": "2014-06-01T20:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000028"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T03:00:01+00:00"
+    },
+    {
+      "video": 29,
+      "url": "https://www.youtube.com/watch?v=hlndg7Az8pI",
+      "publishDate": "2014-06-01T21:00:02-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000029"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T04:00:02+00:00"
+    },
+    {
+      "video": 30,
+      "url": "https://www.youtube.com/watch?v=wHViSSNkG1U",
+      "publishDate": "2014-06-01T22:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000030"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T05:00:01+00:00"
+    },
+    {
+      "video": 31,
+      "url": "https://www.youtube.com/watch?v=VPWk_XWFa8k",
+      "publishDate": "2014-06-01T23:00:01-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000031"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T06:00:01+00:00"
+    },
+    {
+      "video": 32,
+      "url": "https://www.youtube.com/watch?v=QK0RZn-rpBw",
+      "publishDate": "2014-06-02T00:00:02-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000032"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T07:00:02+00:00"
+    },
+    {
+      "video": 33,
+      "url": "https://www.youtube.com/watch?v=7PZ5HfIS2dM",
+      "publishDate": "2014-06-02T01:00:03-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000033"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T08:00:03+00:00"
+    },
+    {
+      "video": 34,
+      "url": "https://www.youtube.com/watch?v=lWK8rcL-8cQ",
+      "publishDate": "2014-06-02T02:00:02-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000034"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T09:00:02+00:00"
+    },
+    {
+      "video": 35,
+      "url": "https://www.youtube.com/watch?v=ean6zWIytBM",
+      "publishDate": "2014-06-02T03:00:03-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000035"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T10:00:03+00:00"
+    },
+    {
+      "video": 36,
+      "url": "https://www.youtube.com/watch?v=iC_HxtDrYys",
+      "publishDate": "2014-06-02T04:00:04-07:00",
+      "description": "",
+      "keywords": [
+        "Arcus Grid 000036"
+      ],
+      "lengthSeconds": "6",
+      "utc": "2014-06-02T11:00:04+00:00"
+    }
+  ]
+}

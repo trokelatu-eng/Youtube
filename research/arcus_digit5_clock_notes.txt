@@ -1,0 +1,125 @@
+ARCUS GRID – SECHS TITELZIFFERN ALS ZEITGESTEUERTE RASTERSTELLUNGEN
+Runde 5, 30. November 2026. Untersuchung für Tobi / Kai.
+
+ERGEBNIS
+Die wörtliche Hypothese wurde präzisiert: Jede der sechs Titelziffern gibt
+eine Stellung oder Verschiebung einer Zeile/Spalte an; anschließend bestimmt
+die Ereignisposition den weiteren zeitgesteuerten Ablauf. Wenn die sechs
+Stellungen den vollständigen wechselnden Startzustand bilden, scheitert die
+rein zeitgesteuerte Familie bereits an einem kleinen Originalgegenbeleg.
+Eine umfangreiche Suche durch einzelne Bewegungsvarianten ist dafür unnötig.
+Es wird kein solcher Suchlauf behauptet.
+
+1. ROTATIONSZAHLEN MODULO 6: VIDEO 4 UND VIDEO 64
+000004 liefert die Stellungen (0,0,0,0,0,4).
+000064 liefert bei sechs Feldern pro Umlauf ebenfalls (0,0,0,0,0,4).
+Die fünfte Stelle ist einmal 0 und einmal 6; sechs vollständige Schritte
+enden auf einem Sechserrad wieder bei der Ausgangsstellung.
+
+An Position 3 beider Videos lautet der Morsewert C5V.
+  Video 4:  C5V → A6Y.
+  Video 64: C5V → E3G.
+Alle dafür benutzten Zeichen sind gewöhnlich und ohne zusätzliche
+Schlussannahme an den Aufnahmen identifiziert.
+
+Bei gleichem vollständigem Startzustand, gleichem Takt und gleicher aktueller
+Eingabe muss eine deterministische zeitgesteuerte Regel dieselbe Ausgabe
+erzeugen. Die verschiedenen Bilder widerlegen diese notwendige Bedingung.
+Die Bildkoordinaten unterscheiden sich ebenfalls, sodass eine Betrachtung
+nur der Koordinaten den Widerspruch nicht beseitigt.
+
+2. WELCHE KONKRETEN UHRREGELN DADURCH ERFASST SIND
+Vor der Gegenbelegprüfung waren unter anderem diese Regeln vorgesehen,
+mit d als Sechservektor und t = Position−1, jeweils modulo 6:
+  d; d+t; d−t; t*d; (t+1)*d;
+  zyklisches Verschieben des Ziffernvektors um +t oder −t.
+
+Gleiche Ausgangsvektoren bleiben bei jeder dieser Regeln gleich. Das gilt
+auch für beliebige feste Zuordnungen oder Umkehrungen der sechs Stellen,
+für Zeilen, Spalten und deterministische Kompositionen beider Achsen.
+Es dürfen eine oder beide Kanalseiten bewegt werden. Eine gemeinsame
+unbekannte feste Grundtabelle und ein fester globaler Schlüssel wie 7117
+können die Gleichheit ebenfalls nicht aufheben.
+
+Formal lässt sich jede solche Regel schreiben als
+  Ausgabe = F_K(Sechservektor, Ereignisposition, aktuelle Eingabe).
+Die Funktion F_K muss nicht bekannt sein und darf beliebig kompliziert sein.
+Zwei verschiedene Ausgaben für exakt dieselben drei Argumente sind dennoch
+unmöglich. Deshalb ersetzt der notwendige Bedingungstest die geplante
+Parameteraufzählung vollständig für diese genau abgegrenzte Familie.
+
+3. EINE ALTERNATIVE EINSBASIERTE STELLUNGSLESUNG
+Zusätzlich wurde eine ausdrücklich andere Konvention geprüft:
+  Ziffer 0 → keine Verschiebung (0).
+  Positive Ziffer d → Stellung (d−1) modulo 6.
+Hier sind 0 und 6 nicht mehr gleich, dafür beispielsweise 0,1 und7.
+
+Schon am ersten Ereignis gibt es einen Originalwiderspruch:
+  Video 000020 → Startvektor (0,0,0,0,1,0).
+  Video 000081 → Startvektor (0,0,0,0,1,0).
+  Beide beginnen mit Morse F6Y.
+  Das Bild ist einmal A6I und einmal E1O.
+
+Dieser Gegenbeleg liegt bereits an Position 1. Unter einem unabhängigen
+Neustart allein aus diesem Sechservektor können spätere Rückkopplungen
+innerhalb des Videos den Unterschied nicht erklären: Vor dem ersten
+Ereignis gibt es dort noch keine verschiedene Vorgeschichte.
+
+Ein zweiter Beleg derselben alternativen Konvention liegt in Video 40/47:
+Beide besitzen Startvektor (0,0,0,0,3,0), Position 3 hat jeweils Morse B1Y,
+aber die Bilder E2B bzw. A6B. Auch diese Stellen sind gewöhnlich identifiziert.
+
+4. VOLLSTÄNDIGER NOTWENDIGER BEDINGUNGSTEST
+Auf den 563 streng gestützten Tripelpaaren wurden beide Startkonventionen,
+beide Kanalrichtungen und drei Projektionen geprüft:
+  Tripel → Tripel;
+  Tripel → Koordinate;
+  Koordinate → Koordinate.
+Das sind zwölf notwendige Funktionsprüfungen, keine zwölf behaupteten
+Rotor-Algorithmen. Jede besitzt widersprüchliche Schlüssel der Form
+(Startvektor, Position, Eingabe). Die JSON dokumentiert alle gefundenen
+widersprüchlichen Schlüssel und konkrete Originalstellen.
+
+Die Prüfung wurde zusätzlich nur mit den 557 Paaren wiederholt, deren drei
+Morsezeichen jeweils den einfachen Status identified besitzen. Alle zwölf
+Familien scheitern auch dort. Keine unsichere Farbe oder zusätzliche
+Abschlussannahme wird für die Schlussfolgerung benötigt.
+
+5. DIE GRENZE DES BEWEISES
+Beim Hauptbeleg Video 4/64 unterscheiden sich die vorherigen Morsegruppen:
+  Video 4:  A6O, C3G.
+  Video 64: A1R, B2G.
+Wenn diese vorherigen Signale den Zustand verändern, können die Zustände
+bei Position 3 trotz gleichen Starts verschieden sein. Solches Feedback
+ist nicht durch den zeitgesteuerten Gegenbeleg ausgeschlossen.
+
+Ebenso außerhalb des Beweises liegen:
+- gespeicherte ganze Dezimalziffern oder Umlaufzähler zusätzlich zur Stellung;
+- ein weiterer Schlüssel aus der vollständigen Videonummer;
+- ein über Videogrenzen fortlaufender, nicht unabhängig zurückgesetzter Zustand;
+- Zufallswerte oder andere nicht beobachtete Eingaben;
+- die gemeinsame Verwendung beider aktuellen Kanäle als Eingabe für einen
+  dritten Wert statt einer deterministischen Übersetzung des einen Kanals.
+
+Beispielsweise könnte ein kompletter Umlauf 6 beim Einstellen ein weiteres
+Rad mitnehmen. Dann wäre der tatsächliche Startzustand nicht einfach der
+hier geprüfte komponentenweise Modulo6-Vektor. Ein solches Verfahren wäre
+zusätzlich zu definieren und kann nicht stillschweigend mitgeprüft werden.
+
+Die sechsstellige Struktur ist damit nicht bedeutungslos geworden. Der
+Befund grenzt präzise ein, was eine passende Regel zusätzlich leisten müsste.
+Eine allgemeine Widerlegung sämtlicher Rotor- oder Stromchiffren wird nicht
+behauptet. Es wurde kein Klartext und kein Passwort gefunden.
+
+DATEIEN UND WIEDERHOLUNG
+arcus_digit5_clock_analysis.py: nachvollziehbarer Bedingungstest.
+arcus_digit5_clock_spec.json: genaue Familie und Prüfgrenzen.
+arcus_digit5_clock_results.json: alle Zählungen und Originalgegenbelege.
+Ausführen: python3 arcus_digit5_clock_analysis.py
+Benötigt nur Python-Standardmodule und recording_all_validation.json.
+Die Rohquelle arcus_source.csv wird ausschließlich für ihren Hash gelesen.
+
+Herkunft der Idee und Kontrolle: Der Root-Agent fand den Modulo6-Beleg sowie
+den Erstereignis-Beleg der Alternative; der Clock-Agent rechnete beide aus
+der finalen Validierungsdatei unabhängig nach. Der Clock-Agent fand zusätzlich
+Video40/47; der Audit-Agent bestätigte diesen zweiten Beleg unabhängig.

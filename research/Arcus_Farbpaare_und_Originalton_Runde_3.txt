@@ -1,0 +1,233 @@
+ARCUS GRID – FARBPAARE, DATENBITS UND ORIGINALTON
+Stand: 30. November 2026. Untersuchung für Tobi / Kai.
+
+NACHTRAG NACH DER ZWEITEN AUFNAHME
+Die in Abschnitt 5 formulierte Prüffrage ist inzwischen untersucht:
+Video 20 hat eine Punkteinheit von ungefähr 22,850 ms, Video 27 von 22,352 ms.
+Die Übertragung von 24 ms aus Video 1/7 ist daher nicht zulässig. Die unten
+aufgeführte Rechnung bleibt als bedingte damalige Hypothese dokumentiert.
+Die Bilder und bekannten Morsezeichen stimmen mit dem Transkript überein.
+Das letzte Y von Video 20 ist verkürzt, aber identifizierbar. Video 27 enthält
+einen punktlangen Anfangston der letzten Farbe; sie bleibt dennoch unbekannt.
+Vollständiger neuer Befund: Originalkontrolle_Video_20_27.txt.
+
+ERGEBNIS
+Keine Entschlüsselung und kein verifizierter Klartext. Die bisherige
+Regenbogenspur lässt sich jedoch enger fassen: Besonders die Farbpaare O/Y,
+G/B und I/V treten als direkte Nachbarn innerhalb der Videos gehäuft auf.
+Die unmittelbar daraus abgeleiteten Bit- und Bewegungsmodelle liefern noch
+keine passende Regel. Eine neue Zeitprüfung wirft eine konkrete Frage nach
+dem Morse-Tempo und möglichen abgeschnittenen Schlusszeichen auf.
+
+Die Daten belegen weder eine baldige Lösung noch die Aussichtslosigkeit.
+Ein weiterführender Ansatz sollte eine neue prüfbare Vorhersage liefern oder
+die Originaldaten ergänzen. Beliebige nachträgliche Tabellen lassen sich an
+endliche Beobachtungen anpassen; daraus allein entsteht keine Entschlüsselung.
+
+DATENBASIS
+96 Videos mit je sechs Ereignissen, insgesamt 576. Die unveränderte CSV und
+ihre SHA256 bleiben wie in den früheren Berichten. Alle zwölf Bild- und
+Morsebeobachtungen der Videos 1 und 7 sind an Tobis Aufnahme unabhängig geprüft.
+Die übrigen Inhalte beruhen auf der Community-Transkription. Video 27, Position 6
+bleibt als B6? / C2I markiert. Neue Hypothesen ändern keine Rohdaten.
+
+1. DIE FARBPAARE SIND DIE ENGERE SPUR
+Der vorige Vorwärts-Regenbogenbefund (91 statt ungefähr 67 Schritte) stammt
+fast vollständig aus G->B und I->V. Die exakten Erwartungen bei unverändertem
+Farbinventar jedes Videos lauten:
+
+Übergang       Beobachtet       Erwartet
+R -> O             11            11,83
+O -> Y             15            13,67
+Y -> G             11             9,17
+G -> B             21            11,00
+B -> I             12            11,50
+I -> V             21             9,33
+
+Die übrigen vier Kanten ohne GB und IV sind gemeinsam unauffällig. Eine
+vollständige Reihenfolge aller sieben Farben ist daraus nicht abzuleiten.
+Eine zusätzliche Kontrolle mit gleichbleibenden Farbhäufigkeiten an allen
+sechs Positionen beseitigt die Auffälligkeiten GB und IV ebenfalls nicht.
+Diese zweite Kontrolle verwendet Markovketten und ist keine exakte Prüfung
+aller zulässigen Anordnungen; ihre Grenzen stehen im Methodenbericht.
+
+Werden beide Richtungen innerhalb eines Farbpaares gezählt, ergibt sich:
+
+Paar           Beobachtet       Erwartet
+O <-> Y            32            27,33
+G <-> B            38            22,00
+I <-> V            31            18,67
+Summe             101            68,00
+
+OY/GB/IV mit R als Einzelfarbe ist unter allen 105 Aufteilungen in drei
+disjunkte Paare und eine Einzelfarbe eindeutig am stärksten. Das gilt sowohl
+für die erste Hälfte (48 Treffer) als auch für die zweite (53 Treffer).
+Beide Hälften waren bereits bekannt: kein unberührter Prüfdatensatz.
+
+In 10000 zufälligen Umordnungen innerhalb der Videos wurde jeweils erneut
+die beste der 105 Paaraufteilungen gewählt. Ihr Mittel lag bei 81,10; keine
+erreichte 101. Das berücksichtigt die Suche unter diesen Paaraufteilungen,
+aber nicht sämtliche zuvor untersuchten Hypothesen des ganzen Projekts.
+Der Befund betrifft die Anordnung der Transkriptfarben; er beweist weder
+eine Botschaft noch eine Absicht des Erstellers oder eine konkrete Kodierung.
+
+Eine gezielte numerische Deutung ist ROYGBIV=1..7:
+  O/Y = 2/3 = 010/011
+  G/B = 4/5 = 100/101
+  I/V = 6/7 = 110/111
+  R   = 1   = 001, ohne beobachteten Partner 000.
+Die Paare unterscheiden sich nur im niedrigsten Bit. Das motiviert die
+nachfolgenden Tests. 379 von 480 Übergängen sind jedoch keine solchen Paare;
+ein ständiges Umschalten dieses Bits ist keine passende Regel.
+
+Es gibt keinen nachgewiesenen Zusammenhang dieser Paarwechsel mit gleichen
+oder benachbarten Bildzellen und keinen belastbaren Zusammenhang zwischen
+Hamming-Farbdistanz und Manhattan-Zellabstand.
+Vollständige Methoden: arcus_rainbow3_notes.txt und arcus_rainbow3_*results.json.
+
+2. DATENBITS AUS DEN FARBEN
+Zunächst wurde jede feste injektive Zuordnung der sieben Farben zu sieben
+der acht möglichen 3-Bit-Wörter geprüft: 40320 Zuordnungen. Sichtbare und
+Morsefolge getrennt sowie XOR bei gemeinsamer Kodierung, beide Leserichtungen
+und alle acht Bytephasen ergeben 1935360 Parameterkombinationen. Keine Ausgabe
+besteht vollständig aus druckbarem ASCII und üblichem Whitespace.
+
+Beste Anteile über jeweils die ganze bekannte Ausgabe:
+  Sichtbare Farben: 120/215 = 55,81 Prozent.
+  Morsefarben:      125/213 = 58,69 Prozent.
+  Gemeinsames XOR:  108/214 = 50,47 Prozent.
+Das unbekannte Morseereignis bleibt als drei unbekannte Bits an seiner Position.
+Die davon berührten Bytes werden nicht bewertet, spätere Bits nicht verschoben.
+Code: arcus_bits3.py; vollständige Ergebnisse: arcus_bits3_results.json.
+
+Die neue Paarhypothese wurde anschließend separat geprüft:
+- Drei binäre Kanäle O/Y, G/B und I/V mit beiden möglichen Polaritäten.
+- Gemeinsame Bitfolge der Nicht-R-Farben mit unabhängiger Polarität je Paar.
+- Einzelne Bit-Ebenen der natürlichen Farbnummerierung 1..7.
+- Alle 24 Zwei-Bit-Zuordnungen der vier Gruppen R | OY | GB | IV.
+- Sieben- und Acht-Bit-Zeichen, Phasen und Leserichtungen.
+Alle sieben möglichen Ergänzungen von B6? wurden dabei ausdrücklich mitgeführt.
+21120 Parameterkombinationen, zum Teil äquivalent, liefern keinen lesbaren Text.
+
+Bei Acht-Bit-Zeichen beträgt der beste Anteil druckbarer Zeichen für den
+Viergruppencode 77/143, für die gemeinsame Nicht-R-Folge 36/61 und für eine
+einzelne rohe Bit-Ebene 39/71. Sieben-Bit-Zeichen sind grundsätzlich häufiger
+druckbar. Zwei vollständig druckbare kurze Ausgaben derselben I/V-Spur sind
+vorwärts/rückwärts derselbe unverständliche Zeichensalat, kein bestätigter Fund.
+Es gibt keinen unabhängigen Zieltest, der ihn als Passwort oder Schlüssel belegt.
+
+R ist auch kein durchgängiger Trenner von Sieben-/Acht-Bit-Zeichen: Die 79
+inneren sichtbaren Nicht-R-Segmente haben Längen 0 bis 18, davon nur jeweils
+fünf mit Länge 7 oder 8. Einzelne willkürlich ausgewählte Segmente wurden nicht
+nach Wortfragmenten durchsucht. Binäre Nutzlasten, Kompression, zusätzliche
+Verschlüsselung und andere Verarbeitungsschritte bleiben außerhalb der Tests.
+Details: arcus_pairbits3_notes.txt, _summary.json und _results.json.
+
+3. FARBEN ALS BEFEHLE FÜR EIN VERÄNDERLICHES GITTER
+9528 konkret definierte Zustandsregeln wurden geprüft:
+  4704 farbbestimmte Zeilen-/Spaltenrotationen;
+  2520 lokale Nachbarbefehle auf den Adressachsen 6 x 6 x 7;
+  1440 gezielte Regeln R=Leerlauf, O/Y, G/B, I/V als +/-Achsenpaare;
+   864 direkte Steuerungen über die drei Bits der Werte 1..7.
+
+Nach Rückrechnung der jeweiligen Bewegungen wurden feste Anfangszuordnungen
+auf Tripel->Tripel, Koordinate->Koordinate und Tripel->Koordinate verlangt.
+Alle Varianten scheitern bereits in den ersten 161 vollständig bekannten
+Ereignissen. So kann das fehlende spätere Farbzeichen keine Zustände verfälschen.
+Keine der drei Interpretationen liefert einen exakten Treffer; es bleiben
+mindestens 21, 24 beziehungsweise 15 widersprüchliche Eingabeschlüssel.
+Die am Anfang ausgewählten Modelle verbessern die spätere Vorhersage nicht
+belastbar. Einige passen auf die ersten 72 Ereignisse, scheitern aber danach.
+
+Zusätzlich ist eine Familie aus nur sieben festen bijektiven Tripeltabellen
+zu klein: C5B hat acht verschiedene Morsegegenstücke. Die Schranke sagt nicht,
+dass acht Tabellen eine Lösung wären. Projektionen oder nicht-injektive Regeln
+sind andere Modelle. Auch eine einzige exklusive Auslösefarbe für sämtliche
+Änderungen genügt unter der direkten Zustandsdeutung nicht.
+Details, Vorhersagevergleich und Widersprüche: arcus_state3_notes.txt.
+
+4. REINE UMORDNUNG UND KOORDINATEN-FRAKTIONIERUNG
+Eine beliebige globale Umordnung mit einer festen bijektiven Tripelersetzung
+kann die beiden Folgen nicht verbinden: Das sichtbare C5B erscheint neunmal,
+aber kein Morsetripel häufiger als achtmal, auch nach jeder möglichen Ergänzung
+des unbekannten Zeichens. Solche Operationen müssten Häufigkeiten erhalten.
+
+Reine Umordnungen der Koordinatenziffern scheitern ebenfalls. Schon in Video 1
+unterscheiden sich die Häufigkeitsprofile bei gemeinsamem Sechseralphabet.
+Für vier unabhängig unbekannte feste Achsenalphabete ergibt ein exakter
+Gesamtvergleich ebenfalls keine passende Zuordnung. Dieser allgemeinere Beleg
+benötigt das gesamte Transkript; die geprüften Videos 1/7 allein genügen nicht.
+Eine unbekannte nichtlineare Belegung der 36 Felder ist nicht damit erfasst.
+
+112 konkrete Bifid-artige Fraktionierungen und 216 Farbsortierungsvarianten
+liefern keine verbesserte Vorhersage. Die besten Werte für die zweite Hälfte
+sind 17/288 bzw. 16/288, gegenüber 23/288 oder 26/288 ohne Transformation,
+je nach Richtung. Diese Maxima sind explorative Modellvergleiche.
+Details: arcus_fraction3_notes.txt und zugehörige Code-/Ergebnisdateien.
+
+5. NEUE PRÜFFRAGE: MORSE-TEMPO UND DATEIENDE
+Historischer Stand vor der zweiten Aufnahme; aktualisierte Messung siehe
+Nachtrag oben. Die folgenden 24-ms-Zeitlagen sind ausdrücklich bedingt.
+Aus den zwei geprüften Aufnahmen ergibt sich eine Punkteinheit von etwa
+24 Millisekunden. Mit den beobachteten Standardlücken benötigt die Folge von
+Video 1 genau 229 Einheiten (5,496 s), die von Video 7 genau 235 (5,640 s).
+Das stimmt mit den unabhängig gemessenen Tonspannen bis auf wenige ms überein.
+
+Wird dasselbe Tempo samt Pausen auf andere Transkriptzeilen übertragen:
+- Video 20 benötigt 261 Einheiten = 6,264 s, noch ohne einen Vorlauf.
+  Die gespeicherten Originalmetadaten nennen Video 6,006 s, AAC-Ton 6,106 s
+  und Opus-Ton 6,121 s. Das letzte Y würde bei 5,952 s beginnen.
+- Video 27 benötigt je nach unbekannter Schlussfarbe 267..277 Einheiten,
+  also 6,408..6,648 s. Seine Metadaten nennen Video 6,039 s, AAC 6,153 s und
+  Opus 6,121 s. Die letzte Farbe würde bei 6,336 s beginnen, also erst nach
+  jedem dieser Endpunkte. Die letzte Ziffer 6 beginnt rechnerisch bei 6,000 s.
+
+Die Interpretation ist ausdrücklich bedingt: Das Tempo oder die Pausen können
+in diesen Videos anders sein; Metadaten sind ungefähre Werte; Ton kann am Ende
+abgeschnitten sein; ein Transkript kann Fehler enthalten. Ohne Originalton ist
+keine dieser Erklärungen bestätigt. Insbesondere wird keine fehlende Farbe
+aus der Zeitrechnung geraten. Eine teilweise hörbare Ziffer kann durch das
+beschränkte Alphabet erschließbar sein, eine vollständig fehlende Farbe nicht.
+
+Die Frage nach Schlusszeichen erklärt nicht den gesamten Zuordnungsrückgang:
+Auch nur mit den Positionen 1..5 trifft die jeweils letzte bekannte Zuordnung
+im ersten 12-Video-Block 10/13 wiederholte Eingaben, in den übrigen Blöcken
+zusammen nur 3/63. Das ist eine zusätzliche beschreibende Kontrolle, kein
+neuer unabhängiger Testdatensatz. Die zeitliche Nähe einzelner langen Folgen
+zur schon früher beobachteten Abschwächung ist kein Ursachenbeweis.
+Details: arcus_state3_morse_duration_audit.py / _results.json und
+arcus_metadata3_tail_guard.json.
+
+6. QUELLENKONTROLLE UND NÄCHSTER SINNVOLLER SCHRITT
+Die bereits gespeicherten öffentlichen Metadaten der Videos 1..36 zeigen
+leere Beschreibungen und keine zusätzlichen Stichwörter außer den Titeln.
+Die Veröffentlichung erfolgt in diesem Bereich stündlich, ab 1. Juni 2014
+00:00 UTC, jeweils mit wenigen Sekunden Abweichung. Das ist kein nachgewiesener
+Schlüssel. Sichere Metadatenfelder stehen in arcus_metadata3_results.json.
+
+Video 3 wurde zusätzlich im Browser geöffnet. Titel, Seite und Vorschaubild
+wurden angezeigt, die Videospur blieb jedoch bei 0 s ohne geladene Medien.
+Der angebotene Mediendownload wurde abgebrochen. Es wurde deshalb keine neue
+Farb- oder Tonbestätigung daraus behauptet. Keine Anmeldedaten oder Rohseiten
+sind Bestandteil dieses Archivs.
+
+Gezielte Originalkontrollen:
+  Video 20 – ERLEDIGT, siehe Originalkontrolle_Video_20_27.txt:
+  https://www.youtube.com/watch?v=UVgW5974jBY
+  Video 27 – ERLEDIGT, Schlussfarbe bleibt unbekannt:
+  https://www.youtube.com/watch?v=yvtegOHRQUY
+  Video 3 – sichtbare Folge IVOGBR, insbesondere I->V und G->B prüfen:
+  https://www.youtube.com/watch?v=2QQ5mVYNAhU
+
+Die nun vorliegende Aufnahme zeigt Titel, Anfang und Ende dieser beiden
+Videos. Sie entscheidet die Tempofrage und dokumentiert die Grenzen der
+Schlusszeichen. Video 3 bleibt eine separate, noch offene Farbkontrolle.
+
+WIEDERHOLUNG
+Die Skripte finden die Datendatei neben sich. Zustands-, Fraktionierungs- und
+Pairbit-Prüfungen verwenden Python-Standardmodule; die statistischen
+Farbprüfungen und der vollständige 3-Bit-Lauf zusätzlich NumPy. Das Dauer-Audit
+kann vorhandene öffentliche Playerseiten als zusätzliche Eingabe verwenden;
+diese Rohseiten werden aus Umfangs- und Datensparsamkeitsgründen nicht
+mitgeliefert. Ohne Rohseiten wiederholt es die Rechnung anhand der kompakten
+gespeicherten Metadaten und kennzeichnet die fehlende erneute Rohquellenprüfung.

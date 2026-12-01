@@ -1,0 +1,81 @@
+ARCUS GRID – HEXFARBEN UND EIN MÖGLICHER 96-STUFEN-REGENBOGEN
+Stand: 30. November 2026. Begrenzte Zusatzprüfung für Tobi / Kai.
+
+1. NUTZERNAME UND HEXZAHL SIND ZU TRENNEN
+Der im Hauptlauf an Kanalmetadaten und YouTube überprüfte aktuelle Handle lautet
+@arcusgrid7117. Eine wörtliche Nutzerkennung007117 ist nicht belegt. Für die
+Hexfarbidee werden dem vierstelligen Suffix7117 zwei führende Nullen vorangestellt.
+Die Quellen und die unabhängige Handleprüfung stehen in arcus_sources4.json.
+
+Rechnerisch ist #007117 eine gültige RGB-Farbe:
+  Rot:   0x00 = 0
+  Grün:  0x71 = 113
+  Blau:  0x17 = 23
+Das ergibt ein dunkles Grün. Die Rechnung ist korrekt. Sie beweist weder eine
+beabsichtigte Hexbedeutung des Suffixes noch einen Schlüssel für das Rätsel.
+
+Der aktuelle Handle ist außerdem nicht als Puzzlehinweis aus2014 belegt.
+Die allgemeine Einführung von YouTube-Handles wurde2022 angekündigt. Das sagt
+nicht, ob dieselben Ziffern7117 früher anderswo benutzt wurden. Es wäre ebenso
+unbelegt, gerade bei diesem Kanal einen zufällig vergebenen Suffix zu behaupten.
+
+2. VIDEOTITEL ALS WÖRTLICHE HEXFARBEN
+Die beobachteten Nummern sind000001 bis000096. Als #RRGGBB gelesen haben sie
+immer Rot=00 und Grün=00; ausschließlich der Blaukanal ändert sich:
+
+  Titelnummer       RGB bei wörtlicher Hexdeutung
+  000001            0,0,1
+  000009            0,0,9
+  000010            0,0,16
+  000015            0,0,21
+  000016            0,0,22
+  000096            0,0,150
+
+Es entstehen96 verschiedene Blauintensitäten, kein Regenbogen. Weil die Titel
+dezimal fortgezählt werden, die Zeichen aber hexadezimal interpretiert werden,
+springt der Blauwert an jedem Zehnerübergang um7 statt um1. Es handelt sich
+deshalb auch nicht um96 gleichabständige RGB-Schritte.
+
+Die direkte Zuordnung scheitert schon an Video1: #000001 wäre nahezu Schwarz
+mit einem minimalen Blauanteil. Das erste tatsächliche Feld ist aber A6Y,
+also gelb; danach folgen B,B,R,G,I als Farben. Die Titelhexzahl ist nicht
+einfach die angezeigte Bildfarbe.
+
+3. DIE BILDER ZEIGEN WIEDERHOLTE FARBGRUPPEN
+Die Vollauswertung aller576 Farbphasen ergibt dieselben sieben getrennten
+Farbkategorien, mit folgenden Häufigkeiten:
+  R80, O92, Y93, G67, B91, I79, V74.
+Jedes einzelne Video enthält mindestens3 und höchstens6 verschiedene Farben.
+Kein Video hat eine einzige, während aller sechs Phasen gleichbleibende Farbe.
+
+Auch ohne die Farbnamen als Kategorien vorzugeben wiederholen sich die
+gemessenen Werte stark:531 von576 Phasen haben einen der sieben häufigsten
+Median-RGB-Vektoren exakt, nach Normalisierung und Rundung auf sechs Dezimalen.
+Diese sieben häufigsten Werte gehören jeweils zu einer anderen Farbkategorie.
+Unter allen576 Phasen gibt es dabei19 verschiedene Medianvektoren, unter den
+ersten Phasen aller96 Videos16. Die übrigen Messwertunterschiede sind keine
+belegten zusätzlichen Farbzeichen. Aufgenommenes RGB ist auch keine Messung
+einer physikalischen Lichtwellenlänge und kein verlustfreier Original-Farbcode.
+
+Eine einfache einmalige Wanderung durch sieben Regenbogenbänder passt ebenfalls
+nicht zu den Videonummern. Betrachtet man stets dieselbe der sechs Positionen,
+gibt es zwischen den96 Videos folgende Zahlen von Farbwechseln:
+  Position1:81; Position2:79; Position3:85;
+  Position4:82; Position5:76; Position6:80.
+Ein monotones einmaliges Durchlaufen von sieben Bändern könnte höchstens6
+solche Wechsel haben, bei einem Übergang über das Ende der Farbskala höchstens7.
+Das schließt diese einfache sichtbare Verlaufsdeutung für jede feste Position aus.
+
+4. WAS DAMIT OFFEN BLEIBT
+Die Rechnung schließt keinen beliebigen verschlüsselten oder umgeordneten
+Zusammenhang aus. Eine versteckte96-Schritt-Folge, mehrere Umläufe oder ein
+wechselnder Zustand wären andere Modelle. Dafür bräuchte man eine konkrete
+Regel, die die beobachteten Daten vorhersagt. Die Zahl96 allein liefert sie nicht.
+
+Es wurden keine freien HSV-Parameter, Farbraumrotationen oder beliebigen
+Schlüssel ausprobiert. Der begrenzte Test wurde ausschließlich an den bereits
+gemessenen Originalbildern durchgeführt; keine Rohdaten wurden verändert.
+
+Dateien: arcus_hex4_analysis.py, arcus_hex4_results.json.
+Bildgrundlage: recording_all_visual_analysis.json und sechs Evidenzkontaktbögen.
+Handlequellen: arcus_sources4.json aus dem Hauptlauf.

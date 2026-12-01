@@ -1,0 +1,16 @@
+{
+  "video": 1,
+  "source": "https://www.youtube.com/watch?v=uObp38iudfk",
+  "sourceField": "ytInitialPlayerResponse.storyboards.playerStoryboardSpecRenderer.spec",
+  "sha256": "8ca7bd6919e569d135b3592428ddbc3838c8683e9360f2ee9c80224c8fc4f0a3",
+  "image": "arcus_sourcecheck_storyboard001.jpg",
+  "frameDimensions": [
+    48,
+    27
+  ],
+  "tiles": [
+    10,
+    10
+  ],
+  "finding": "Visual fifth phase is green in fourth grid column and fifth grid row (D5G). Low-resolution preview only. Morse audio not independently checked."
+}

@@ -1,0 +1,82 @@
+ARCUS GRID – ZWEITE AUFNAHME: UNABHÄNGIGE BILDKONTROLLE
+Stand: 30. November 2026. Visueller Teil, ohne Tonauswertung.
+
+Quelle
+ScreenRecording_11-30-2026 22-00-17_1.mp4, 512 x 1112 Pixel,
+Videodauer 25,866667 s. SHA256 steht in recording2_visual_events.json.
+Die sichtbaren Titel bestätigen genau zwei Wiedergaben:
+  Arcus Grid 000020
+  Arcus Grid 000027
+Die vollständigen Ziel-URLs sind jeweils vorher im sichtbaren Linkdialog lesbar:
+  Video 20: https://www.youtube.com/watch?v=UVgW5974jBY
+  Video 27: https://www.youtube.com/watch?v=yvtegOHRQUY
+Keine weitere Wiedergabe und keine sichtbare Änderung einer Tempoeinstellung.
+Eine ausdrücklich ausgewählte Einstellung "1x" war nicht eingeblendet.
+
+Unabhängig abgelesene Folgen
+Die erste Bilddekodierung wurde vor dem Vergleich mit der Community-Tabelle
+in recording2_visual_initial_decode.json gespeichert. Alle zwölf Zellen und
+Farben wurden anschließend auf einem ausschließlich das Raster zeigenden
+Kontaktbogen manuell kontrolliert.
+
+Video 20: A6I C6I B5B A6Y D4Y F3B
+Video 27: A1O E4G C6Y B6V E4V C2I
+
+Erst danach wurden die Folgen mit arcus_data.json verglichen:
+ALLE ZWÖLF BILDZEICHEN STIMMEN MIT DER TRANSKRIPTION ÜBEREIN.
+Diese Feststellung betrifft ausschließlich die Bilder. Die fehlende Morsefarbe
+in B6? wird hier nicht ergänzt und ist durch die sichtbare Farbe C2I allein
+nicht bestimmt.
+
+Sichtbarkeit in der Bildschirmaufnahme, Sekunden ab Aufnahmeanfang
+Video / Position  Bildzeichen   Erster Sample   Letzter Sample
+20 / 1              A6I             3,367           4,400
+20 / 2              C6I             4,433           5,400
+20 / 3              B5B             5,433           6,400
+20 / 4              A6Y             6,433           7,400
+20 / 5              D4Y             7,433           8,400
+20 / 6              F3B             8,433           9,600
+27 / 1              A1O            15,133          16,200
+27 / 2              E4G            16,233          17,200
+27 / 3              C6Y            17,233          18,200
+27 / 4              B6V            18,233          19,200
+27 / 5              E4V            19,233          20,200
+27 / 6              C2I            20,233          21,333
+
+Wichtige Zeitgrenze
+Die Bilder wurden mit 30 Samples pro Sekunde ausgewertet; die Zeitauflösung
+liegt bei ungefähr 1/30 s. Die inneren Wechsel sind jeweils ungefähr 1 s
+auseinander. Rückrechnung aus diesen Wechseln ergibt Rasterstarts von etwa
+3,433 s beziehungsweise 15,233 s. Das erste Rasterbild ist schon kurz vorher
+sichtbar, möglicherweise als Vorschaubild vor dem tatsächlichen Abspielen.
+Das letzte Rasterbild kann nach dem Ende als Standbild stehen bleiben.
+Erste/letzte Sichtbarkeit daher NICHT mit Audioanfang/-ende gleichsetzen.
+Die Tonauswertung muss ihre Zeitgrenzen unabhängig aus dem Ton bestimmen.
+
+Messmethode und Farbkontrolle
+Der Rasterausschnitt liegt bei x=144, y=111, Breite/Höhe jeweils 224 Pixel.
+In jedem der 36 Felder werden die mittleren RGB-Werte kleiner zentraler
+Flächen untersucht. Voraussetzung ist genau ein eindeutig farbiges Feld.
+Für die Zuordnung zu ROYGBIV werden die RGB-Verhältnisse auf ihren größten
+Farbkanal normalisiert. Das verhindert, dass die abgedunkelten Anfangsphasen
+von Video 27 wegen der Playersteuerung als andere Farbe gelesen werden.
+Die Farben A1O, E4G und C6Y sind auch unter der Überlagerung erkennbar.
+Indigo und Violett werden anhand der unterschiedlichen Rot-/Blau-Verhältnisse
+unterschieden; alle zwölf Kontaktbilder wurden zusätzlich visuell überprüft.
+
+Kontrolle mit vier Chromaschwellen (20, 25, 35, 45) und drei Flächengrößen
+(Radien 3, 5, 7 Pixel) ergibt in allen zwölf Varianten dieselbe Zeichenfolge.
+Das ist eine technische Robustheitskontrolle derselben Bilder, keine zusätzliche
+unabhängige Quelle und keine Wahrscheinlichkeitsaussage.
+
+Dateien zur Übernahme in den gemeinsamen Arbeitsstand
+recording2_visual_analyze.py – reproduzierbarer Code, benötigt ffmpeg, NumPy, Pillow.
+recording2_visual_initial_decode.json – erste Ablesung vor dem Transkriptvergleich.
+recording2_visual_events.json – Zeitfenster, Farben, Hash, Vergleich, Grenzen.
+recording2_visual_grid_evidence.png – zwölf reine Rasterausschnitte mit Zeitmarken.
+recording2_visual_notes.txt – dieser Bericht.
+
+Die Arbeitsdateien unter recording2_visual_frames enthalten zum Teil die ganze
+Telefonoberfläche und Empfehlungen außerhalb des Rätsels. Diese Arbeitsbilder
+und die große ROI-Zwischendatei sind nicht für das Forschungsarchiv bestimmt.
+Die Originalaufnahme selbst wird nicht verändert.

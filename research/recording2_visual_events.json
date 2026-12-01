@@ -1,0 +1,483 @@
+{
+  "source_filename": "ScreenRecording_11-30-2026 22-00-17_1.mp4",
+  "source_sha256": "82bd4d5c4183b258acd4f829ba20a62a94414a58efbbdf5b397c04983eea2cd1",
+  "fps_resampled": 30,
+  "roi_pixels": {
+    "x": 144,
+    "y": 111,
+    "width": 224,
+    "height": 224
+  },
+  "method": "Median central patches in all36 cells; exactly one chromatic candidate; nearest nominal seven-color chromatic ratio normalized to maximum channel. Initial unpaired reading saved separately before consulting transcript; every cell/color manually reviewed in grid-only contact sheet.",
+  "titles_visually_verified": [
+    "Arcus Grid 000020",
+    "Arcus Grid 000027"
+  ],
+  "plays_observed": 2,
+  "playback_speed": "No playback-speed setting or change visible. Internal colored phases each last approximately1s; this alone does not establish an explicitly selected1x setting.",
+  "independent_initial_decode_file": "recording2_visual_initial_decode.json",
+  "events": [
+    {
+      "symbol": "A6I",
+      "first_visible_sample_s": 3.3666666666666667,
+      "last_visible_sample_s": 4.4,
+      "samples": 32,
+      "representative_rgb": [
+        68.0,
+        14.0,
+        120.0
+      ],
+      "normalized_palette_distance": 0.1171166301703516,
+      "next_palette_margin": 0.061124939970442244,
+      "video": 20,
+      "position": 1,
+      "transcript_visual": "A6I",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "C6I",
+      "first_visible_sample_s": 4.433333333333334,
+      "last_visible_sample_s": 5.4,
+      "samples": 30,
+      "representative_rgb": [
+        68.0,
+        14.0,
+        120.0
+      ],
+      "normalized_palette_distance": 0.1171166301703516,
+      "next_palette_margin": 0.061124939970442244,
+      "video": 20,
+      "position": 2,
+      "transcript_visual": "C6I",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "B5B",
+      "first_visible_sample_s": 5.433333333333334,
+      "last_visible_sample_s": 6.4,
+      "samples": 30,
+      "representative_rgb": [
+        0.0,
+        16.0,
+        255.0
+      ],
+      "normalized_palette_distance": 0.06274509803921569,
+      "next_palette_margin": 0.5175799694999534,
+      "video": 20,
+      "position": 3,
+      "transcript_visual": "B5B",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "A6Y",
+      "first_visible_sample_s": 6.433333333333334,
+      "last_visible_sample_s": 7.4,
+      "samples": 30,
+      "representative_rgb": [
+        254.0,
+        234.0,
+        0.0
+      ],
+      "normalized_palette_distance": 0.07874015748031493,
+      "next_palette_margin": 0.19546086150995834,
+      "video": 20,
+      "position": 4,
+      "transcript_visual": "A6Y",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "D4Y",
+      "first_visible_sample_s": 7.433333333333334,
+      "last_visible_sample_s": 8.4,
+      "samples": 30,
+      "representative_rgb": [
+        254.0,
+        234.0,
+        0.0
+      ],
+      "normalized_palette_distance": 0.07874015748031493,
+      "next_palette_margin": 0.19546086150995834,
+      "video": 20,
+      "position": 5,
+      "transcript_visual": "D4Y",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "F3B",
+      "first_visible_sample_s": 8.433333333333334,
+      "last_visible_sample_s": 9.6,
+      "samples": 36,
+      "representative_rgb": [
+        0.0,
+        16.0,
+        255.0
+      ],
+      "normalized_palette_distance": 0.06274509803921569,
+      "next_palette_margin": 0.5175799694999534,
+      "video": 20,
+      "position": 6,
+      "transcript_visual": "F3B",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "A1O",
+      "first_visible_sample_s": 15.133333333333333,
+      "last_visible_sample_s": 16.2,
+      "samples": 33,
+      "representative_rgb": [
+        102.0,
+        49.0,
+        0.0
+      ],
+      "normalized_palette_distance": 0.16666666666666669,
+      "next_palette_margin": 0.3137254901960784,
+      "video": 27,
+      "position": 1,
+      "transcript_visual": "A1O",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "E4G",
+      "first_visible_sample_s": 16.233333333333334,
+      "last_visible_sample_s": 17.2,
+      "samples": 30,
+      "representative_rgb": [
+        0.0,
+        74.0,
+        0.0
+      ],
+      "normalized_palette_distance": 0.0,
+      "next_palette_margin": 1.0,
+      "video": 27,
+      "position": 2,
+      "transcript_visual": "E4G",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "C6Y",
+      "first_visible_sample_s": 17.233333333333334,
+      "last_visible_sample_s": 18.2,
+      "samples": 30,
+      "representative_rgb": [
+        254.0,
+        234.0,
+        0.0
+      ],
+      "normalized_palette_distance": 0.07874015748031493,
+      "next_palette_margin": 0.19546086150995834,
+      "video": 27,
+      "position": 3,
+      "transcript_visual": "C6Y",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "B6V",
+      "first_visible_sample_s": 18.233333333333334,
+      "last_visible_sample_s": 19.2,
+      "samples": 30,
+      "representative_rgb": [
+        146.0,
+        23.0,
+        213.0
+      ],
+      "normalized_palette_distance": 0.10915663026379327,
+      "next_palette_margin": 0.04393540377385541,
+      "video": 27,
+      "position": 4,
+      "transcript_visual": "B6V",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "E4V",
+      "first_visible_sample_s": 19.233333333333334,
+      "last_visible_sample_s": 20.2,
+      "samples": 30,
+      "representative_rgb": [
+        146.0,
+        23.0,
+        213.0
+      ],
+      "normalized_palette_distance": 0.10915663026379327,
+      "next_palette_margin": 0.04393540377385541,
+      "video": 27,
+      "position": 5,
+      "transcript_visual": "E4V",
+      "matches_transcript": true
+    },
+    {
+      "symbol": "C2I",
+      "first_visible_sample_s": 20.233333333333334,
+      "last_visible_sample_s": 21.333333333333332,
+      "samples": 34,
+      "representative_rgb": [
+        68.0,
+        14.0,
+        120.0
+      ],
+      "normalized_palette_distance": 0.1171166301703516,
+      "next_palette_margin": 0.061124939970442244,
+      "video": 27,
+      "position": 6,
+      "transcript_visual": "C2I",
+      "matches_transcript": true
+    }
+  ],
+  "all12_match_transcript": true,
+  "robustness_checks": [
+    {
+      "chroma_threshold": 20,
+      "patch_radius": 3,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 20,
+      "patch_radius": 5,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 20,
+      "patch_radius": 7,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 25,
+      "patch_radius": 3,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 25,
+      "patch_radius": 5,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 25,
+      "patch_radius": 7,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 35,
+      "patch_radius": 3,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 35,
+      "patch_radius": 5,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 35,
+      "patch_radius": 7,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 45,
+      "patch_radius": 3,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 45,
+      "patch_radius": 5,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    },
+    {
+      "chroma_threshold": 45,
+      "patch_radius": 7,
+      "sequence": [
+        "A6I",
+        "C6I",
+        "B5B",
+        "A6Y",
+        "D4Y",
+        "F3B",
+        "A1O",
+        "E4G",
+        "C6Y",
+        "B6V",
+        "E4V",
+        "C2I"
+      ],
+      "matches_default_sequence": true
+    }
+  ],
+  "all_threshold_patch_sequences_match": true,
+  "inferred_raster_start_from_internal_1s_boundaries": {
+    "20": 3.433333333333333,
+    "27": 15.233333333333333
+  },
+  "timing_limit": "Times are sample timestamps with roughly1/30s resolution. First cell is already visible shortly before its inferred playback phase and may include a thumbnail. The final cell can persist as a frozen end frame. Visibility endpoints are not audio boundaries or precise media start/end.",
+  "overlays": "Video27 early cells are dimmed by player controls; chromatic ratios and manual inspection preserve the orange/green/yellow readings. No target colored cell is completely hidden in chosen evidence frames.",
+  "evidence_image": "recording2_visual_grid_evidence.png",
+  "evidence_frame_times_s": [
+    3.8,
+    4.8,
+    5.8,
+    6.8,
+    7.8,
+    8.8,
+    15.6,
+    16.6,
+    17.6,
+    18.6,
+    19.6,
+    20.6
+  ],
+  "urls_visually_verified": {
+    "20": "https://www.youtube.com/watch?v=UVgW5974jBY",
+    "27": "https://www.youtube.com/watch?v=yvtegOHRQUY"
+  },
+  "url_evidence": "Each full YouTube watch URL is visibly displayed in the ChatGPT link-confirmation popup immediately before its corresponding video opens; title is then visible on the YouTube page."
+}

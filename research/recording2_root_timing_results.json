@@ -1,0 +1,554 @@
+{
+  "source_filename": "ScreenRecording_11-30-2026 22-00-17_1.mp4",
+  "source_sha256": "82bd4d5c4183b258acd4f829ba20a62a94414a58efbbdf5b397c04983eea2cd1",
+  "duration_s": 25.84018140589569,
+  "sample_rate_hz": 44100,
+  "dominant_frequency_hz": 1000.7282686529443,
+  "method": "Bandpass +-150Hz around measured dominant tone; analytic-signal envelope; 1ms moving mean. Boundaries vary with relative threshold. No Morse transcript consulted or decoded.",
+  "limitations": "Global amplitude thresholds may split one modulated Morse pulse into several candidates and miss a faint onset or tail. Counts and threshold widths here are diagnostic, not final decoded pulse counts. Consult recording2_audio_analysis.json and recording2_signalcheck_results.json for character decoding and local terminal-pulse assessment.",
+  "threshold_runs": [
+    {
+      "relative_threshold": 0.15,
+      "blocks": [
+        {
+          "start_s": 3.5430385487528344,
+          "end_s": 9.483628117913833,
+          "pulse_count": 74,
+          "onset_lattice": {
+            "best_unit_ms": 22.842000000000002,
+            "phase_coherence": 0.7205276945067566,
+            "coherence_at_24ms": 0.11517801805655195,
+            "median_abs_lattice_residual_ms": 1.623396825396545,
+            "max_abs_lattice_residual_ms": 20.148234100493298,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.029818594104308392,
+          "long_duration_median_s": 0.07468253968253968,
+          "short_gap_median_s": 0.014659863945578232,
+          "medium_gap_median_s": 0.06266439909297052,
+          "long_gap_median_s": 0.15505668934240363,
+          "last_six_pulses": [
+            {
+              "start_s": 9.061927437641723,
+              "end_s": 9.099614512471655,
+              "duration_s": 0.03768707482993197
+            },
+            {
+              "start_s": 9.103265306122449,
+              "end_s": 9.147845804988663,
+              "duration_s": 0.04458049886621315
+            },
+            {
+              "start_s": 9.211315192743765,
+              "end_s": 9.28591836734694,
+              "duration_s": 0.0746031746031746
+            },
+            {
+              "start_s": 9.301043083900227,
+              "end_s": 9.332154195011338,
+              "duration_s": 0.03111111111111111
+            },
+            {
+              "start_s": 9.348027210884354,
+              "end_s": 9.422222222222222,
+              "duration_s": 0.07419501133786847
+            },
+            {
+              "start_s": 9.440589569160998,
+              "end_s": 9.483628117913833,
+              "duration_s": 0.043038548752834464
+            }
+          ]
+        },
+        {
+          "start_s": 15.298049886621316,
+          "end_s": 21.225759637188208,
+          "pulse_count": 67,
+          "onset_lattice": {
+            "best_unit_ms": 22.358,
+            "phase_coherence": 0.8543370334575958,
+            "coherence_at_24ms": 0.09594843946761894,
+            "median_abs_lattice_residual_ms": 1.3131733017777787,
+            "max_abs_lattice_residual_ms": 21.603688376227247,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.02870748299319728,
+          "long_duration_median_s": 0.07299319727891157,
+          "short_gap_median_s": 0.015215419501133786,
+          "medium_gap_median_s": 0.06272108843537415,
+          "long_gap_median_s": 0.15219954648526077,
+          "last_six_pulses": [
+            {
+              "start_s": 20.974784580498866,
+              "end_s": 21.004512471655328,
+              "duration_s": 0.029727891156462585
+            },
+            {
+              "start_s": 21.015986394557824,
+              "end_s": 21.03560090702948,
+              "duration_s": 0.01961451247165533
+            },
+            {
+              "start_s": 21.037687074829932,
+              "end_s": 21.048049886621314,
+              "duration_s": 0.01036281179138322
+            },
+            {
+              "start_s": 21.06326530612245,
+              "end_s": 21.0918820861678,
+              "duration_s": 0.028616780045351474
+            },
+            {
+              "start_s": 21.11,
+              "end_s": 21.142743764172337,
+              "duration_s": 0.0327437641723356
+            },
+            {
+              "start_s": 21.199478458049885,
+              "end_s": 21.225759637188208,
+              "duration_s": 0.026281179138321994
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "relative_threshold": 0.25,
+      "blocks": [
+        {
+          "start_s": 3.543537414965986,
+          "end_s": 9.483197278911565,
+          "pulse_count": 81,
+          "onset_lattice": {
+            "best_unit_ms": 22.846999999999998,
+            "phase_coherence": 0.7344365333359636,
+            "coherence_at_24ms": 0.07513085237356844,
+            "median_abs_lattice_residual_ms": 1.1040226059044664,
+            "max_abs_lattice_residual_ms": 20.488281109305117,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.02668934240362812,
+          "long_duration_median_s": 0.07250566893424037,
+          "short_gap_median_s": 0.018072562358276645,
+          "medium_gap_median_s": 0.06497732426303854,
+          "long_gap_median_s": 0.15689342403628118,
+          "last_six_pulses": [
+            {
+              "start_s": 9.071541950113378,
+              "end_s": 9.098344671201813,
+              "duration_s": 0.026802721088435375
+            },
+            {
+              "start_s": 9.104467120181406,
+              "end_s": 9.146961451247165,
+              "duration_s": 0.04249433106575964
+            },
+            {
+              "start_s": 9.21219954648526,
+              "end_s": 9.284693877551021,
+              "duration_s": 0.07249433106575964
+            },
+            {
+              "start_s": 9.303197278911565,
+              "end_s": 9.331269841269842,
+              "duration_s": 0.028072562358276643
+            },
+            {
+              "start_s": 9.349342403628118,
+              "end_s": 9.421315192743764,
+              "duration_s": 0.07197278911564625
+            },
+            {
+              "start_s": 9.441428571428572,
+              "end_s": 9.483197278911565,
+              "duration_s": 0.041768707482993196
+            }
+          ]
+        },
+        {
+          "start_s": 15.298798185941044,
+          "end_s": 21.22485260770975,
+          "pulse_count": 76,
+          "onset_lattice": {
+            "best_unit_ms": 22.351,
+            "phase_coherence": 0.8124021254909038,
+            "coherence_at_24ms": 0.07659938609814937,
+            "median_abs_lattice_residual_ms": 1.0154137358711237,
+            "max_abs_lattice_residual_ms": 22.096237057781142,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.025510204081632654,
+          "long_duration_median_s": 0.07032879818594104,
+          "short_gap_median_s": 0.018151927437641723,
+          "medium_gap_median_s": 0.06465986394557824,
+          "long_gap_median_s": 0.15428571428571428,
+          "last_six_pulses": [
+            {
+              "start_s": 20.88764172335601,
+              "end_s": 20.957369614512473,
+              "duration_s": 0.06972789115646258
+            },
+            {
+              "start_s": 20.976439909297053,
+              "end_s": 21.003537414965987,
+              "duration_s": 0.02709750566893424
+            },
+            {
+              "start_s": 21.017755102040816,
+              "end_s": 21.034172335600907,
+              "duration_s": 0.016417233560090703
+            },
+            {
+              "start_s": 21.064761904761905,
+              "end_s": 21.09015873015873,
+              "duration_s": 0.025396825396825397
+            },
+            {
+              "start_s": 21.110907029478458,
+              "end_s": 21.13873015873016,
+              "duration_s": 0.02782312925170068
+            },
+            {
+              "start_s": 21.200748299319727,
+              "end_s": 21.22485260770975,
+              "duration_s": 0.024104308390022675
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "relative_threshold": 0.35,
+      "blocks": [
+        {
+          "start_s": 3.5439909297052155,
+          "end_s": 9.48281179138322,
+          "pulse_count": 81,
+          "onset_lattice": {
+            "best_unit_ms": 22.851,
+            "phase_coherence": 0.7686658042764991,
+            "coherence_at_24ms": 0.10571926196374881,
+            "median_abs_lattice_residual_ms": 0.7068574839469515,
+            "max_abs_lattice_residual_ms": 20.72475771070337,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.025,
+          "long_duration_median_s": 0.07086167800453515,
+          "short_gap_median_s": 0.0209297052154195,
+          "medium_gap_median_s": 0.06684807256235828,
+          "long_gap_median_s": 0.15841269841269842,
+          "last_six_pulses": [
+            {
+              "start_s": 9.078888888888889,
+              "end_s": 9.096961451247166,
+              "duration_s": 0.018072562358276645
+            },
+            {
+              "start_s": 9.105691609977324,
+              "end_s": 9.146190476190476,
+              "duration_s": 0.04049886621315193
+            },
+            {
+              "start_s": 9.212947845804988,
+              "end_s": 9.283741496598639,
+              "duration_s": 0.0707936507936508
+            },
+            {
+              "start_s": 9.304852607709751,
+              "end_s": 9.330408163265306,
+              "duration_s": 0.025555555555555557
+            },
+            {
+              "start_s": 9.350408163265307,
+              "end_s": 9.420544217687075,
+              "duration_s": 0.0701360544217687
+            },
+            {
+              "start_s": 9.442154195011337,
+              "end_s": 9.48281179138322,
+              "duration_s": 0.040657596371882085
+            }
+          ]
+        },
+        {
+          "start_s": 15.299433106575965,
+          "end_s": 21.2240589569161,
+          "pulse_count": 79,
+          "onset_lattice": {
+            "best_unit_ms": 22.355,
+            "phase_coherence": 0.7738448128918122,
+            "coherence_at_24ms": 0.052340860196036156,
+            "median_abs_lattice_residual_ms": 1.2325474493704287,
+            "max_abs_lattice_residual_ms": 22.279697448586894,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.023628117913832198,
+          "long_duration_median_s": 0.06868480725623582,
+          "short_gap_median_s": 0.020272108843537414,
+          "medium_gap_median_s": 0.0675283446712018,
+          "long_gap_median_s": 0.1583219954648526,
+          "last_six_pulses": [
+            {
+              "start_s": 20.88861678004535,
+              "end_s": 20.956485260770975,
+              "duration_s": 0.06786848072562358
+            },
+            {
+              "start_s": 20.977573696145125,
+              "end_s": 21.002471655328797,
+              "duration_s": 0.02489795918367347
+            },
+            {
+              "start_s": 21.021700680272108,
+              "end_s": 21.032585034013607,
+              "duration_s": 0.010884353741496598
+            },
+            {
+              "start_s": 21.066145124716552,
+              "end_s": 21.08907029478458,
+              "duration_s": 0.02292517006802721
+            },
+            {
+              "start_s": 21.111746031746033,
+              "end_s": 21.137233560090703,
+              "duration_s": 0.0254875283446712
+            },
+            {
+              "start_s": 21.202086167800452,
+              "end_s": 21.2240589569161,
+              "duration_s": 0.02197278911564626
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "relative_threshold": 0.5,
+      "blocks": [
+        {
+          "start_s": 3.5445578231292516,
+          "end_s": 9.482267573696145,
+          "pulse_count": 74,
+          "onset_lattice": {
+            "best_unit_ms": 22.846999999999998,
+            "phase_coherence": 0.7737194822594571,
+            "coherence_at_24ms": 0.11842593648480584,
+            "median_abs_lattice_residual_ms": 0.8777770098213874,
+            "max_abs_lattice_residual_ms": 21.116019640206286,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.022675736961451247,
+          "long_duration_median_s": 0.06854875283446712,
+          "short_gap_median_s": 0.023979591836734693,
+          "medium_gap_median_s": 0.06938775510204082,
+          "long_gap_median_s": 0.16052154195011337,
+          "last_six_pulses": [
+            {
+              "start_s": 9.080884353741496,
+              "end_s": 9.094399092970521,
+              "duration_s": 0.013514739229024943
+            },
+            {
+              "start_s": 9.107777777777779,
+              "end_s": 9.145079365079365,
+              "duration_s": 0.0373015873015873
+            },
+            {
+              "start_s": 9.213990929705215,
+              "end_s": 9.282380952380953,
+              "duration_s": 0.06839002267573696
+            },
+            {
+              "start_s": 9.306621315192745,
+              "end_s": 9.328956916099774,
+              "duration_s": 0.02233560090702948
+            },
+            {
+              "start_s": 9.351972789115646,
+              "end_s": 9.419455782312925,
+              "duration_s": 0.0674829931972789
+            },
+            {
+              "start_s": 9.443197278911565,
+              "end_s": 9.482267573696145,
+              "duration_s": 0.039070294784580496
+            }
+          ]
+        },
+        {
+          "start_s": 15.300385487528345,
+          "end_s": 21.222902494331066,
+          "pulse_count": 78,
+          "onset_lattice": {
+            "best_unit_ms": 22.359,
+            "phase_coherence": 0.6526244528631393,
+            "coherence_at_24ms": 0.05226833009989707,
+            "median_abs_lattice_residual_ms": 1.6885218221330631,
+            "max_abs_lattice_residual_ms": 22.281220234831018,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.021383219954648525,
+          "long_duration_median_s": 0.06639455782312925,
+          "short_gap_median_s": 0.022879818594104307,
+          "medium_gap_median_s": 0.0736734693877551,
+          "long_gap_median_s": 0.1651020408163265,
+          "last_six_pulses": [
+            {
+              "start_s": 20.890249433106575,
+              "end_s": 20.900544217687074,
+              "duration_s": 0.010294784580498866
+            },
+            {
+              "start_s": 20.910272108843536,
+              "end_s": 20.955215419501133,
+              "duration_s": 0.04494331065759637
+            },
+            {
+              "start_s": 20.979002267573698,
+              "end_s": 21.000385487528344,
+              "duration_s": 0.021383219954648525
+            },
+            {
+              "start_s": 21.06873015873016,
+              "end_s": 21.087732426303855,
+              "duration_s": 0.019002267573696146
+            },
+            {
+              "start_s": 21.11308390022676,
+              "end_s": 21.13562358276644,
+              "duration_s": 0.02253968253968254
+            },
+            {
+              "start_s": 21.212721088435373,
+              "end_s": 21.222902494331066,
+              "duration_s": 0.01018140589569161
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "relative_threshold": 0.65,
+      "blocks": [
+        {
+          "start_s": 3.5451020408163267,
+          "end_s": 9.481700680272109,
+          "pulse_count": 73,
+          "onset_lattice": {
+            "best_unit_ms": 22.845999999999997,
+            "phase_coherence": 0.6632433939676304,
+            "coherence_at_24ms": 0.11649357012679133,
+            "median_abs_lattice_residual_ms": 1.0174696957863296,
+            "max_abs_lattice_residual_ms": 22.194684499225556,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.020317460317460317,
+          "long_duration_median_s": 0.06621315192743764,
+          "short_gap_median_s": 0.026303854875283448,
+          "medium_gap_median_s": 0.07120181405895691,
+          "long_gap_median_s": 0.16272108843537414,
+          "last_six_pulses": [
+            {
+              "start_s": 9.019863945578232,
+              "end_s": 9.05360544217687,
+              "duration_s": 0.03374149659863945
+            },
+            {
+              "start_s": 9.110589569160998,
+              "end_s": 9.143922902494332,
+              "duration_s": 0.03333333333333333
+            },
+            {
+              "start_s": 9.215124716553287,
+              "end_s": 9.280793650793651,
+              "duration_s": 0.06566893424036281
+            },
+            {
+              "start_s": 9.308072562358277,
+              "end_s": 9.326507936507937,
+              "duration_s": 0.018435374149659865
+            },
+            {
+              "start_s": 9.372267573696146,
+              "end_s": 9.418321995464852,
+              "duration_s": 0.046054421768707485
+            },
+            {
+              "start_s": 9.444331065759638,
+              "end_s": 9.481700680272109,
+              "duration_s": 0.03736961451247166
+            }
+          ]
+        },
+        {
+          "start_s": 15.301451247165533,
+          "end_s": 21.086349206349205,
+          "pulse_count": 67,
+          "onset_lattice": {
+            "best_unit_ms": 22.357,
+            "phase_coherence": 0.4982669420817127,
+            "coherence_at_24ms": 0.10003122219242938,
+            "median_abs_lattice_residual_ms": 1.288296165689676,
+            "max_abs_lattice_residual_ms": 21.764668047776873,
+            "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+          },
+          "short_duration_median_s": 0.020578231292517006,
+          "long_duration_median_s": 0.0637641723356009,
+          "short_gap_median_s": 0.02566893424036281,
+          "medium_gap_median_s": 0.0756689342403628,
+          "long_gap_median_s": 0.17448979591836733,
+          "last_six_pulses": [
+            {
+              "start_s": 20.65433106575964,
+              "end_s": 20.6859410430839,
+              "duration_s": 0.03160997732426304
+            },
+            {
+              "start_s": 20.713990929705215,
+              "end_s": 20.73387755102041,
+              "duration_s": 0.019886621315192744
+            },
+            {
+              "start_s": 20.76063492063492,
+              "end_s": 20.780566893424037,
+              "duration_s": 0.019931972789115647
+            },
+            {
+              "start_s": 20.913469387755104,
+              "end_s": 20.95374149659864,
+              "duration_s": 0.040272108843537414
+            },
+            {
+              "start_s": 20.980362811791384,
+              "end_s": 20.996712018140588,
+              "duration_s": 0.01634920634920635
+            },
+            {
+              "start_s": 21.07108843537415,
+              "end_s": 21.086349206349205,
+              "duration_s": 0.01526077097505669
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "earlier_recording_calibration_lattices": [
+    {
+      "best_unit_ms": 24.003999999999998,
+      "phase_coherence": 0.9996884347139703,
+      "coherence_at_24ms": 0.9990870368642785,
+      "median_abs_lattice_residual_ms": 0.05605442176858303,
+      "max_abs_lattice_residual_ms": 1.4153403686066672,
+      "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+    },
+    {
+      "best_unit_ms": 24.003999999999998,
+      "phase_coherence": 0.9996888220602093,
+      "coherence_at_24ms": 0.9989609344636428,
+      "median_abs_lattice_residual_ms": 0.05307029478434759,
+      "max_abs_lattice_residual_ms": 1.4804163798166252,
+      "caveat": "Exploratory timing diagnostic with possible fragmented pulses; not a decoded Morse unit or proof of constant playback tempo."
+    }
+  ]
+}

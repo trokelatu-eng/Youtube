@@ -1,0 +1,138 @@
+{
+  "sourceFilename": "ScreenRecording_11-30-2026 19-55-19_1.mp4",
+  "method": "30 fps sample of original 224x224 puzzle grid at x144,y111; median central cell patches; nearest nominal seven-color RGB chromatic ratio with brightness normalized; windows exclude autoplay end screens; visual review performed separately",
+  "events": [
+    {
+      "symbol": "A6Y",
+      "first": 1.3666666666666667,
+      "last": 2.2666666666666666,
+      "samples": 28,
+      "rgb": [
+        254.0,
+        234.0,
+        0.0
+      ]
+    },
+    {
+      "symbol": "F5B",
+      "first": 2.3,
+      "last": 3.2666666666666666,
+      "samples": 30,
+      "rgb": [
+        0.0,
+        16.0,
+        255.0
+      ]
+    },
+    {
+      "symbol": "F2B",
+      "first": 3.3,
+      "last": 4.266666666666667,
+      "samples": 30,
+      "rgb": [
+        0.0,
+        16.0,
+        255.0
+      ]
+    },
+    {
+      "symbol": "B3R",
+      "first": 4.3,
+      "last": 5.3,
+      "samples": 31,
+      "rgb": [
+        253.0,
+        21.0,
+        0.0
+      ]
+    },
+    {
+      "symbol": "D5G",
+      "first": 5.333333333333333,
+      "last": 6.3,
+      "samples": 30,
+      "rgb": [
+        0.0,
+        94.0,
+        0.0
+      ]
+    },
+    {
+      "symbol": "E2I",
+      "first": 6.333333333333333,
+      "last": 7.433333333333334,
+      "samples": 34,
+      "rgb": [
+        68.0,
+        14.0,
+        120.0
+      ]
+    },
+    {
+      "symbol": "D2Y",
+      "first": 13.266666666666667,
+      "last": 14.4,
+      "samples": 35,
+      "rgb": [
+        127.0,
+        118.0,
+        0.0
+      ]
+    },
+    {
+      "symbol": "A2B",
+      "first": 14.433333333333334,
+      "last": 15.4,
+      "samples": 30,
+      "rgb": [
+        0.0,
+        10.0,
+        128.0
+      ]
+    },
+    {
+      "symbol": "A6G",
+      "first": 15.433333333333334,
+      "last": 16.4,
+      "samples": 30,
+      "rgb": [
+        0.0,
+        94.0,
+        0.0
+      ]
+    },
+    {
+      "symbol": "F5B",
+      "first": 16.433333333333334,
+      "last": 17.4,
+      "samples": 30,
+      "rgb": [
+        0.0,
+        16.0,
+        255.0
+      ]
+    },
+    {
+      "symbol": "D6R",
+      "first": 17.433333333333334,
+      "last": 18.4,
+      "samples": 30,
+      "rgb": [
+        253.0,
+        21.0,
+        0.0
+      ]
+    },
+    {
+      "symbol": "E2I",
+      "first": 18.433333333333334,
+      "last": 19.566666666666666,
+      "samples": 35,
+      "rgb": [
+        68.0,
+        14.0,
+        120.0
+      ]
+    }
+  ]
+}

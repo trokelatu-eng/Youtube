@@ -1,0 +1,804 @@
+{
+  "visual_within_video_shuffle": {
+    "metric_names": [
+      "same_adjacent",
+      "next_ROYGBIV_mod7",
+      "next_ROYGBIV_no_wrap",
+      "previous_ROYGBIV_mod7"
+    ],
+    "subsets": [
+      "all96",
+      "first48",
+      "last48"
+    ],
+    "observed": [
+      [
+        40,
+        101,
+        91,
+        80
+      ],
+      [
+        23,
+        51,
+        45,
+        41
+      ],
+      [
+        17,
+        50,
+        46,
+        39
+      ]
+    ],
+    "mean": [
+      [
+        35.7109,
+        76.0132,
+        66.5556,
+        75.9091
+      ],
+      [
+        20.3653,
+        38.5036,
+        34.6878,
+        38.4754
+      ],
+      [
+        15.3456,
+        37.5096,
+        31.8678,
+        37.4337
+      ]
+    ],
+    "sd": [
+      [
+        4.8480842804142315,
+        7.923801219111938,
+        7.340974638288892,
+        8.083986466465653
+      ],
+      [
+        3.7266413712618087,
+        5.567835040659949,
+        5.2490314497055595,
+        5.599160190600001
+      ],
+      [
+        3.173225589207325,
+        5.690844211538338,
+        5.178390016211485,
+        5.730131264639564
+      ]
+    ],
+    "p_lower": [
+      [
+        0.8396160383961604,
+        0.9994000599940006,
+        0.9997000299970003,
+        0.716928307169283
+      ],
+      [
+        0.8005199480051994,
+        0.9886011398860114,
+        0.9779022097790221,
+        0.7064293570642936
+      ],
+      [
+        0.7527247275272473,
+        0.9853014698530147,
+        0.997000299970003,
+        0.6482351764823517
+      ]
+    ],
+    "p_upper": [
+      [
+        0.21577842215778423,
+        0.0008999100089991,
+        0.0005999400059994001,
+        0.32326767323267674
+      ],
+      [
+        0.27857214278572145,
+        0.019198080191980802,
+        0.0334966503349665,
+        0.3555644435556444
+      ],
+      [
+        0.35036496350364965,
+        0.0202979702029797,
+        0.0059994000599940004,
+        0.41585841415858416
+      ]
+    ],
+    "interpretation": "Exploratory; preserves every video color inventory, so controls for within-video diversity; halves are a retrospective consistency check, not an untouched holdout."
+  },
+  "morse_within_video_shuffle": {
+    "metric_names": [
+      "same_adjacent",
+      "next_ROYGBIV_mod7",
+      "next_ROYGBIV_no_wrap",
+      "previous_ROYGBIV_mod7"
+    ],
+    "subsets": [
+      "all96",
+      "first48",
+      "last48"
+    ],
+    "observed": [
+      [
+        52,
+        70,
+        64,
+        70
+      ],
+      [
+        24,
+        33,
+        28,
+        44
+      ],
+      [
+        28,
+        37,
+        36,
+        26
+      ]
+    ],
+    "mean": [
+      [
+        68.6629,
+        68.7221,
+        62.5354,
+        68.698
+      ],
+      [
+        32.9539,
+        35.4016,
+        31.3724,
+        35.3269
+      ],
+      [
+        35.709,
+        33.3205,
+        31.163,
+        33.3711
+      ]
+    ],
+    "sd": [
+      [
+        6.217593070473489,
+        7.160898797637018,
+        6.778048896253274,
+        7.127018731559507
+      ],
+      [
+        4.201258714956754,
+        5.146155598113974,
+        4.810355313279959,
+        5.13204017813618
+      ],
+      [
+        4.555559131434916,
+        4.978069881992447,
+        4.76972022240325,
+        4.896752473834074
+      ]
+    ],
+    "p_lower": [
+      [
+        0.003999600039996,
+        0.5977402259774023,
+        0.6183381661833817,
+        0.6015398460153984
+      ],
+      [
+        0.0197980201979802,
+        0.36066393360663934,
+        0.27957204279572045,
+        0.960903909609039
+      ],
+      [
+        0.0522947705229477,
+        0.8035196480351965,
+        0.8653134686531346,
+        0.0771922807719228
+      ]
+    ],
+    "p_upper": [
+      [
+        0.9975002499750025,
+        0.4557544245575442,
+        0.43815618438156184,
+        0.44855514448555145
+      ],
+      [
+        0.9899010098990101,
+        0.7131286871312869,
+        0.7864213578642136,
+        0.056694330566943306
+      ],
+      [
+        0.9685031496850315,
+        0.2572742725727427,
+        0.1802819718028197,
+        0.9493050694930507
+      ]
+    ],
+    "interpretation": "Exploratory; preserves every video color inventory, so controls for within-video diversity; halves are a retrospective consistency check, not an untouched holdout."
+  },
+  "demux_lag17_followup": {
+    "metric_names": [
+      "lag17",
+      "lag34",
+      "lag51",
+      "lag68",
+      "lag17_first48",
+      "lag17_last48",
+      "lag17_cross_halves"
+    ],
+    "observed": [
+      28,
+      13,
+      6,
+      1,
+      8,
+      14,
+      6
+    ],
+    "null_mean": [
+      13.8438,
+      7.4758,
+      5.5588,
+      3.1752,
+      6.0077,
+      5.5084,
+      2.3277
+    ],
+    "null_sd": [
+      3.547450008104453,
+      2.606686471365646,
+      2.261181673373469,
+      1.6560510137070514,
+      2.3006609289506263,
+      2.239314502252812,
+      1.4918152399007032
+    ],
+    "p_upper": [
+      0.0004999500049995,
+      0.034896510348965105,
+      0.4811518848115188,
+      0.9689031096890312,
+      0.2518748125187481,
+      0.0011998800119988001,
+      0.027997200279972004
+    ],
+    "by_color": {
+      "R": {
+        "n": 63,
+        "matches": 2,
+        "match_examples": [
+          {
+            "first": [
+              24,
+              6,
+              "F6I"
+            ],
+            "second": [
+              43,
+              3,
+              "F6Y"
+            ]
+          },
+          {
+            "first": [
+              33,
+              1,
+              "A6V"
+            ],
+            "second": [
+              52,
+              4,
+              "A6V"
+            ]
+          }
+        ]
+      },
+      "O": {
+        "n": 75,
+        "matches": 5,
+        "match_examples": [
+          {
+            "first": [
+              8,
+              1,
+              "E3G"
+            ],
+            "second": [
+              30,
+              1,
+              "E3G"
+            ]
+          },
+          {
+            "first": [
+              32,
+              2,
+              "F4G"
+            ],
+            "second": [
+              46,
+              3,
+              "F4O"
+            ]
+          },
+          {
+            "first": [
+              55,
+              1,
+              "B1R"
+            ],
+            "second": [
+              74,
+              1,
+              "B1R"
+            ]
+          },
+          {
+            "first": [
+              57,
+              4,
+              "F3B"
+            ],
+            "second": [
+              76,
+              1,
+              "F3G"
+            ]
+          },
+          {
+            "first": [
+              81,
+              1,
+              "F6Y"
+            ],
+            "second": [
+              95,
+              1,
+              "F6O"
+            ]
+          }
+        ]
+      },
+      "Y": {
+        "n": 76,
+        "matches": 4,
+        "match_examples": [
+          {
+            "first": [
+              6,
+              3,
+              "C5G"
+            ],
+            "second": [
+              20,
+              4,
+              "C5V"
+            ]
+          },
+          {
+            "first": [
+              37,
+              2,
+              "A1O"
+            ],
+            "second": [
+              54,
+              5,
+              "A1O"
+            ]
+          },
+          {
+            "first": [
+              48,
+              2,
+              "B3Y"
+            ],
+            "second": [
+              65,
+              1,
+              "B3R"
+            ]
+          },
+          {
+            "first": [
+              51,
+              2,
+              "C5Y"
+            ],
+            "second": [
+              68,
+              6,
+              "C5I"
+            ]
+          }
+        ]
+      },
+      "G": {
+        "n": 50,
+        "matches": 1,
+        "match_examples": [
+          {
+            "first": [
+              7,
+              3,
+              "B5B"
+            ],
+            "second": [
+              26,
+              5,
+              "B5G"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "n": 74,
+        "matches": 4,
+        "match_examples": [
+          {
+            "first": [
+              1,
+              2,
+              "A3O"
+            ],
+            "second": [
+              16,
+              6,
+              "A3V"
+            ]
+          },
+          {
+            "first": [
+              49,
+              1,
+              "A4G"
+            ],
+            "second": [
+              66,
+              2,
+              "A4Y"
+            ]
+          },
+          {
+            "first": [
+              55,
+              6,
+              "D1Y"
+            ],
+            "second": [
+              73,
+              4,
+              "D1G"
+            ]
+          },
+          {
+            "first": [
+              68,
+              3,
+              "A2I"
+            ],
+            "second": [
+              87,
+              3,
+              "A2G"
+            ]
+          }
+        ]
+      },
+      "I": {
+        "n": 62,
+        "matches": 4,
+        "match_examples": [
+          {
+            "first": [
+              14,
+              6,
+              "A4O"
+            ],
+            "second": [
+              34,
+              3,
+              "A4G"
+            ]
+          },
+          {
+            "first": [
+              46,
+              6,
+              "E2B"
+            ],
+            "second": [
+              67,
+              3,
+              "E2Y"
+            ]
+          },
+          {
+            "first": [
+              50,
+              3,
+              "F5I"
+            ],
+            "second": [
+              69,
+              1,
+              "F5R"
+            ]
+          },
+          {
+            "first": [
+              60,
+              4,
+              "F4B"
+            ],
+            "second": [
+              78,
+              1,
+              "F4Y"
+            ]
+          }
+        ]
+      },
+      "V": {
+        "n": 57,
+        "matches": 8,
+        "match_examples": [
+          {
+            "first": [
+              4,
+              5,
+              "D4Y"
+            ],
+            "second": [
+              28,
+              2,
+              "D4O"
+            ]
+          },
+          {
+            "first": [
+              26,
+              2,
+              "E6Y"
+            ],
+            "second": [
+              49,
+              6,
+              "E6I"
+            ]
+          },
+          {
+            "first": [
+              27,
+              4,
+              "C4V"
+            ],
+            "second": [
+              51,
+              4,
+              "C4Y"
+            ]
+          },
+          {
+            "first": [
+              51,
+              4,
+              "C4Y"
+            ],
+            "second": [
+              67,
+              5,
+              "C4G"
+            ]
+          },
+          {
+            "first": [
+              55,
+              2,
+              "E1Y"
+            ],
+            "second": [
+              73,
+              6,
+              "E1V"
+            ]
+          },
+          {
+            "first": [
+              57,
+              2,
+              "F1G"
+            ],
+            "second": [
+              75,
+              1,
+              "F1Y"
+            ]
+          },
+          {
+            "first": [
+              64,
+              6,
+              "F1G"
+            ],
+            "second": [
+              85,
+              3,
+              "F1G"
+            ]
+          },
+          {
+            "first": [
+              73,
+              6,
+              "E1V"
+            ],
+            "second": [
+              94,
+              2,
+              "E1Y"
+            ]
+          }
+        ]
+      }
+    },
+    "caveat": "Selected on all data from 288 tests; follow-up p-values are descriptive and not independent confirmations. Period multiples are a necessary consistency check for a literal cycle."
+  },
+  "natural_rainbow_3bit_encodings": {
+    "tested": 4480,
+    "best_10": [
+      {
+        "source": "morseColor",
+        "origin": 1,
+        "direction": 1,
+        "base": 0,
+        "reverse_events": true,
+        "reverse_triplet_bits": false,
+        "byte_phase": 3,
+        "known_bytes": 213,
+        "ascii_count": 116,
+        "letter_space_count": 61,
+        "ratio": 0.5446009389671361,
+        "preview": "\u00b7V\u00b7u9#qm^\u00b7\u00b7#\u00b7\u00b7\u00b7rD\u00b7D\u00b7Y\u00b7B\u00b7n\u00b7a1\u00b7^\u00b7\u00b7\u00b7q\u00b7\u00b7J\u00b73q\u00b7,y\u00b7c\u00b7\u00b7$1\u00b7\u00b7#B\u00b7F\u00b7\u00b7\u00b79\u00b7j\u00b7\u00b7kB%t1\u00b79\u00b7\u00b7dCv\u00b78`\u00b7\u00b7[4\u00b7,\u00b7C1\u00b7\u00b7\u00b7\u00b7X\u00b7l\u00b7\\e\u00b7v\u00b7<\u00b7\u00b7\u00b7v:\u00b7 \u00b79\u00b7bR\u00b7+2\u00b7\u00b7\u00b7lsb\u00b7,\u00b7[1\u00b7\u00b7\u00b78nNb\u00b7\u00b7\u00b7i\u00b7\u00b7d\u00b7\u00b7@\u00b7\u00b7E/\u00b7\u00b7\u00b79\\\u00b7\u00b7\u00b7u\u00b7\u00b71\u00b7.\u00b7'\u00b7\u00b7\u00b74-\u00b7ka7\u00b7\u00b79(qC0I\u00b7\\&\u00b7\u00b7\u00b79ie\u00b7\u00b7\u00b72\u00b7i\u00b7\u00b7\u00b7X\"\u00b7\u00b7\"uc\u00b7xDEeK#V\u00b7"
+      },
+      {
+        "source": "morseColor",
+        "origin": 4,
+        "direction": -1,
+        "base": 0,
+        "reverse_events": false,
+        "reverse_triplet_bits": true,
+        "byte_phase": 4,
+        "known_bytes": 213,
+        "ascii_count": 115,
+        "letter_space_count": 70,
+        "ratio": 0.539906103286385,
+        "preview": "\u00b7\u00b7)\u00b7\u00b7\u00b7t\u00b7\u00b7\u00b7\u00b7iZ0i`\u00b7mLY!\u00b7\u00b7\u00b7nE\u00b7\"\u00b7\u00b7F\u00b7\u00b7K[W\u00b7\u00b7Q\"\u00b76\u00b7\u00b7 QH\u00b7+&\u00b7\u00b7\u00b7\u00b7EP\u00b7 A\u00b7\u00b7\u00b7D\"\u00b7\u00b7%h\u00b7t\u00b7\u00b7\u00b7BHQ\u00b7\u00b7N*5\u00b7\u00b70bp\"\u00b7P\u00b7D(\u00b7\u00b7q@D*\u00b7\u00b7x\u00b7\u00b7\u00b7\u00b7\"\u00b7\u00b7 \u00b7\u00b7D\u00b7\u00b7\u00b7\u00b76aED0)\u00b7\u00b7tK0\u00b7\u00b7\u00b7fAJ \u00b7\u00b7%\u00b7b\u00b76\u00b7\u00b7B\u00b7L\u00b7\u00b7\u00b7\u00b7Ly2\u00b7\u00b7h\u00b7zc1\u00b75\u00b7t\u00b7\u00b7P\u00b7cD(BMASQ'J\u00b7%\u00b7Q\u00b7\u00b7\u00b74\u00b7P\u00b7!\u00b7J\u00b7\u00b7\u00b7T'\u00b7\u00b7\u00b7\u00b7\u00b7B)H*4\u00b7\u00b7)\"\u00b7\u00b7P\u00b7"
+      },
+      {
+        "source": "sum_mod7",
+        "origin": 1,
+        "direction": -1,
+        "base": 0,
+        "reverse_events": true,
+        "reverse_triplet_bits": true,
+        "byte_phase": 5,
+        "known_bytes": 214,
+        "ascii_count": 114,
+        "letter_space_count": 73,
+        "ratio": 0.5327102803738317,
+        "preview": "<i\u00b7P\u00b7R*\u00b7\u00b7XVE\u00b7\u00b7!\u00b7\u00b7.M+Qj\u00b7\u00b7d\u00b7#\u00b7)\u00b7\u00b7\u00b7\u00b7\u00b7Ft\u00b7P1Y\u00b7\u00b7k\u00b7Xdk\u00b7\u00b7\u00b76\u00b7\u00b7\u00b77*L\u00b7eq\u00b7\u00b7(aB\u00b7L\u00b7x\u00b7\"\u00b70\u00b7\u00b7+\u00b7sm\u00b7\u00b7\u00b7Qq\u00b7Z)\"H\u00b7\u00b7VyI\u00b7\u00b7I0jen1[$zR\u00b7E\u00b7T\u00b7\"5\u00b7\u00b7\u00b7\u00b7\u00b7h,\u00b7\u00b7C&blmY\u00b7\u00b7\"\u00b7\u00b7\u00b7p\u00b7\u00b7\"\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7UuZ$IN\u00b7!\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7,E\u00b7\u00b7\u00b7!^\u00b7\u00b7t\u00b7\u00b7\u00b7(<\u00b7\u00b7C\u00b7M\u00b7f&\u00b7\u00b7\u00b7RXV\u00b7r\u00b7\u00b7\u00b7\u00b7ZL5g\u00b7e \u00b77,Ij\u00b7Bi\u00b7P8\u00b7\u00b7"
+      },
+      {
+        "source": "morseColor",
+        "origin": 4,
+        "direction": -1,
+        "base": 0,
+        "reverse_events": true,
+        "reverse_triplet_bits": true,
+        "byte_phase": 3,
+        "known_bytes": 213,
+        "ascii_count": 112,
+        "letter_space_count": 68,
+        "ratio": 0.5258215962441315,
+        "preview": "s\u00b7QC)\"S6\u00b7\u00b7\u00b7b\u00b7 \u00b7RL\u00b7\u00b7\u00b7Q\u00b7B\u00b7H\u00b7!1\u00b7\u00b7\u00b7b\u00b7Q)\u00b7\u00b7#ZQ5DM b\u00b79d1(\u00b75\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7XX\u00b7Y\u00b7`B\u00b7\u00b7-\u00b7\u00b7F\u00b7\u00b7\u00b7(ed\u00b7\u00b7 \u00b7D\u00b7\u00b7\u00b7l\u00b7,\u00b7\u00b7\u00b7H\u00b7\u00b7E\u00b7[\u00b7\u00b7\u00b7h@[,\u00b7%\u00b7)\u00b7V\u00b7\u00b79\u00b7\u00b7\u00b7\u00b7DQ\u00b7\u00b7(\u00b7R1\u00b7\u00b7\u00b7\u00b7C\u00b73\u00b7\u00b7\u00b7A\u00b7\u00b7d\u00b7D-\u00b7Lh)\u00b7\u00b7\u00b7(\u00b7\u00b7\u00b7\u00b7A\u00b721QC\u00b7d\u00b7\u00b7\u00b7\u00b7)\u00b7BW$\u00b7\u00b7\u00b7\u00b7SC\u00b7\u00b72T$aJk(\u00b7EkJ\u00b7#\u00b7YCv\u00b7\u00b7f\u00b7\u00b7fC3\u00b7N\u00b7hGA\"\u00b7\u00b7"
+      },
+      {
+        "source": "morseColor",
+        "origin": 4,
+        "direction": -1,
+        "base": 0,
+        "reverse_events": true,
+        "reverse_triplet_bits": true,
+        "byte_phase": 0,
+        "known_bytes": 215,
+        "ascii_count": 113,
+        "letter_space_count": 66,
+        "ratio": 0.5255813953488372,
+        "preview": "\u00b7`\u00b7(e$Jf\u00b7q\u00b7lP$\u00b7*I\u00b78\u00b7\u00b70HU\u00b7\u00b7\u00b7& \u00b7r\u00b7P\u00b7%2[\u00b7kJ&\u00b7\u00b7\u00b7\u00b7@\u00b7,\u00b7%\u00b7\u00b7\u00b7rx\u00b7\u00b7\u00b75\u00b7\u00b7\u00b7\u00b7k8l\u00b7UYE\u00b7\u00b7\u00b7\u00b7Cbe\u00b7\u00b7\u00b7\u00b7D\u00b7h\u00b7\u00b7c-\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7b\u00b7\u00b7M\u00b7\u00b7e\u00b7$\u00b7E\"*\u00b7V\u00b74R1\u00b7\u00b7\u00b76T\u00b7\u00b7\u00b7F!\u00b7B5\u00b7yFrq\u00b7H4B\u00b7\u00b7(\u00b7\u00b7\u00b7\u00b7\u00b7;\"\u00b7E\u00b7\u00b7\u00b7\u00b7\u00b7!&F*(ul\u00b74\u00b7c\u00b7\"\u00b7J\u00b7\u00b7pU \u00b7hc\u00b7&J\u00b7\u00b7)Me\u00b7(\u00b7iVdpK(n\u00b7\u00b7,\u00b7\u00b7\u00b7\u00b7fa)\u00b7\u00b7\u00b7\u00b7$XC\u00b7"
+      },
+      {
+        "source": "morseColor",
+        "origin": 5,
+        "direction": 1,
+        "base": 0,
+        "reverse_events": true,
+        "reverse_triplet_bits": true,
+        "byte_phase": 6,
+        "known_bytes": 214,
+        "ascii_count": 112,
+        "letter_space_count": 69,
+        "ratio": 0.5233644859813084,
+        "preview": "\u00b7\u00b7(LI\u00b7\u00b7d4\u00b7S\u00b7@ (\u00b71+\u00b7\u00b7,RP`\u00b7\u00b7-\u00b7\u00b74)\u00b7\u00b7\u00b7F\u00b7hS\u00b7\u00b7\u00b7\u00b7\u00b7+\u00b7\u00b7C%\u00b7@M:V3\u00b7\u00b7\\xM\u00b7h\u00b7pzS\u00b7D\u00b7E\u00b7\u00b7`\u00b7U\u00b7\u00b7K\u00b7\u00b7$\u00b7TR\u00b7\u00b7Y\u00b7\u00b78b9AP\u00b74 \u00b7\u00b7\u00b7$aF\u00b7+\u00b7\u00b7I\u00b7\u00b7H(1P\u00b7xP,\u00b7*\u00b7\u00b7Q\u00b7\u00b7*\u00b7\u00b7MB\u00b7J\u00b7\u00b7V4\u00b7\u00b7\u00b7R\u00b7$B\u00b7I\u00b7:U\u00b7\u00b7\u00b7pD$\u00b7\u00b7\u00b7AH\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7i\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7,\u00b7\u00b7DH\u00b7\u00b7Y\u00b7cZ%\u00b7\u00b7F\u00b7D\u00b7\u00b7\u00b7A\u00b7V\u00b7bR\u00b7\u00b7C\u00b7\u00b7c\u00b7OYh\u00b7:P\u00b7)\u00b7R\u00b7"
+      },
+      {
+        "source": "morseColor",
+        "origin": 6,
+        "direction": 1,
+        "base": 0,
+        "reverse_events": true,
+        "reverse_triplet_bits": false,
+        "byte_phase": 4,
+        "known_bytes": 213,
+        "ascii_count": 111,
+        "letter_space_count": 71,
+        "ratio": 0.5211267605633803,
+        "preview": "\u00b7f\u00b7X)\"P\u00b7\u00b7\u00b7z\u00b7\u00b7,\u00b7R@\u00b76G\u00b7\u00b7X\u00b7K\u00b7\u00b7\u00b7e\u00b7\u00b7\u00b7\u00b7Q(\u00b7\u00b7:\u00b7Q\u00b7\u00b7a/\"\u00b7\u00b7\u00b7\u00b7(\u00b7\u00b7X\u00b72\u00b7`\u00b7* C\u00b7hDZ\u00b7]6c\u00b7d\u00b7uY\u00b7\u00b7++6M\u00b7\u00b7:\u00b7\u00b7YM#aT\u00b7h\u00b7Na\u00b7q\u00b7H\u00b70\u00b7\u00b7OI\u00b7i+J)\u00b7jx\u00b7\u00b78\u00b7\u00b7O4T\u00b7\u00b7\u00b7O\u00b7\u00b7jb\u00b7+8\u00b7\u00b7\u00b7\u00b7\u00b7=Z\u00b7$\u00b7E\u00b7sCW\u00b7\u00b7\u00b7\u00b7)\u00b7\u00b7\u00b7\u00b7Yi\u00b7\u00b7\u00b7\u00b7H\u00b7mv\u00b7E\u00b7\u00b72h&H\u00b7):PYJ\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7)\u00b7q\u00b7\u00b7P82AZ\u00b7\u00b7j\u00b7\u00b72\u00b7X\u00b7leCVpM\"\u00b7\u00b7"
+      },
+      {
+        "source": "morseColor",
+        "origin": 5,
+        "direction": 1,
+        "base": 0,
+        "reverse_events": false,
+        "reverse_triplet_bits": true,
+        "byte_phase": 4,
+        "known_bytes": 213,
+        "ascii_count": 111,
+        "letter_space_count": 62,
+        "ratio": 0.5211267605633803,
+        "preview": "\u00b7\u00b7\u00b7\u00b7t#\\8[.h8p\u00b78b\u00b76l\u00b7\u00b7\u00b7p\u00b7K\u00b7T\u00b7c\u00b7SV\u00b7n\u00b7\u00b7,p\u00b7 *m\u00b7d\u00b7E\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7`\u00b7Q\u00b7\u00b7\"\u00b7\u00b7\u00b7R@\u00b7\u00b7!!\u00b7\u00b7\\T\u00b7\u00b7\u00b7IE\u00b7\u00b7k\u00b7`\u00b7\u00b7\u00b7`\u00b7\u00b7\u00b7\u00b7\u00b7T\u00b7\u00b7.\u00b7ET\u00b7P(\u00b7\u00b7*\u00b7Q \u00b7\u00b7\"Z\u00b7TC\u00b70%me\u00b7@\u00b7\u00b7*\"\u00b7C\u00b7[],\u00b7Dh\u00b7\u00b7\u00b7\u00b7\u00b7`ql\u00b74J\u00b7\u00b7\u00b7\u00b7((l\u00b7k\u00b7L9\u00b7\u00b7;\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7 \u00b7\u00b7f\u00b7\u00b7P\u00b7DF\u00b7\u00b7hM\u00b7\u00b7\u00b7$+F`\u00b7\u00b7\u00b7\u00b7@B,\u00b7QD\u00b7\u00b7\u00b7\u00b7P\u00b7\u00b7\u00b7j\u00b7`\u00b7p\u00b7 hPBs"
+      },
+      {
+        "source": "sum_mod7",
+        "origin": 2,
+        "direction": 1,
+        "base": 0,
+        "reverse_events": true,
+        "reverse_triplet_bits": false,
+        "byte_phase": 1,
+        "known_bytes": 214,
+        "ascii_count": 111,
+        "letter_space_count": 61,
+        "ratio": 0.5186915887850467,
+        "preview": "ph\u00b7\u00b7\u00b7\u00b7l \"Y\u00b78\u00b7\u00b75\u00b7\u00b7T-t\u00b7c8+3\u00b7%\u00b7\u00b7\u00b7\u00b7B\u00b7\u00b7k0QFea\u00b7\u00b7c/(\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7j\u00b7m0\u00b7\u00b76\u00b7\u00b7@:\u00b73\u00b7M\u00b7q0\u00b7V\u00b7\u00b7\u00b7\u00b7\u00b7/\u00b7[uR\u00b7&!E\u00b7E$Ij\u00b7J0\u00b7\u00b7\u00b7u\u00b7\u00b7+\u00b7\u00b7a6\u00b7\u00b7Y\u00b7\u00b7\u00b7V\u00b7Y\u00b7b\u00b7=PH\u00b76\u00b7)\u00b7\u00b7\u00b73d-\u00b7\u00b7\u00b7\u00b7r\u00b7T\u00b7\u00b7\u00b7 [b\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7(\u00b7\u00b7\u00b7V0\u00b7\u00b7\u00b7\u00b7Ux\u00b7\u00b7Rl\u00b7\u00b76\u00b7\u00b7\u00b7\u00b7R50q;-OH\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7HhMe\u00b7\u00b70g\u00b7)Tc\u00b7\u00b7\u00b7\u00b7\u00b7\\i!.\u00b7A\u00b7jd\u00b7q"
+      },
+      {
+        "source": "morseColor",
+        "origin": 4,
+        "direction": -1,
+        "base": 0,
+        "reverse_events": false,
+        "reverse_triplet_bits": false,
+        "byte_phase": 1,
+        "known_bytes": 214,
+        "ascii_count": 111,
+        "letter_space_count": 60,
+        "ratio": 0.5186915887850467,
+        "preview": "[\u00b74H.!c7)\u00b7\u00b7&nP\u00b7i\u00b7\u00b7\u00b7)\u00b7\u00b7L\u00b7-j(\u00b7Me(bB\u00b7\u00b7\u00b7\u00b7,\u00b7\u00b7T\u00b7\u00b7N\u00b7\"\u00b7C\u00b7\u00b7Y2m\\(\u00b7\u00b7\u00b7\u00b7*\u00b7`\u00b7\u00b7E\u00b7\u00b7\u00b7Ac\"[B(\u00b7b\u00b7X$q\u00b7\u00b7\u00b7<!X\u00b71\u00b7\u00b7\u00b71@T\u00b7\u00b7 1\u00b7\u00b7Y\u00b7\u00b7\u00b7\u00b7\u00b7EZI\u00b7M\u00b7!e\u00b7V\u00b7\u00b7\u00b7\"\u00b7\u00b7!\u00b7\u00b7\u00b7K\u00b7i\u00b7:\u00b7,PD\u00b72jaL\u00b7\u00b76#\u00b7\u00b7E5T l9\u00b71\u00b7\u00b7qY\u00b7\u00b7\u00b7<\u00b7:\u00b7QH\u00b7i\u00b7\u00b7`K\"*\u00b7\u00b7\u00b7A\u00b7\u00b7H\u00b7\u00b7b\u00b7\u00b7\u00b7\u00b7A\u00b7#T$\u00b7\u00b728S$\u00b7\u00b7H\u00b7l\u00b7\u00b7\u00b7\u00b7\u00b7IL(\u00b7\u00b7"
+      }
+    ],
+    "criterion": "Whole-output ASCII/letters, not isolated snippets. This does not test arbitrary color permutations, compression, or encryption."
+  }
+}

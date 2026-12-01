@@ -1,0 +1,374 @@
+ARCUS GRID – VOLLAUSWERTUNG ALLER 96 VIDEOS
+Stand: 30. November 2026. Untersuchung für Tobi / Kai mit drei Teilagenten.
+
+ERGEBNIS
+Alle sechs langen Bildschirmaufnahmen sind ausgewertet. Sie enthalten sämtliche
+Videos 000001 bis 000096. Alle 576 sichtbaren Feld-/Farbtripel stimmen mit der
+Community-Tabelle überein. Aus dem Ton sind 1722 von 1728 Zeichen identifizierbar,
+entsprechend 570 vollständigen Dreiergruppen und sechs zusätzlichen sicheren
+Koordinatenpaaren. Einige identifizierte Zeichen sind Fragmente oder besitzen
+ausdrücklich dokumentierte Abschluss-/Timingqualifikationen.
+
+Sechs Schlussfarben sind nicht eindeutig unabhängig bestätigt: Videos 2, 27,
+54, 71, 72 und 93. Das sind keine sechs bewiesenen Transkriptfehler. Alle
+akzeptierten bekannten Zeichen stimmen mit der Tabelle überein. Die Rohquelle
+bleibt unverändert; eine separate Beobachtungstabelle führt die Unsicherheiten.
+
+Die Differenz- und XOR-Werte sind jetzt für alle 576 Beobachtungsstellen
+tabelliert; sechs unsichere Tonwerte bleiben in den primären Schlüsselspalten
+leer. Eine feste gemeinsame Differenz oder XOR-Konstante passt nicht. Auch
+einfache periodische Schlüssel und die hier genau beschriebenen skalaren
+Folgeregeln scheitern. Die berechneten Schlüsselwerte beschreiben die Daten,
+liefern aber noch keine unabhängig hergeleitete Verschlüsselungsregel.
+
+Ein besonders starker neuer Originalbeleg betrifft die vorgeschlagene
+Umordnung: In Video 64 kommt Morse A1R zweimal vor, aber alle sechs Bildtripel
+sind verschieden. Jede Umordnung innerhalb dieses Videos erhält diese doppelte
+Eingabe. Eine feste Übersetzung ist deshalb auch nach beliebigem Umsortieren
+unmöglich, selbst wenn jedes Video eine eigene feste Übersetzungstabelle hätte.
+
+Es gibt weiterhin keinen verifizierten Klartext, kein bestätigtes Passwort
+und keinen belegten Zusammenhang der heutigen Handle-Ziffern 7117 mit dem
+ursprünglichen Rätsel. Zustandsabhängige Verfahren und die gemeinsame
+Auswertung zweier Eingangskanäle bleiben als allgemeine Familien offen.
+
+1. DATENBASIS UND VOLLSTÄNDIGKEIT
+Die neuen Dateien tragen jeweils den Namensrahmen
+ScreenRecording_11-30-2026 HH-MM-SS_1.mp4:
+
+Dateizeit       Vollständige Videos      Aufnahmedauer
+22-18-37        1–15                     170,367 s
+22-23-33        16–30                    170,400 s
+22-32-14        31–45                    162,000 s
+22-37-26        46–60                    162,067 s
+22-41-43        61–75                    156,567 s
+22-45-47        76–96                    218,100 s
+Gesamt: ungefähr 1039,5 s = 17 Minuten 19,5 Sekunden.
+
+Datei 22-37-26 enthält zusätzlich einen kurzen vorzeitigen Aufruf von Video 59
+zwischen den vollständigen Videos 57 und 58. Der Ton umfasst dort nur F und
+den Anfang der folgenden Ziffer; danach werden 58, 59 und 60 vollständig
+abgespielt. Dieser Zusatz ist kein 97. verschiedener Rätselclip.
+
+Jede Videonummer wurde aus dem sichtbaren Titel zugeordnet; die Reihenfolge
+wurde nicht lediglich unterstellt. Alle 96 Titel sind auf sechs Evidenzbögen
+mit Titel- und Rasterausschnitten kontrolliert. Die Titel haben tatsächlich
+sechs Dezimalziffern mit führenden Nullen. Quellen-Hashes und Zeitfenster stehen
+in recording_all_validation.json und den unabhängigen Medienausgaben.
+
+Die ursprüngliche CSV-SHA256 bleibt:
+2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113
+
+2. UNABHÄNGIGKEIT UND PRÜFGRENZEN
+Bild- und Tonalgorithmen lesen keine erwarteten Transkriptzeichen ein. Die
+signalbasierten Ergebnisse wurden vor dem anschließenden Sollvergleich
+gespeichert. Die Bildprüfung nutzt Tonfenster nur zur zeitlichen Zuordnung.
+
+Eine vollständige menschliche Verblindung wird nicht behauptet: Frühere
+Beispiele waren aus dem Gespräch bekannt, und der Sollbefund für Video 28
+wurde vor Abschluss an die Medienprüfer weitergegeben. Die Algorithmen
+verwenden diese Sollwerte nicht. Auffällige Tonstellen wurden anhand ihrer
+Signalformen überprüft; eine solche gezielte Nachprüfung ist ausdrücklich
+von der ersten rein signalgesteuerten Auslesung getrennt dokumentiert.
+
+Erste Rechteckmodelle bevorzugten bei vier stark geglätteten B-Zeichen ein G
+und bei einer zeitlich gestörten Ziffer 2 eine 3. Ein zusätzlicher geglätteter
+Impulsvergleich wurde nach einem signalbasierten Kriterium auf alle 22
+auffälligen Nichtschlusszeichen angewendet. Er stützt die vier B-Zeichen
+auch im uneingeschränkten Alphabet. Die Ziffer 2 in Video 95 bleibt mit einer
+Timingqualifikation markiert. Diese Stellen sind keine einfach durch den
+erwarteten Tabellenwert ersetzten Ergebnisse.
+
+3. BILDFOLGE: ALLE 576 TRIPEL BESTÄTIGT
+Alle Bildwerte stimmen. Je Position wurden mehrere mittlere Bildproben
+ausgewertet; neun zusätzliche Kombinationen von Abtastfläche und Schwelle
+bestätigen die Klassifikationen. Indigo und Violett überlappen in den
+gemessenen Rot/Blau-Verhältnissen nicht: Indigo ungefähr 0,550–0,576,
+Violett ungefähr 0,672–0,695.
+
+Video 3 zeigt: B6I E5V F1O F5G C5B D1R.
+Damit sind die zuvor nur aus dem Transkript untersuchten Nachbarschaften
+I→V und G→B auch in einem Originalclip bestätigt. Die statistischen
+Farbpaarbefunde aus Runde 3 bleiben Befunde der unverändert bestätigten
+Bildfolge; sie beweisen noch keine bestimmte Bit- oder Bewegungsregel.
+
+Die sichtbaren Farben bilden sieben wiederkehrende Gruppen. Nach Rundung
+der normalisierten Median-RGB-Werte auf sechs Dezimalstellen liegen 531 von
+576 Phasen exakt auf den sieben häufigsten Vektoren. Die kleinen übrigen
+Aufnahmevarianten belegen keine zusätzlichen absichtlichen Farbstufen.
+
+4. MORSE: IDENTIFIZIERBAR, QUALIFIZIERT ODER OFFEN
+Die 1728 Zeichenregionen werden wie folgt geführt:
+  1709 gewöhnlich identifizierte Zeichen;
+     6 identifizierbare Schlussfragmente;
+     6 vollständige Formen mit expliziter Abschlussannahme;
+     1 identifizierte Ziffer mit Timingqualifikation;
+     6 unaufgelöste Schlussfragmente.
+
+Auf Ebene der Dreiergruppen ergeben sich 557 Gruppen ohne zusätzliche
+Zeichenqualifikation, sechs mit eindeutig identifizierbarem Fragment, sechs
+mit Abschlussannahme und eine mit Timingqualifikation. Insgesamt sind damit
+570 Gruppen identifizierbar. Für strenge neue Widerspruchstests werden die
+563 Gruppen ohne die letzten beiden Zusatzannahmen separat bereitgestellt.
+
+Die sechs offenen Schlussgruppen:
+Video   Aufnahme     Transkript   Grenze
+2       C3?          C3G          verkürzter dritter Ton; G/O offen
+27      B6?          B6?          nur punktlanger Anfangston
+54      E1?          E1B          unvollständiges Ende; B bevorzugt, nicht sicher
+71      F4?          F4G          abruptes, schwellenempfindliches Ende; G/O offen
+72      D1?          D1I          zwei punktartige Töne; längerer Rest nicht ausgeschlossen
+93      A1?          A1G          verzerrter kurzer Schluss; G/O offen
+
+Bei Video 27 lässt sich sogar ein gekappter erster Strich nicht ausschließen.
+Die anderen angegebenen Kandidaten sind erklärende Grenzen der erhaltenen
+Formen, keine Ergänzungen der Rohquelle. Fünf zuvor eingetragene Farben sind
+somit nicht zweifelsfrei unabhängig bestätigt; keine davon ist als falsch
+nachgewiesen. Die Tabelle Arcus_Originalabgleich_alle_96_Videos.csv hält
+Quelle und gemessene Lesung nebeneinander fest.
+
+5. TEMPO, PAUSEN UND TRÄGERFREQUENZ
+Die Punkteinheiten liegen ungefähr zwischen 21,92 und 24,01 Millisekunden.
+Die bekannten Werte für Video 20 und 27 werden reproduziert: ungefähr
+22,85 bzw. 22,35 ms. Ein universelles Tempo von 24 ms ist widerlegt.
+
+Eine bedingte Gegenüberstellung mit den 95 vollständig transkribierten
+Nachrichten zeigt einen klaren Zusammenhang:
+  Alle 59 Texte bis 247 Morse-Einheiten liegen nahe 24 ms pro Einheit.
+  Alle 36 Texte ab 249 Einheiten besitzen kürzere Einheiten.
+  250 × 24 ms entsprechen sechs Sekunden.
+
+Das spricht für einen Effekt der Nachrichtenlänge bzw. einer Begrenzung
+durch die Cliplänge. Ein genaues Erzeugungs- oder Anpassungsverfahren ist
+damit nicht nachgewiesen. Gleich lange transkribierte Nachrichten haben
+verschiedene Tempi. Die unsicheren Endfarben werden daher nicht aus der
+gemessenen Geschwindigkeit oder der Sechs-Sekunden-Zahl zurückgerechnet.
+
+Alle 1632 Zeichen-/Gruppenlücken wurden geprüft. Gewöhnliche Pausen passen
+zu 3 bzw. 7 Einheiten; die verwendeten RMS-Grenzen verkürzen die gemessene
+Stille etwas. In Video 69 liegt zwischen dem fünften und sechsten Tripel
+eine zusätzliche Pause von ungefähr vier Einheiten. Sie erklärt die etwa
+96 ms größere Tonspanne trotz passender Zeichenfolge. Video 56 hat eine
+lokal kürzere Pause, Video 95 eine verzerrte Zeichenzeit. Die Ursache ist
+jeweils offen; daraus wird keine zusätzliche Nachricht behauptet.
+
+Die vollständigen 44,1-kHz-Tonspuren aller 96 Blöcke besitzen einen dominanten
+Träger um 1 kHz. Mindestens 99,897 Prozent der jeweils Hann-gewichteten
+Signalenergie liegt zwischen 900 und 1100 Hz. Diese Prüfung liefert keine
+sieben getrennten Tonfrequenzen als direktes Gegenstück zu sieben Farben.
+Sie schließt nicht jede beliebige schwache Nebenmodulation aus.
+
+6. KONKRETE DIFFERENZ- UND XOR-FORMELN
+Damit Zahlenvergleiche eindeutig sind, wird folgende Konvention festgelegt:
+  Spalte A,B,C,D,E,F → c = 0,1,2,3,4,5
+  Zeile 1,2,3,4,5,6 → r = 1,2,3,4,5,6
+  Farbe R,O,Y,G,B,I,V → f = 0,1,2,3,4,5,6
+
+  z(c,r,f) = 7 × [6 × (r−1) + c] + f
+
+Damit erhalten die 252 möglichen Tripel eindeutige Zahlen 0 bis 251.
+Diese Codierung ist eine offengelegte Analysekonvention, kein bewiesener
+Teil des vom Urheber verwendeten Verfahrens.
+
+Für Morsezahl M und Bildzahl V lassen sich nun berechnen:
+  D = V − M
+  D252 = (V − M) modulo 252
+  D256 = (V − M) modulo 256
+  K = M XOR V, auf acht Bit
+
+Folglich gelten für jedes beobachtete Paar die Identitäten:
+  V = (M + D252) modulo 252
+  V = M XOR K
+
+Beispiele:
+Video/Pos  Morse/M     Bild/V     D      D252    XOR
+1/3        E3O/113     F2B/81     −32    220      32
+20/3       E3O/113     B5B/179     66     66     194
+64/1       A1R/0       A3B/88      88     88      88
+64/4       A1R/0       C5G/185    185    185     185
+
+Der gleiche Morsewert an derselben Position in Video 1/20 braucht verschiedene
+Schlüssel. Innerhalb von Video 64 braucht der gleiche Morsewert ebenfalls
+verschiedene Schlüssel. Eine gemeinsame Konstante, eine Konstante je Position
+oder eine Konstante je Video genügt jeweils nicht.
+
+Die Datei Arcus_Differenz_XOR_576_Paare.csv enthält alle Stellen, zusätzlich
+die Komponenten-Differenzen modulo 6/6/7 und separat die unveränderten
+Transkriptwerte. Primär werden die 570 akzeptierten Originaltripel verwendet;
+bei sechs unklaren Schlussfarben bleiben die entsprechenden Zahlenfelder leer.
+Die Qualifikationen der Audioauswertung bleiben in der Datei erhalten.
+
+Für die vier Schlüsseldefinitionen wurden sämtliche Perioden von 1 bis 288
+geprüft, sowohl an den Original-Lesungen als auch separat am Rohtranskript.
+Keine Periode passt. Jede ausgeschlossene Periode besitzt einen dokumentierten
+Widerspruch aus gewöhnlich identifizierten Originaltripeln, ohne eine der
+zusätzlichen Schluss- oder Timingannahmen zu benötigen.
+
+Ein pro Paar berechneter Schlüssel existiert zwangsläufig für beliebige
+Zahlenpaare. Erst eine unabhängig festgelegte Regel, die diese Schlüssel
+vorhersagt, wäre ein erklärender Mechanismus. Die Tabelle allein ist deshalb
+weder entschlüsselter Text noch ein Beweis, dass XOR beabsichtigt war.
+
+7. DIE DREI VORGESCHLAGENEN MODELLFAMILIEN
+A. Wechselnder Zustand, Rotor oder Schlüsselstrom
+Diese Familie bleibt grundsätzlich möglich. Die Nummer als Startzustand,
+die sechs Positionen als Takt und 7117 als Grundschlüssel definieren jedoch
+noch keinen bestimmten Algorithmus.
+
+Zusätzlich wurden einfache Schlüssel-Folgeregeln geprüft: K[p+1] = a×K[p]+b
+modulo 252 für D252 bzw. modulo 256 für XOR. Anfangswerte dürfen für jedes
+Video beliebig sein. Sowohl globale Parameter als auch fünf eigene feste
+Parameterpaare für die fünf Übergangspositionen scheitern. Ebenso passt
+keine feste Bitrotation plus XOR-Konstante als Folgeregel. Das schließt keine
+Chiffre mit größerem verborgenem Zustand aus.
+
+B. Reine Umordnung oder Zeitverschiebung
+Für beliebige Umordnung innerhalb eines Videos gibt es einen direkten Beleg:
+  Video 64 Morse: A1R B2G C5V A1R A6Y F1G
+  Video 64 Bild:  A3B F4R E3G C5G D1B A6V
+Morse A1R steht zweimal da; alle sechs Bilder unterscheiden sich. Umordnen
+ändert diese Häufigkeiten nicht. Eine feste Funktion kann deshalb auch nach
+beliebiger Umordnung nicht alle Paare erklären. Die Aussage erlaubt sogar
+eine eigene feste Funktion für jedes Video. Eine zusätzliche Veränderung
+der Symbole oder ein Zustand während der Umordnung wäre ein anderes Modell.
+
+In umgekehrter Richtung liefert Video 48 den entsprechenden Widerspruch:
+Das Bild C5B kommt zweimal vor, die sechs Morsegruppen sind alle verschieden.
+
+Auch eine beliebige globale Umordnung mit einer einzigen festen bijektiven
+Ersetzung scheitert: Das sichtbare C5B erscheint neunmal, während kein
+Morsetripel häufiger als achtmal vorkommen kann – selbst bei beliebiger
+Ergänzung aller sechs offenen Schlussfarben. Nicht-injektive oder zusätzliche
+zustandsabhängige Operationen sind durch diesen globalen Beleg nicht erfasst.
+
+C. Bild und Ton als zwei Eingaben für einen dritten Wert
+Diese Familie bleibt möglich. Differenz und XOR sind konkrete Beispiele.
+Verschiedene Bildwerte bei gleichem Morsewert sind dabei erwartbar und kein
+Widerspruch. Bisher fehlt eine überprüfbare weitere Interpretation der
+resultierenden Werte. Die früheren breiten festen Byte-/Farbkodierungstests
+lieferten keinen durchgehend lesbaren Text und wurden nicht unnötig wiederholt.
+
+Die drei Familien sind hilfreiche Suchrichtungen, keine logisch erschöpfende
+Liste sämtlicher Erklärungen. Zufallsanteile, Mischmodelle oder eine andere
+beabsichtigte Aufgabe sind damit nicht ausgeschlossen.
+
+8. SECHSSTELLIGE TITEL UND NUMMERNSCHLÜSSEL
+Alle Titel lauten tatsächlich 000001 bis 000096. Die ersten vier Ziffern
+sind dabei konstant null. Eine feste Breite erhält die Zahlenreihenfolge
+auch bei alphabetischer Sortierung; das ist eine mögliche praktische
+Verwendung, kein Nachweis der Absicht des Erstellers.
+
+Die Idee einer Titelziffer je Ereignisposition wurde großzügig geprüft:
+sechs zyklische Ausrichtungen, beide Leserichtungen, beide Kanalrichtungen
+und beliebige feste Tabellen je Position/Ziffer. Alle 24 Modelle widersprechen
+den Daten. Außerdem passen 2520 genau definierte nummerabhängige Raster- und
+Farbverschiebungen nicht. Die Modellgrenzen und die getrennte spätere Prüfung
+stehen in arcus_number4_notes.txt; diese Auswertungen beruhen auf dem klar
+gekennzeichneten Rohtranskript, mit separat hochgestuften Originalbelegen.
+
+9. 7117, HEXFARBEN UND EIN REGENBOGEN MIT 96 SCHRITTEN
+Der beobachtete heutige Handle lautet @arcusgrid7117. Für 007117 werden zwei
+Nullen ergänzt. Die Rechnung ist korrekt:
+  #007117 = RGB(0,113,23), ein dunkles Grün.
+Das macht die Interpretation möglich, aber nicht belegt.
+
+YouTube führte Handles am 10. Oktober 2022 ein. Damit ist der heutige Handle
+nicht automatisch ein Originalhinweis von 2014. Es ist nicht nachgewiesen,
+ob die Ziffern zuvor anderweitig verwendet wurden oder wie dieser bestimmte
+Handle zustande kam. Ein zufällig vergebener Suffix wird nicht behauptet.
+
+Die Titel 000001 bis 000096 als wörtliche Hexfarben hätten stets Rot=0 und
+Grün=0. Nur der Blaukanal ändert sich: #000010 entspricht Blauwert 16,
+#000096 Blauwert 150. Die direkten Titel-Hexfarben bilden somit keinen
+Regenbogen und entsprechen schon nicht dem gelben Anfangsbild von Video 1.
+
+Jedes Video enthält drei bis sechs Farbkategorien; es besitzt nicht eine
+einzige gleichbleibende Farbe. Über die 96 Videos wechselt die Farbe an jeder
+festen Ereignisposition 76–85 Mal. Ein einmaliger monotoner Verlauf durch
+sieben Farbbänder kann das nicht erklären. Verschlüsselte, umgeordnete oder
+mehrfach umlaufende Zuordnungen bleiben andere, noch offene Annahmen.
+
+10. ASCII UND DIE CODEBUCH-ALTERNATIVE
+Die übliche druckbare ASCII-Spanne 32–126 enthält 95 Zeichen einschließlich
+Leerzeichen. Der Wert 127 ist DEL und nicht druckbar. Der Bereich 32–127
+enthält 96 Werte, aber nicht 96 druckbare Zeichen.
+
+Die unbewiesene Regel Code = Videonummer+31 würde Video 1 mit Leerzeichen,
+Video 95 mit ~ und Video 96 mit DEL beschriften. Das ist zunächst eine
+vorgegebene Beschriftung der Nummern; sie entschlüsselt keine Bild-/Tonfolge.
+
+Alle 96 Bild-Sechserfolgen sind verschieden, ebenso alle 96 Morse-Sechserfolgen.
+Schon die sechs Koordinaten pro Video reichen für diese Eindeutigkeit aus;
+die offenen Schlussfarben ändern daran nichts. Bei einer beliebigen festen
+bijektiven Zuordnung dieser Codewörter zu Zeichen gibt es daher keine
+Wiederholungen, aus denen sich die Zeichenbelegung ableiten ließe.
+
+Die Videos könnten trotzdem 96 Alphabet- oder Codebucheinträge darstellen.
+Dann wäre das Fehlen von Wiederholungen erwartbar. Die Zuordnung zu ASCII
+n+31 wäre eine zunächst unbelegte Annahme über bekannten Klartext, die eine
+weitere konkrete Regel vorhersagen müsste. Die passende Anzahl allein reicht
+nicht für die Schlussfolgerung, dass jedes Video wahrscheinlich ein Zeichen ist.
+
+11. KONKRETE ZERLEGUNGEN VON 7117
+Genau fünf Zerlegungen bestehen nur aus vorhandenen Videonummern 1–96:
+  71 | 17
+   7 | 1 | 17
+   7 | 11 | 7
+  71 | 1 | 7
+   7 | 1 | 1 | 7
+Die sechs Bild- und Morsegruppen der benötigten Videos sind vollständig im
+Zusatz arcus_number4_7117_notes.txt und seiner JSON aufgeführt. Die letzte
+Morsefarbe von Video 71 ist dort als Transkriptwert, nicht als eindeutig
+bestätigter Originalwert zu verstehen.
+
+Nur unter der zusätzlichen ASCII(n+31)-Vorgabe ergeben sich daraus f0,
+"& 0", "&*&", "f &" und "&  &". Die letzte Ausgabe besitzt zwei Leerzeichen.
+Diese Zeichen wurden nicht aus den Videos gewonnen und sind kein Klartextfund.
+
+Eine unmittelbare Zeilen-/Spaltenlesung 7/1 oder 1/7 liegt außerhalb des
+6×6-Rasters. Unter ROYGBIV=1..7 ergibt 7117 die Farbfolge VRRV. Sie tritt im
+unveränderten Transkript beider Kanäle weder innerhalb noch über Videogrenzen
+direkt auf. Wegen zusätzlicher unklarer Tonenden bleibt der Morseteil dieser
+Suche ausdrücklich ein Transkriptbefund.
+
+Video 7117 gehört nicht zum vorliegenden 96er-Datensatz. Ohne Zielseite,
+Passwortabfrage oder Prüfwert lässt sich 7117 auch nicht als Endpasswort
+bestätigen. Es wurde kein Passwort an einem fremden Dienst ausprobiert.
+
+12. DATEIEN, QUELLEN UND WIEDERHOLUNG
+Arcus_Originalabgleich_alle_96_Videos.csv: alle 576 Beobachtungsstellen.
+Arcus_Differenz_XOR_576_Paare.csv: Differenzen, XOR und Quellenstatus.
+recording_all_validation.json: zusammengeführte Beobachtungen und Prüfgrenzen.
+recording_all_verified_observations.json: 563 strenge Paare für Widerspruchstests.
+recording_all_visual_*: getrennte Bildauslesung, Titel und sechs Evidenzbögen.
+recording_all_audio_*: getrennte Tonanalyse, Kandidaten, Zeiten und Prüfplots.
+arcus_timing4_*: vollständige Tempo-/Pausenprüfung.
+arcus_structure4_*: Umordnung und begrenzte Zustandsmodelle.
+arcus_delta4_*: konkrete Zahlencodierung und Schlüsselstruktur.
+arcus_number4_*: Nummernformat, ASCII und 7117-Varianten.
+arcus_hex4_*: direkte Hex-/Regenbogenmodelle.
+arcus_sources4.json: genaue Primärquellen und Grenzen ihrer Aussagen.
+
+Externe Primärquellen:
+https://www.rfc-editor.org/rfc/rfc20
+https://www.youtube.com/channel/UCuLI-e6_R5Zg7xc3wpoe03w
+https://blog.youtube/news-and-events/introducing-handles-a-new-way-to-identify-your-youtube-channel/
+https://support.google.com/youtube/thread/183284252/
+
+Die Originalaufnahmen bleiben separat als Tobi-Uploads erhalten. Das Archiv
+enthält Daten, Codes und gezielte Raster-/Titel- sowie Signalbelege. Vollständige
+private Handyoberflächen und große Ton-/Frame-Zwischenprodukte sind nicht
+Bestandteil der Auswertung. Für die Medienwiederholung werden die sechs MP4s
+unter ihren Originalnamen im Unterordner upload/ benötigt. Die jeweiligen
+Mediennotizen dokumentieren die Aufrufe; benötigt werden ffmpeg, Python,
+NumPy, SciPy, Matplotlib, Pillow und für die Titelprüfung Tesseract.
+
+recording_all_audio_blocks_independent.json bleibt als ursprünglicher Input
+der Bild-/Titelzuordnung erhalten. Es ist eine erste Segmentierungsdiagnostik,
+keine finale Zeichenklassifikation. Der dortige vorläufige 17-Regionen-Fall in
+Video 80 wurde durch robustere Schwellen als Verschmelzung zweier Regionen
+aufgeklärt; die finale Prüfung enthält auch dort 18 Zeichenregionen.
+
+Es gibt keinen Beleg, dass eine beliebig komplexe Anpassung an alle bekannten
+Daten die beabsichtigte Lösung wäre. Ein Fortschritt zur Entschlüsselung muss
+eine konkrete, nachvollziehbare Regel und eine unabhängige Bestätigung liefern.

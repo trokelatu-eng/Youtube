@@ -1,0 +1,106 @@
+ARCUS GRID – BINÄRE NUTZDATEN AUS FARBPAAREN
+30. November 2026. Forschung für Tobi / Kai.
+
+AUSGANGSPUNKT
+Der separate Strukturtest findet eine auffällige Nachbarschaft der Paare
+O/Y, G/B und I/V mit R als ungepaartem Symbol. Bei der natürlichen Nummerierung
+ROYGBIV = 1..7 unterscheiden sich die Farben jedes dieser Paare nur im
+niedrigsten Bit. Diese Beobachtung motiviert die folgenden Decoder. Sie
+beweist noch nicht, dass die Paare tatsächlich drei Kommunikationskanäle sind.
+
+DATEN UND UNBEKANNTE FARBE
+Alle 576 sichtbaren Farben wurden verwendet. Im Morsestream ist bei Video 27,
+Position 6 die Farbe in B6? unbekannt. Die vollständigen Morsefolgen wurden
+jeweils mit allen sieben Ergänzungen untersucht. Das unbekannte Ereignis wurde
+nirgends stillschweigend entfernt. Wenn eine Ergänzung R lautet, fällt es nur
+aus genau jenen hypothetischen Nutzdatenfolgen heraus, die ausdrücklich R
+als nicht zum Datenalphabet gehörend definieren. Bei einer anderen Ergänzung
+bleibt es im entsprechenden Paar-/Datenkanal enthalten.
+
+GEPRÜFTE FAMILIEN
+1. Einzelne Paarspuren O/Y, G/B und I/V: Nur die Farben dieses Paars werden
+   in ursprünglicher Reihenfolge ausgelesen und als 0/1 interpretiert; beide
+   Polaritäten werden berücksichtigt. Alle anderen Farben werden für diese
+   konkret definierte Kanalhypothese ausgelassen.
+2. Gemeinsame Nutzdatenfolge ohne R: Jedes Zeichen aus einem der drei Paare
+   trägt ein Bit bei. Für jedes Paar kann die 0/1-Zuordnung unabhängig
+   vertauscht werden: acht Möglichkeiten.
+3. Rohe Bit-Ebenen der Nummerierung ROYGBIV = 1..7: Niedrigstes, mittleres
+   und höchstes Bit werden jeweils getrennt, einschließlich R, gelesen.
+4. Vier Gruppen R | OY | GB | IV: Jede Gruppe liefert zwei Bits. Alle 24
+   bijektiven Zuordnungen zu 00, 01, 10 und 11 wurden getestet. Die natürliche
+   Lesart der oberen beiden Bits von 1..7 ist darin enthalten. Alle 576
+   Ereignisse bleiben erhalten, ergeben also jeweils 1152 Bits = 144 Bytes
+   bei Ausrichtung ohne Randverlust.
+
+Für jede Variante: 7- und 8-Bit-Zeichen, alle möglichen Zeichenphasen, beide
+Leserichtungen und beide Bitrichtungen innerhalb eines Zeichens. Insgesamt
+21120 Parameterkombinationen; darunter sind äquivalente Darstellungen und die
+sieben unsicheren Morseergänzungen, also keine 21120 unabhängigen Hypothesen.
+Es wurden keine einzelnen englischen Wörter oder passenden Teilstücke gesucht.
+Bewertet wurden ganze Ausgaben: ASCII-Druckbarkeit, Buchstaben/Leerzeichen und
+eine feste Kombination dieser beiden Anteile. Die führenden vollständigen
+Ausgaben wurden zusätzlich gelesen und sind im JSON mit Hexdarstellung abgelegt.
+
+ERGEBNIS
+Kein bestätigter Klartext und kein Decoder, der eine zusammenhängende Nachricht
+liefert. Die besten 8-Bit-Druckbarkeiten über alle Varianten sind:
+
+  Vier Gruppen als 2-Bit-Code:          77/143 = 53,85 Prozent
+  Gemeinsame Paar-Nutzdaten ohne R:     36/61  = 59,02 Prozent
+  Rohe einzelne Bit-Ebene:              39/71  = 54,93 Prozent
+  Einzelne, sehr kurze Paarspur:         9/13  = 69,23 Prozent
+
+ASCII-Druckbarkeit zählt hier die Zeichen 32..126 sowie Tabulator, Zeilen-
+vorschub und Wagenrücklauf. Bei 7-Bit-Zeichen ist eine hohe Druckbarkeit schon
+aus rein arithmetischen Gründen leichter zu erreichen. Die Maxima dort:
+
+  Vier Gruppen:                       91,41 Prozent
+  Gemeinsame Paar-Nutzdaten ohne R:     92,54 Prozent
+  Rohe einzelne Bit-Ebene:              91,36 Prozent
+
+Keine dieser längeren Ausgaben ist vollständig druckbar. Der größte
+Buchstaben-/Leerzeichenanteil beträgt bei der gemeinsamen Nutzdatenfolge
+62,86 Prozent, bei den anderen langen Familien weniger.
+
+Zwei kurze 7-Bit-Ausgaben sind vollständig druckbar. Sie sind dieselbe
+21-Zeichen-Folge aus dem sichtbaren I/V-Kanal, einmal vorwärts und einmal
+rückwärts gelesen. Die vorwärts gelesene Form lautet, mit ausgeschriebenem
+Zeilenumbruch-Escape:
+
+  rjErlHi7Y[j*&\n)7&zj`d
+
+Die Folge enthält zwölf Buchstaben, keine Leerzeichen und mehrere Sonder-
+zeichen. Sie ist kein erkennbarer Satz oder nachvollziehbarer Lösungshinweis.
+Es gibt keinen Zieltest, der sie als Passwort oder Schlüssel bestätigt.
+Sie wird deshalb nicht als Fund gewertet. Dass eine beliebige binäre oder
+verschlüsselte Nutzlast solche Zeichen ergeben kann, wird nicht ausgeschlossen.
+
+R ALS TRENNZEICHEN
+Die sichtbare Folge enthält 80-mal R. Dazwischen liegen 79 vollständige innere
+Nicht-R-Segmente. Ihre Längen reichen von 0 bis 18, darunter elf leere Segmente
+und jeweils nur fünf Segmente der Länge 7 beziehungsweise 8. Von 68 nichtleeren
+Segmenten haben nur sechs eine durch 7 teilbare und sechs eine durch 8 teilbare
+Länge. Somit gibt es keine durchgehende 7-/8-Bit-Zeichenrahmung durch R.
+Die Morseergänzungen zeigen ebenfalls keine solche vollständige Rahmung.
+Deshalb wurde keine zusätzliche freie Übersetzung einzelner Segmente gesucht.
+
+Die sichtbaren Paarspuren haben 185 Bits (O/Y), 158 (G/B) und 153 (I/V).
+Gemeinsam ohne R sind es 496 Bits = 62 Bytes. Diese Teilbarkeit ist lediglich
+eine Längeneigenschaft; die direkten Ausleseversuche bestätigen keinen Text.
+
+GRENZEN UND BEDEUTUNG
+Der Paarbefund aus der Strukturuntersuchung bleibt bestehen. Dieser Test
+zeigt nur, dass die unmittelbar daraus abgeleiteten einfachen Bit-Auslesungen
+bisher keine bestätigte Lösung liefern. Die Farben könnten stattdessen
+Zustandswechsel, Operationen, Richtungen oder andere interne Regeln markieren.
+Zusätzliche Verschlüsselung, Kompression, nicht-ASCII-Zielalphabete, eine
+andere zeitliche Gruppierung oder eine allein binäre Nutzlast sind nicht
+ausgeschlossen. Es gibt keine unabhängige Bestätigung für drei Datenkanäle.
+
+DATEIEN
+arcus_pairbits3.py – reproduzierbarer Decodervergleich, Python-Standardbibliothek.
+arcus_pairbits3_results.json – alle Modellparameter/Metriken, Segmentlängen
+und führende vollständige Ausgaben. Datenherkunft über SHA256 dokumentiert.
+arcus_pairbits3_summary.json – kompakte Zusammenfassung derselben Ergebnisse.
+Ausführen: python arcus_pairbits3.py im Ordner mit arcus_data.json.

@@ -1,0 +1,590 @@
+{
+  "nEvents": 370,
+  "totalCorrect": 39,
+  "buckets": [
+    {
+      "start": 1,
+      "end": 6,
+      "repeats": 7,
+      "lastExact": 5,
+      "lastCoord": 7,
+      "majority": 5
+    },
+    {
+      "start": 7,
+      "end": 12,
+      "repeats": 13,
+      "lastExact": 9,
+      "lastCoord": 11,
+      "majority": 9
+    },
+    {
+      "start": 13,
+      "end": 18,
+      "repeats": 22,
+      "lastExact": 6,
+      "lastCoord": 12,
+      "majority": 6
+    },
+    {
+      "start": 19,
+      "end": 24,
+      "repeats": 18,
+      "lastExact": 4,
+      "lastCoord": 8,
+      "majority": 4.75
+    },
+    {
+      "start": 25,
+      "end": 30,
+      "repeats": 18,
+      "lastExact": 1,
+      "lastCoord": 3,
+      "majority": 1
+    },
+    {
+      "start": 31,
+      "end": 36,
+      "repeats": 22,
+      "lastExact": 2,
+      "lastCoord": 5,
+      "majority": 2.333333333333333
+    },
+    {
+      "start": 37,
+      "end": 42,
+      "repeats": 20,
+      "lastExact": 0,
+      "lastCoord": 1,
+      "majority": 0
+    },
+    {
+      "start": 43,
+      "end": 48,
+      "repeats": 23,
+      "lastExact": 0,
+      "lastCoord": 1,
+      "majority": 0
+    },
+    {
+      "start": 49,
+      "end": 54,
+      "repeats": 26,
+      "lastExact": 2,
+      "lastCoord": 4,
+      "majority": 3.5833333333333335
+    },
+    {
+      "start": 55,
+      "end": 60,
+      "repeats": 28,
+      "lastExact": 1,
+      "lastCoord": 5,
+      "majority": 1.3333333333333333
+    },
+    {
+      "start": 61,
+      "end": 66,
+      "repeats": 30,
+      "lastExact": 3,
+      "lastCoord": 7,
+      "majority": 2.833333333333333
+    },
+    {
+      "start": 67,
+      "end": 72,
+      "repeats": 25,
+      "lastExact": 2,
+      "lastCoord": 4,
+      "majority": 1
+    },
+    {
+      "start": 73,
+      "end": 78,
+      "repeats": 29,
+      "lastExact": 2,
+      "lastCoord": 4,
+      "majority": 2
+    },
+    {
+      "start": 79,
+      "end": 84,
+      "repeats": 28,
+      "lastExact": 1,
+      "lastCoord": 2,
+      "majority": 1.5333333333333332
+    },
+    {
+      "start": 85,
+      "end": 90,
+      "repeats": 32,
+      "lastExact": 1,
+      "lastCoord": 4,
+      "majority": 1.1666666666666667
+    },
+    {
+      "start": 91,
+      "end": 96,
+      "repeats": 29,
+      "lastExact": 0,
+      "lastCoord": 2,
+      "majority": 0.9166666666666665
+    }
+  ],
+  "firstConflicts": [
+    {
+      "current": {
+        "index": 26,
+        "video": 5,
+        "position": 3,
+        "sheetRow": 6,
+        "visualCoord": "D1",
+        "visualColor": "I",
+        "visual": "D1I",
+        "morse": "A6R",
+        "morseCoord": "A6",
+        "morseColor": "R",
+        "url": "https://www.youtube.com/watch?v=FgC8pIaeDB4"
+      },
+      "previous": [
+        {
+          "video": 3,
+          "position": 6,
+          "visual": "D1R",
+          "url": "https://www.youtube.com/watch?v=2QQ5mVYNAhU"
+        }
+      ],
+      "kind": "color-only relative to at least one previous"
+    },
+    {
+      "current": {
+        "index": 31,
+        "video": 6,
+        "position": 2,
+        "sheetRow": 7,
+        "visualCoord": "F2",
+        "visualColor": "G",
+        "visual": "F2G",
+        "morse": "E3O",
+        "morseCoord": "E3",
+        "morseColor": "O",
+        "url": "https://www.youtube.com/watch?v=2tVLdPg5M0s"
+      },
+      "previous": [
+        {
+          "video": 1,
+          "position": 3,
+          "visual": "F2B",
+          "url": "https://www.youtube.com/watch?v=uObp38iudfk"
+        }
+      ],
+      "kind": "color-only relative to at least one previous"
+    },
+    {
+      "current": {
+        "index": 37,
+        "video": 7,
+        "position": 2,
+        "sheetRow": 8,
+        "visualCoord": "A2",
+        "visualColor": "B",
+        "visual": "A2B",
+        "morse": "B4G",
+        "morseCoord": "B4",
+        "morseColor": "G",
+        "url": "https://www.youtube.com/watch?v=XYviVzg6UUA"
+      },
+      "previous": [
+        {
+          "video": 1,
+          "position": 5,
+          "visual": "D5G",
+          "url": "https://www.youtube.com/watch?v=uObp38iudfk"
+        }
+      ],
+      "kind": "coordinate changed"
+    },
+    {
+      "current": {
+        "index": 61,
+        "video": 11,
+        "position": 2,
+        "sheetRow": 12,
+        "visualCoord": "D6",
+        "visualColor": "B",
+        "visual": "D6B",
+        "morse": "E4G",
+        "morseCoord": "E4",
+        "morseColor": "G",
+        "url": "https://www.youtube.com/watch?v=yB--1SKhFjg"
+      },
+      "previous": [
+        {
+          "video": 7,
+          "position": 5,
+          "visual": "D6R",
+          "url": "https://www.youtube.com/watch?v=XYviVzg6UUA"
+        },
+        {
+          "video": 8,
+          "position": 3,
+          "visual": "D6R",
+          "url": "https://www.youtube.com/watch?v=AZ-HaSiuTbs"
+        }
+      ],
+      "kind": "color-only relative to at least one previous"
+    },
+    {
+      "current": {
+        "index": 66,
+        "video": 12,
+        "position": 1,
+        "sheetRow": 13,
+        "visualCoord": "C1",
+        "visualColor": "R",
+        "visual": "C1R",
+        "morse": "B3V",
+        "morseCoord": "B3",
+        "morseColor": "V",
+        "url": "https://www.youtube.com/watch?v=3k7zY1PDsh8"
+      },
+      "previous": [
+        {
+          "video": 11,
+          "position": 6,
+          "visual": "B2O",
+          "url": "https://www.youtube.com/watch?v=yB--1SKhFjg"
+        }
+      ],
+      "kind": "coordinate changed"
+    },
+    {
+      "current": {
+        "index": 71,
+        "video": 12,
+        "position": 6,
+        "sheetRow": 13,
+        "visualCoord": "E5",
+        "visualColor": "B",
+        "visual": "E5B",
+        "morse": "F5R",
+        "morseCoord": "F5",
+        "morseColor": "R",
+        "url": "https://www.youtube.com/watch?v=3k7zY1PDsh8"
+      },
+      "previous": [
+        {
+          "video": 3,
+          "position": 2,
+          "visual": "E5V",
+          "url": "https://www.youtube.com/watch?v=2QQ5mVYNAhU"
+        }
+      ],
+      "kind": "color-only relative to at least one previous"
+    },
+    {
+      "current": {
+        "index": 74,
+        "video": 13,
+        "position": 3,
+        "sheetRow": 14,
+        "visualCoord": "F3",
+        "visualColor": "R",
+        "visual": "F3R",
+        "morse": "D4G",
+        "morseCoord": "D4",
+        "morseColor": "G",
+        "url": "https://www.youtube.com/watch?v=_hdjbVMCQ8Y"
+      },
+      "previous": [
+        {
+          "video": 8,
+          "position": 5,
+          "visual": "F3B",
+          "url": "https://www.youtube.com/watch?v=AZ-HaSiuTbs"
+        }
+      ],
+      "kind": "color-only relative to at least one previous"
+    },
+    {
+      "current": {
+        "index": 75,
+        "video": 13,
+        "position": 4,
+        "sheetRow": 14,
+        "visualCoord": "C5",
+        "visualColor": "G",
+        "visual": "C5G",
+        "morse": "A5Y",
+        "morseCoord": "A5",
+        "morseColor": "Y",
+        "url": "https://www.youtube.com/watch?v=_hdjbVMCQ8Y"
+      },
+      "previous": [
+        {
+          "video": 6,
+          "position": 1,
+          "visual": "C5B",
+          "url": "https://www.youtube.com/watch?v=2tVLdPg5M0s"
+        }
+      ],
+      "kind": "color-only relative to at least one previous"
+    },
+    {
+      "current": {
+        "index": 76,
+        "video": 13,
+        "position": 5,
+        "sheetRow": 14,
+        "visualCoord": "E5",
+        "visualColor": "B",
+        "visual": "E5B",
+        "morse": "F5O",
+        "morseCoord": "F5",
+        "morseColor": "O",
+        "url": "https://www.youtube.com/watch?v=_hdjbVMCQ8Y"
+      },
+      "previous": [
+        {
+          "video": 9,
+          "position": 6,
+          "visual": "B1G",
+          "url": "https://www.youtube.com/watch?v=ZivF2PfkLog"
+        },
+        {
+          "video": 12,
+          "position": 2,
+          "visual": "B1G",
+          "url": "https://www.youtube.com/watch?v=3k7zY1PDsh8"
+        }
+      ],
+      "kind": "coordinate changed"
+    },
+    {
+      "current": {
+        "index": 77,
+        "video": 13,
+        "position": 6,
+        "sheetRow": 14,
+        "visualCoord": "A1",
+        "visualColor": "Y",
+        "visual": "A1Y",
+        "morse": "C3Y",
+        "morseCoord": "C3",
+        "morseColor": "Y",
+        "url": "https://www.youtube.com/watch?v=_hdjbVMCQ8Y"
+      },
+      "previous": [
+        {
+          "video": 10,
+          "position": 2,
+          "visual": "B6R",
+          "url": "https://www.youtube.com/watch?v=yB--1SKhFjg"
+        }
+      ],
+      "kind": "coordinate changed"
+    },
+    {
+      "current": {
+        "index": 82,
+        "video": 14,
+        "position": 5,
+        "sheetRow": 15,
+        "visualCoord": "B6",
+        "visualColor": "R",
+        "visual": "B6R",
+        "morse": "C3B",
+        "morseCoord": "C3",
+        "morseColor": "B",
+        "url": "https://www.youtube.com/watch?v=PsbHmQZhgd0"
+      },
+      "previous": [
+        {
+          "video": 13,
+          "position": 2,
+          "visual": "B6I",
+          "url": "https://www.youtube.com/watch?v=_hdjbVMCQ8Y"
+        }
+      ],
+      "kind": "color-only relative to at least one previous"
+    },
+    {
+      "current": {
+        "index": 86,
+        "video": 15,
+        "position": 3,
+        "sheetRow": 16,
+        "visualCoord": "B1",
+        "visualColor": "B",
+        "visual": "B1B",
+        "morse": "F5R",
+        "morseCoord": "F5",
+        "morseColor": "R",
+        "url": "https://www.youtube.com/watch?v=kX3y7eiwvLg"
+      },
+      "previous": [
+        {
+          "video": 3,
+          "position": 2,
+          "visual": "E5V",
+          "url": "https://www.youtube.com/watch?v=2QQ5mVYNAhU"
+        },
+        {
+          "video": 12,
+          "position": 6,
+          "visual": "E5B",
+          "url": "https://www.youtube.com/watch?v=3k7zY1PDsh8"
+        }
+      ],
+      "kind": "coordinate changed"
+    }
+  ],
+  "descriptiveBestTwoRateSplits": [
+    {
+      "last": {
+        "video": 20,
+        "position": 6,
+        "index": 119,
+        "morse": "D3Y",
+        "last": "F3B",
+        "current": "F3B",
+        "lastCorrect": 1,
+        "coordCorrect": 1,
+        "majorityCorrect": 1
+      },
+      "next": {
+        "video": 21,
+        "position": 3,
+        "index": 122,
+        "morse": "A6Y",
+        "last": "E6G",
+        "current": "E3B",
+        "lastCorrect": 0,
+        "coordCorrect": 0,
+        "majorityCorrect": 0
+      },
+      "beforeN": 48,
+      "beforeCorrect": 23,
+      "afterN": 322,
+      "afterCorrect": 16,
+      "logLikelihood": -96.85652284753776
+    },
+    {
+      "last": {
+        "video": 22,
+        "position": 2,
+        "index": 127,
+        "morse": "C3G",
+        "last": "A1Y",
+        "current": "A1Y",
+        "lastCorrect": 1,
+        "coordCorrect": 1,
+        "majorityCorrect": 1
+      },
+      "next": {
+        "video": 22,
+        "position": 3,
+        "index": 128,
+        "morse": "B3I",
+        "last": "B2Y",
+        "current": "B2O",
+        "lastCorrect": 0,
+        "coordCorrect": 1,
+        "majorityCorrect": 0
+      },
+      "beforeN": 53,
+      "beforeCorrect": 24,
+      "afterN": 317,
+      "afterCorrect": 15,
+      "logLikelihood": -96.9027504756582
+    },
+    {
+      "last": {
+        "video": 21,
+        "position": 3,
+        "index": 122,
+        "morse": "A6Y",
+        "last": "E6G",
+        "current": "E3B",
+        "lastCorrect": 0,
+        "coordCorrect": 0,
+        "majorityCorrect": 0
+      },
+      "next": {
+        "video": 21,
+        "position": 4,
+        "index": 123,
+        "morse": "D6R",
+        "last": "C2O",
+        "current": "E2I",
+        "lastCorrect": 0,
+        "coordCorrect": 0,
+        "majorityCorrect": 0
+      },
+      "beforeN": 49,
+      "beforeCorrect": 23,
+      "afterN": 321,
+      "afterCorrect": 16,
+      "logLikelihood": -97.44840675612977
+    },
+    {
+      "last": {
+        "video": 22,
+        "position": 3,
+        "index": 128,
+        "morse": "B3I",
+        "last": "B2Y",
+        "current": "B2O",
+        "lastCorrect": 0,
+        "coordCorrect": 1,
+        "majorityCorrect": 0
+      },
+      "next": {
+        "video": 23,
+        "position": 2,
+        "index": 133,
+        "morse": "A6R",
+        "last": "D1I",
+        "current": "D1R",
+        "lastCorrect": 0,
+        "coordCorrect": 1,
+        "majorityCorrect": 0.5
+      },
+      "beforeN": 54,
+      "beforeCorrect": 24,
+      "afterN": 316,
+      "afterCorrect": 15,
+      "logLikelihood": -97.44952192377494
+    },
+    {
+      "last": {
+        "video": 23,
+        "position": 2,
+        "index": 133,
+        "morse": "A6R",
+        "last": "D1I",
+        "current": "D1R",
+        "lastCorrect": 0,
+        "coordCorrect": 1,
+        "majorityCorrect": 0.5
+      },
+      "next": {
+        "video": 23,
+        "position": 3,
+        "index": 134,
+        "morse": "A2V",
+        "last": "D5R",
+        "current": "C5O",
+        "lastCorrect": 0,
+        "coordCorrect": 0,
+        "majorityCorrect": 0
+      },
+      "beforeN": 55,
+      "beforeCorrect": 24,
+      "afterN": 315,
+      "afterCorrect": 15,
+      "logLikelihood": -97.98131573707664
+    }
+  ],
+  "note": "Exploratory temporal summary of unverified transcript. Splits selected after inspecting data; no confirmatory p-value or mechanism inference."
+}

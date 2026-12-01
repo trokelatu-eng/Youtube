@@ -1,0 +1,54 @@
+RECORDING 2 — INDEPENDENT AUDIO ANALYSIS
+
+Input: ScreenRecording_11-30-2026 22-00-17_1.mp4, 25.866667 s video;
+AAC 44.1 kHz stereo. Extracted PCM is 25.840181 s. Stereo channels are nearly
+identical (correlation 0.999999991); mono summing does not cause the envelope holes.
+
+Blind character template decoding was saved before reading arcus_data.json.
+Both unrestricted A-Z/0-9 and positional alphabets agree on every reported known
+character. A total of 34 characters are complete; the last Y of the first block
+is partly clipped; the final color of the second block is unknown.
+
+Video 20: F6Y C2Y E3O C5V A3Y D3Y
+Video 27: F1Y C2B E2Y C4V C2Y B6?
+Both match the sheet after independent decoding. Video identification is from
+the visual agent, not assumed by this decoder.
+
+The final Y has observed prefix -.- and a fourth pulse roughly 40 ms wide.
+The prefix uniquely selects Y among ROYGBIV; the unrestricted template also
+selects Y. Its final dash is shorter than a normal approximately 69 ms dash.
+This is not a claim that a complete four-element Y is present.
+
+The second ending contains a real ~1 kHz pulse about one dot long, not merely a
+10 ms artifact. Its envelope is distorted and its later part is louder, so a
+high global threshold detects only part of it. I/R/V are tied if one assumes a
+complete first dot. A clipped first dash remains possible. Therefore the color
+must remain ?, and no missing color has been filled from the transcript.
+
+Raw 5 ms RMS character-start fit: V20 22.850237 ms/unit, V27 22.352340 ms/unit.
+Residual RMS: 0.608 and 0.681 ms. Free waveform-template starts give 22.849465
+and 22.351465 ms. A fixed 24 ms unit instead leaves 86.844 and 132.524 ms RMS
+character-start error. Independent onset-lattice checks by the parent agree.
+
+Fitting letter/triplet gaps independently gives 3.00185/6.99167 units (V20)
+and 2.99833/6.97072 units (V27), consistent with ordinary 3/7 Morse gaps.
+Seven RMS segmentation thresholds 0.03 through 0.06 retain all 36 character
+regions; full numerical fit sensitivity is in recording2_audio_analysis.json.
+
+Pulse TSV boundaries are TEMPLATE-GUIDED local-RMS spans. Because the signal
+contains amplitude holes, a naive fixed-threshold pulse counter fragments
+dashes or joins neighboring pulses. The initial such attempt was discarded.
+Do not treat its old diagnostic output as a valid decode. The finalized TSV
+and plot replace the initial versions and identify truncated/unknown endings.
+
+The approximately 1 kHz carrier is distorted. Source construction, playback
+processing, or recording processing cannot be distinguished from this capture.
+Visual phases remain one second apart; do not infer a uniform video-speed change.
+
+Reproduce: extract mono PCM at 44.1 kHz using ffmpeg, run
+recording2_audio_template_decode.py (no transcript access), then
+recording2_audio_finalize.py (post-decode transcript comparison only).
+The independent decoder preserves unrestricted and role-restricted candidates,
+costs, local units, and right-censoring. Its raw role_text ending in I is the
+first among tied candidates, not an accepted color assignment; use the explicit
+independent_conclusions / final analysis, which retain ?.

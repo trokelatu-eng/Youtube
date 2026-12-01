@@ -1,0 +1,1465 @@
+{
+  "source_sha256": "2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113",
+  "all_visual_events": 576,
+  "pair_interpretation": "With ROYGBIV numbered1..7, OY/GB/IV are precisely XOR1 color pairs; R=1 has no partner0. This numeric interpretation was noticed after the transitions were examined, not supplied by the creator.",
+  "all_105_partitions": [
+    {
+      "single": "R",
+      "pairs": [
+        "OY",
+        "GB",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        101,
+        48,
+        53
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OY",
+        "GI",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        61,
+        32,
+        29
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OY",
+        "GV",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        60,
+        28,
+        32
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OG",
+        "YB",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        77,
+        43,
+        34
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OG",
+        "YI",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        51,
+        29,
+        22
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OG",
+        "YV",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        49,
+        24,
+        25
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OB",
+        "YG",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        67,
+        34,
+        33
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OB",
+        "YI",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        43,
+        22,
+        21
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OB",
+        "YV",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        42,
+        21,
+        21
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OI",
+        "YG",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        62,
+        32,
+        30
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OI",
+        "YB",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        64,
+        34,
+        30
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OI",
+        "YV",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        77,
+        35,
+        42
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OV",
+        "YG",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        65,
+        34,
+        31
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OV",
+        "YB",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        68,
+        40,
+        28
+      ]
+    },
+    {
+      "single": "R",
+      "pairs": [
+        "OV",
+        "YI",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        82,
+        42,
+        40
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RY",
+        "GB",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        91,
+        42,
+        49
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RY",
+        "GI",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        51,
+        26,
+        25
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RY",
+        "GV",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        50,
+        22,
+        28
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RG",
+        "YB",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        80,
+        40,
+        40
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RG",
+        "YI",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        54,
+        26,
+        28
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RG",
+        "YV",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        52,
+        21,
+        31
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RB",
+        "YG",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        74,
+        37,
+        37
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RB",
+        "YI",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        50,
+        25,
+        25
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RB",
+        "YV",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        49,
+        24,
+        25
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RI",
+        "YG",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        53,
+        30,
+        23
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RI",
+        "YB",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        55,
+        32,
+        23
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RI",
+        "YV",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        68,
+        33,
+        35
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RV",
+        "YG",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        56,
+        34,
+        22
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RV",
+        "YB",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        59,
+        40,
+        19
+      ]
+    },
+    {
+      "single": "O",
+      "pairs": [
+        "RV",
+        "YI",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        73,
+        42,
+        31
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RO",
+        "GB",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        93,
+        42,
+        51
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RO",
+        "GI",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        53,
+        26,
+        27
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RO",
+        "GV",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        52,
+        22,
+        30
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RG",
+        "OB",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        64,
+        24,
+        40
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RG",
+        "OI",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        59,
+        22,
+        37
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RG",
+        "OV",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        62,
+        24,
+        38
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RB",
+        "OG",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        68,
+        30,
+        38
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RB",
+        "OI",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        55,
+        21,
+        34
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RB",
+        "OV",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        59,
+        27,
+        32
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RI",
+        "OG",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        47,
+        23,
+        24
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RI",
+        "OB",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        39,
+        16,
+        23
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RI",
+        "OV",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        78,
+        36,
+        42
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RV",
+        "OG",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        50,
+        27,
+        23
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RV",
+        "OB",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        43,
+        24,
+        19
+      ]
+    },
+    {
+      "single": "Y",
+      "pairs": [
+        "RV",
+        "OI",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        78,
+        38,
+        40
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RO",
+        "YB",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        87,
+        45,
+        42
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RO",
+        "YI",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        61,
+        31,
+        30
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RO",
+        "YV",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        59,
+        26,
+        33
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RY",
+        "OB",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        69,
+        29,
+        40
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RY",
+        "OI",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        64,
+        27,
+        37
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RY",
+        "OV",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        67,
+        29,
+        38
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RB",
+        "OY",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        86,
+        38,
+        48
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RB",
+        "OI",
+        "YV"
+      ],
+      "scores_all_first48_last48": [
+        62,
+        25,
+        37
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RB",
+        "OV",
+        "YI"
+      ],
+      "scores_all_first48_last48": [
+        67,
+        32,
+        35
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RI",
+        "OY",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        65,
+        31,
+        34
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RI",
+        "OB",
+        "YV"
+      ],
+      "scores_all_first48_last48": [
+        46,
+        20,
+        26
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RI",
+        "OV",
+        "YB"
+      ],
+      "scores_all_first48_last48": [
+        72,
+        39,
+        33
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RV",
+        "OY",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        68,
+        35,
+        33
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RV",
+        "OB",
+        "YI"
+      ],
+      "scores_all_first48_last48": [
+        51,
+        29,
+        22
+      ]
+    },
+    {
+      "single": "G",
+      "pairs": [
+        "RV",
+        "OI",
+        "YB"
+      ],
+      "scores_all_first48_last48": [
+        72,
+        41,
+        31
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RO",
+        "YG",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        75,
+        38,
+        37
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RO",
+        "YI",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        51,
+        26,
+        25
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RO",
+        "YV",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        50,
+        25,
+        25
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RY",
+        "OG",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        67,
+        31,
+        36
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RY",
+        "OI",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        54,
+        22,
+        32
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RY",
+        "OV",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        58,
+        28,
+        30
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RG",
+        "OY",
+        "IV"
+      ],
+      "scores_all_first48_last48": [
+        80,
+        34,
+        46
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RG",
+        "OI",
+        "YV"
+      ],
+      "scores_all_first48_last48": [
+        56,
+        21,
+        35
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RG",
+        "OV",
+        "YI"
+      ],
+      "scores_all_first48_last48": [
+        61,
+        28,
+        33
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RI",
+        "OY",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        55,
+        26,
+        29
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RI",
+        "OG",
+        "YV"
+      ],
+      "scores_all_first48_last48": [
+        44,
+        22,
+        22
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RI",
+        "OV",
+        "YG"
+      ],
+      "scores_all_first48_last48": [
+        60,
+        32,
+        28
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RV",
+        "OY",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        59,
+        34,
+        25
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RV",
+        "OG",
+        "YI"
+      ],
+      "scores_all_first48_last48": [
+        49,
+        31,
+        18
+      ]
+    },
+    {
+      "single": "B",
+      "pairs": [
+        "RV",
+        "OI",
+        "YG"
+      ],
+      "scores_all_first48_last48": [
+        60,
+        34,
+        26
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RO",
+        "YG",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        62,
+        33,
+        29
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RO",
+        "YB",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        64,
+        35,
+        29
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RO",
+        "YV",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        77,
+        36,
+        41
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RY",
+        "OG",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        54,
+        26,
+        28
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RY",
+        "OB",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        46,
+        19,
+        27
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RY",
+        "OV",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        85,
+        39,
+        46
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RG",
+        "OY",
+        "BV"
+      ],
+      "scores_all_first48_last48": [
+        67,
+        29,
+        38
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RG",
+        "OB",
+        "YV"
+      ],
+      "scores_all_first48_last48": [
+        48,
+        18,
+        30
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RG",
+        "OV",
+        "YB"
+      ],
+      "scores_all_first48_last48": [
+        74,
+        37,
+        37
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RB",
+        "OY",
+        "GV"
+      ],
+      "scores_all_first48_last48": [
+        63,
+        28,
+        35
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RB",
+        "OG",
+        "YV"
+      ],
+      "scores_all_first48_last48": [
+        52,
+        24,
+        28
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RB",
+        "OV",
+        "YG"
+      ],
+      "scores_all_first48_last48": [
+        68,
+        34,
+        34
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RV",
+        "OY",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        86,
+        45,
+        41
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RV",
+        "OG",
+        "YB"
+      ],
+      "scores_all_first48_last48": [
+        62,
+        40,
+        22
+      ]
+    },
+    {
+      "single": "I",
+      "pairs": [
+        "RV",
+        "OB",
+        "YG"
+      ],
+      "scores_all_first48_last48": [
+        52,
+        31,
+        21
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RO",
+        "YG",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        64,
+        34,
+        30
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RO",
+        "YB",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        67,
+        40,
+        27
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RO",
+        "YI",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        81,
+        42,
+        39
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RY",
+        "OG",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        56,
+        27,
+        29
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RY",
+        "OB",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        49,
+        24,
+        25
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RY",
+        "OI",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        84,
+        38,
+        46
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RG",
+        "OY",
+        "BI"
+      ],
+      "scores_all_first48_last48": [
+        69,
+        30,
+        39
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RG",
+        "OB",
+        "YI"
+      ],
+      "scores_all_first48_last48": [
+        52,
+        24,
+        28
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RG",
+        "OI",
+        "YB"
+      ],
+      "scores_all_first48_last48": [
+        73,
+        36,
+        37
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RB",
+        "OY",
+        "GI"
+      ],
+      "scores_all_first48_last48": [
+        66,
+        33,
+        33
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RB",
+        "OG",
+        "YI"
+      ],
+      "scores_all_first48_last48": [
+        56,
+        30,
+        26
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RB",
+        "OI",
+        "YG"
+      ],
+      "scores_all_first48_last48": [
+        67,
+        33,
+        34
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RI",
+        "OY",
+        "GB"
+      ],
+      "scores_all_first48_last48": [
+        85,
+        42,
+        43
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RI",
+        "OG",
+        "YB"
+      ],
+      "scores_all_first48_last48": [
+        61,
+        37,
+        24
+      ]
+    },
+    {
+      "single": "V",
+      "pairs": [
+        "RI",
+        "OB",
+        "YG"
+      ],
+      "scores_all_first48_last48": [
+        51,
+        28,
+        23
+      ]
+    }
+  ],
+  "selected_pair_index": 0,
+  "selected_rank_all_first48_last48": [
+    1,
+    1,
+    1
+  ],
+  "selected_tied_count_all_first48_last48": [
+    1,
+    1,
+    1
+  ],
+  "exact_inventory_control": {
+    "all": {
+      "observed": 101,
+      "inventory_null_mean": 68.0,
+      "p_upper": 6.082262452175572e-07
+    },
+    "first48": {
+      "observed": 48,
+      "inventory_null_mean": 35.66666666666667,
+      "p_upper": 0.006480968321586516
+    },
+    "last48": {
+      "observed": 53,
+      "inventory_null_mean": 32.33333333333334,
+      "p_upper": 8.484614891016482e-06
+    }
+  },
+  "all_partitions_max_control": {
+    "trials": 10000,
+    "selected_observed": 101,
+    "selected_null_mean": 67.9859,
+    "max_null_mean": 81.1008,
+    "max_null_sd": 3.8909946491867604,
+    "fraction_max_at_least_observed": 9.999000099990002e-05
+  },
+  "retrospective_split_caveat": "The same unique winner appears in both halves, but all data were seen before forming the pair hypothesis. This is consistency, not untouched held-out confirmation.",
+  "physical_relation": {
+    "encoding": "Colors1..7, Hamming distance of consecutive color values; Manhattan distance of consecutive visible grid cells.",
+    "null": "Randomly permute the six observed coordinates within each video, holding actual color sequence fixed.",
+    "metric_names": [
+      "sum_within_video_centered_color_Hamming_times_Manhattan",
+      "mean_Manhattan_XOR1_minus_other",
+      "XOR1_same_cell",
+      "XOR1_neighboring_cell"
+    ],
+    "observed": [
+      -30.200000000000017,
+      0.10684709631913059,
+      0.0,
+      11.0
+    ],
+    "null_mean": [
+      -0.2167400000000031,
+      0.024953452284542415,
+      1.5986,
+      9.8805
+    ],
+    "null_sd": [
+      31.92515127250615,
+      0.21756435763761067,
+      1.180964876700381,
+      2.794498121309146
+    ],
+    "p_two_sided_centered_approx": [
+      0.34976502349765026,
+      0.7037296270372962,
+      0.2455754424557544,
+      0.7207279272072793
+    ],
+    "distance_by_color_Hamming": {
+      "0": {
+        "n": 40,
+        "mean_Manhattan": 3.9
+      },
+      "1": {
+        "n": 214,
+        "mean_Manhattan": 3.939252336448598
+      },
+      "2": {
+        "n": 175,
+        "mean_Manhattan": 3.8914285714285715
+      },
+      "3": {
+        "n": 51,
+        "mean_Manhattan": 3.7254901960784315
+      }
+    },
+    "XOR1_count": 101,
+    "XOR1_mean_Manhattan": 3.98019801980198,
+    "other_mean_Manhattan": 3.8733509234828496
+  },
+  "limit": "These are aggregate preferences only. 379 of480 consecutive visual pairs do not have XOR1. No deterministic update, text, or complete decryption follows."
+}

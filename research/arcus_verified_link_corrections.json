@@ -1,0 +1,24 @@
+{
+  "source": "https://docs.google.com/spreadsheets/d/1rr3h04k42X5xZL753OSrPkbXbO3TDJiYef3QhAQHYKg/edit",
+  "corrections": [
+    {
+      "video": 9,
+      "sheetRow": 10,
+      "sourceURL": "https://www.youtube.com/watch?v=ZivF2PfkLog",
+      "verifiedURL": "https://www.youtube.com/watch?v=W0BwD4l8YAE",
+      "verifiedTitle": "Arcus Grid 000009",
+      "verifiedChannel": "UCuLI-e6_R5Zg7xc3wpoe03w",
+      "verification": "Original public Watch-page metadata; audiovisual transcription content not reverified"
+    },
+    {
+      "video": 10,
+      "sheetRow": 11,
+      "sourceURL": "https://www.youtube.com/watch?v=yB--1SKhFjg",
+      "verifiedURL": "https://www.youtube.com/watch?v=ZivF2PfkLog",
+      "verifiedTitle": "Arcus Grid 000010",
+      "verifiedChannel": "UCuLI-e6_R5Zg7xc3wpoe03w",
+      "verification": "Original public Watch-page metadata; audiovisual transcription content not reverified"
+    }
+  ],
+  "notes": "No source cells or audiovisual content modified."
+}

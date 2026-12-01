@@ -1,0 +1,998 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Europe/Berlin",
+  "recordingDate": "2026-11-30",
+  "description": "Arcus Grid research checkpoint; no verified decryption",
+  "files": [
+    {
+      "name": "Arcus_Arbeitsstand_2026-11-30.txt",
+      "bytes": 16967,
+      "sha256": "211eeaff0363a3bcd3d144c7495d104759c3ac742c010f2693a32fa75c9f2eb1"
+    },
+    {
+      "name": "Arcus_Bitcoin_Spur_Runde_5.txt",
+      "bytes": 12363,
+      "sha256": "67a461bf90a70a4e500a8032bd8dfcbbaefae469dbd0d35a20c0f32dcd59ce0f"
+    },
+    {
+      "name": "Arcus_Differenz_XOR_576_Paare.csv",
+      "bytes": 89429,
+      "sha256": "9350c6eece424246b2a53583a3de8c0c1a033d558ff43ad66ec1f4b80e767c65"
+    },
+    {
+      "name": "Arcus_Farbpaare_und_Originalton_Runde_3.txt",
+      "bytes": 13572,
+      "sha256": "6db2aa4c7b2359f3c81b7aff12960ed225dccd73677c8ee5805e76f536d2ae7e"
+    },
+    {
+      "name": "Arcus_Originalabgleich_alle_96_Videos.csv",
+      "bytes": 82351,
+      "sha256": "e84b0bbf468e6e62a68d64186a9f5ac1c134b5a1c334efbc53731fa21a48403e"
+    },
+    {
+      "name": "Arcus_Regenbogen_und_Dynamik_Runde_2.txt",
+      "bytes": 12250,
+      "sha256": "4ab5c5eec8d25bbbcec8b7e90c741ae929f4e8e22d14117279e99b5f6d506dde"
+    },
+    {
+      "name": "Arcus_Sechs_Stellen_Pruefung_Runde_5.txt",
+      "bytes": 8701,
+      "sha256": "3467c66908ba2ff112a11f713b01286cb885edc6b2d2d75f26789ae191add86a"
+    },
+    {
+      "name": "Arcus_Vollauswertung_96_Videos.txt",
+      "bytes": 20861,
+      "sha256": "04ad550d07dd77defb2046af7cf04b8320476e2287eb0378507b04dff7363929"
+    },
+    {
+      "name": "Lateinisches_Quadrat_Pruefung.txt",
+      "bytes": 5395,
+      "sha256": "1e7371cfea3d2fe5849eb903fbfdc7f7e7d75647bdc0dda98db5e79a1e0588be"
+    },
+    {
+      "name": "Originalkontrolle_Video_1_7.txt",
+      "bytes": 4942,
+      "sha256": "1c1a1ab9b859ef38588a7c541b79b6793c2b0c19147b5ecb906693eda96545ba"
+    },
+    {
+      "name": "Originalkontrolle_Video_20_27.txt",
+      "bytes": 10664,
+      "sha256": "19c8758102efffc75157470f7d805f33e7c6619cc9ffb103f690adc0d2dfb7c7"
+    },
+    {
+      "name": "arcus_bitcoin5_base36_analysis.py",
+      "bytes": 9601,
+      "sha256": "7e74dc7a9d7964fd8104428b5139cf893d93b26737d4a1f891b4eecbd285289c"
+    },
+    {
+      "name": "arcus_bitcoin5_base36_notes.txt",
+      "bytes": 5412,
+      "sha256": "ab4b2331b7b85b6cc35771fa01e4b11f19c8a289d0d8b4f4d72f088d5595b379"
+    },
+    {
+      "name": "arcus_bitcoin5_base36_results.json",
+      "bytes": 649289,
+      "sha256": "2d2a2e83d0157c78eaffadf033449cd654d1199dbf1ce5de36c4df979e4eb9af"
+    },
+    {
+      "name": "arcus_bitcoin5_blocks.json",
+      "bytes": 52700,
+      "sha256": "27b7d17a26c23336cbba502ba510f49b47d4b45cb7b01bce104a560316ae9eac"
+    },
+    {
+      "name": "arcus_bitcoin5_extract_analysis.py",
+      "bytes": 17108,
+      "sha256": "58dfff454499964558c175d937437b8ab48dd71fbebb4c30797cacea9e745518"
+    },
+    {
+      "name": "arcus_bitcoin5_extract_audit.json",
+      "bytes": 128535,
+      "sha256": "b46ef1ee6fd10f0006e68b2398e901b036a4123581d246655014721ecfd7d21b"
+    },
+    {
+      "name": "arcus_bitcoin5_extract_audit.py",
+      "bytes": 13802,
+      "sha256": "9cadd27b11e69b7a171a7d09a1363ea37bdc63f8e436bae76799c7be7759323f"
+    },
+    {
+      "name": "arcus_bitcoin5_extract_audit.txt",
+      "bytes": 5742,
+      "sha256": "d4f4b841cbcb9d583f4158262581fe6d94923a599ca8e6f197dce11a9098f9c6"
+    },
+    {
+      "name": "arcus_bitcoin5_extract_notes.txt",
+      "bytes": 3061,
+      "sha256": "1bc9843af287d0689ebd031c2813718c00cf6c8b3c028aab5fd662a97e01cbd7"
+    },
+    {
+      "name": "arcus_bitcoin5_extract_results.json",
+      "bytes": 3280253,
+      "sha256": "1ae46ede9196d47350b7c9829ad35f2f34a0ad3acca1f1204f84e1f40c31c58f"
+    },
+    {
+      "name": "arcus_bitcoin5_extract_spec.json",
+      "bytes": 4400,
+      "sha256": "1ef9edfc47ef5ae78cf15db1491fc4746f6a5136bcb9e0c861a5bf8ae9d07cb8"
+    },
+    {
+      "name": "arcus_bitcoin5_fetch.py",
+      "bytes": 4366,
+      "sha256": "42dfbb565a79208625c0861e5c870fec581fd6ff3cb2c0bdfe7b3e3a7e976fe4"
+    },
+    {
+      "name": "arcus_bitcoin5_mask_analysis.py",
+      "bytes": 3006,
+      "sha256": "31b177eb7f164bed74e2a81738143caa3656ad8b74ae695f468a4bb27a564d72"
+    },
+    {
+      "name": "arcus_bitcoin5_mask_audit.json",
+      "bytes": 7432,
+      "sha256": "b12a94ecfa6d92aaefa85ed0251ab16f08e77ba857da6112a3f5f373b1fa1ea0"
+    },
+    {
+      "name": "arcus_bitcoin5_mask_results.json",
+      "bytes": 34264,
+      "sha256": "5365221a9e64e3cf1ba581fa1fd10072d040e4378856be7eb1f280d641894a03"
+    },
+    {
+      "name": "arcus_bitcoin5_mask_spec.json",
+      "bytes": 1479,
+      "sha256": "eff8e70c907ea3102a4a801ad26f0c0158c633fb0bd4da15a93d6052b676d5f3"
+    },
+    {
+      "name": "arcus_bitcoin5_reference.json",
+      "bytes": 1013,
+      "sha256": "f5b40d58f22841d2446125b125df935f177be15b44ce61fb12448604a843951f"
+    },
+    {
+      "name": "arcus_bitcoin5_sources.core_v0_9_0.h",
+      "bytes": 12612,
+      "sha256": "1ee0565c0d5ff8178e470e4b73bb16383b1d7e2f2a2a7f44fa82a92f30e13265"
+    },
+    {
+      "name": "arcus_bitcoin5_sources.json",
+      "bytes": 9000,
+      "sha256": "d3a502fd5e154417ab3175b13d28daf06c2b59414d40f9a39f40c2151fc9c084"
+    },
+    {
+      "name": "arcus_bitcoin5_sources.miner_v0_9_0.cpp",
+      "bytes": 23850,
+      "sha256": "935a3cb9db41e38aeaedac22d7bbd706fb40a37130f9e49fa8970c9f49954360"
+    },
+    {
+      "name": "arcus_bitcoin5_sources.txt",
+      "bytes": 5083,
+      "sha256": "4dec584df32b43c272e7bd41817c3edfc896672856461f4ce4b84adf7effcbac"
+    },
+    {
+      "name": "arcus_bits3.py",
+      "bytes": 4365,
+      "sha256": "dead97c0716e10c2020b9d8e9f58d6f15509c3a002154fc026c60d61e35c69e1"
+    },
+    {
+      "name": "arcus_bits3_results.json",
+      "bytes": 17821,
+      "sha256": "0999e2871ca0ba2bb58ae89ca81e8a162405eaf1ba80b65b345a41c65fc289d3"
+    },
+    {
+      "name": "arcus_cipher.mjs",
+      "bytes": 2408,
+      "sha256": "2e8a2288430a5090aa9e01c0e774283a0aa894c55ed59738d9cbbfb8056fec20"
+    },
+    {
+      "name": "arcus_cipher_bytes.json",
+      "bytes": 33638,
+      "sha256": "0c3d6428a41ee61d08c2b5c2600198055f6993031a71f86d75eecab485049ae8"
+    },
+    {
+      "name": "arcus_cipher_bytes.mjs",
+      "bytes": 2176,
+      "sha256": "28381c9d342b9f727232eb65753e7f837ec47ec4f1a2efe8dee80704a2669913"
+    },
+    {
+      "name": "arcus_cipher_geometry.json",
+      "bytes": 125173,
+      "sha256": "00f221f4db5fe1316ab6e77049029c70a1b810324dcfa35fe6f851eefb015097"
+    },
+    {
+      "name": "arcus_cipher_geometry.mjs",
+      "bytes": 2598,
+      "sha256": "c3fdab96c41d3c02d529f59321b16bd199dde7b207ad5d3c65f0a62e2515de42"
+    },
+    {
+      "name": "arcus_cipher_geometry_null.json",
+      "bytes": 358,
+      "sha256": "8740c98adc3ebd26e4de0cb14aeb095e0a89000e69784af3e998643c9111dd8d"
+    },
+    {
+      "name": "arcus_cipher_geometry_null.mjs",
+      "bytes": 1951,
+      "sha256": "0a5a7132abe5f68bc9b8ef4caef5abc95bffc37a5559c74c1a46881587aa5782"
+    },
+    {
+      "name": "arcus_cipher_stats.json",
+      "bytes": 71462,
+      "sha256": "08a64f8ea063e360aa7f3aeaad68b0fad1913995edabfb8e5c1ea947e502850c"
+    },
+    {
+      "name": "arcus_data.json",
+      "bytes": 329237,
+      "sha256": "41052e2155588206d43462dd26847fa831bc099d738b8b0aed3c0c4b3d461d19"
+    },
+    {
+      "name": "arcus_delta4_analysis.py",
+      "bytes": 14086,
+      "sha256": "7a1ea52231bc4bcb2295d30c2d3046147b2d82dc215fbe36cc00af3ef8caf47a"
+    },
+    {
+      "name": "arcus_delta4_notes.txt",
+      "bytes": 9275,
+      "sha256": "2a502bf0b329a3fa256d94bc6909305c596899810f3b6e4b8645a5b1119c0b28"
+    },
+    {
+      "name": "arcus_delta4_results.json",
+      "bytes": 4906442,
+      "sha256": "c6bd642e30636cb286ef5dc3f5af708fe563c66cb8091a025c5b03cc0da7d63e"
+    },
+    {
+      "name": "arcus_digit5_audit_invariants.py",
+      "bytes": 7757,
+      "sha256": "462a89b705027402c8e7273e0c626e76a6bc44fee3103852c9e513c18ed6a0c8"
+    },
+    {
+      "name": "arcus_digit5_audit_notes.txt",
+      "bytes": 10432,
+      "sha256": "94477e3b1ea712decff51978273777d14d3b970541965e7861363202ed14d5ea"
+    },
+    {
+      "name": "arcus_digit5_audit_replay.json",
+      "bytes": 63091,
+      "sha256": "ec9154c6d585fad59143db68b44157e5d5695ec8c60393e35ba32c88f83431aa"
+    },
+    {
+      "name": "arcus_digit5_audit_replay.py",
+      "bytes": 10820,
+      "sha256": "1f7e44dde1ce075e958763082f44a1fd8bbf348f7444a76787a31b55280083aa"
+    },
+    {
+      "name": "arcus_digit5_audit_results.json",
+      "bytes": 40818,
+      "sha256": "e283643d3d1f8920b6ee6c761b531489648d712f15b38517b5451d58345e6ecc"
+    },
+    {
+      "name": "arcus_digit5_clock_analysis.py",
+      "bytes": 8059,
+      "sha256": "7a73ffa876340eb36c0d72c87f23d149626f2f868ceddeb11ad1ae246fa4dcf3"
+    },
+    {
+      "name": "arcus_digit5_clock_notes.txt",
+      "bytes": 6604,
+      "sha256": "c228c21f7b469825cf05c6013016294dd47829ac595e0c4f84bc01076c28d543"
+    },
+    {
+      "name": "arcus_digit5_clock_results.json",
+      "bytes": 142822,
+      "sha256": "4bd887e53224a638124d217af54d1fbb7164610c2a5ae060cded1ff03fc2df6b"
+    },
+    {
+      "name": "arcus_digit5_clock_spec.json",
+      "bytes": 2175,
+      "sha256": "bcc570bca541137a3d3793b32349acf541b7cb152e208d8bc45b890a3989e65d"
+    },
+    {
+      "name": "arcus_digit5_feedback_analysis.py",
+      "bytes": 11565,
+      "sha256": "9662f2bc1493bd024a4c075b2bf1ae53c0a289f115d33b69fa2fc907331812af"
+    },
+    {
+      "name": "arcus_digit5_feedback_notes.txt",
+      "bytes": 12228,
+      "sha256": "1f21fc35a7dafc145d1694e6c9ca2b567d1a6d70f1bf0a23dc6b64e008d924e2"
+    },
+    {
+      "name": "arcus_digit5_feedback_results.json",
+      "bytes": 8554075,
+      "sha256": "fcd39e5ebfac74f0fa8ea47d72c76663664d8991773a9120cc96693fb0789fba"
+    },
+    {
+      "name": "arcus_digit5_feedback_specification.json",
+      "bytes": 4673822,
+      "sha256": "728249c8ac95fea7f4af721da2277c6e9e8a018b3019714d63d134df19ce5da1"
+    },
+    {
+      "name": "arcus_digit5_feedback_summary.json",
+      "bytes": 10681,
+      "sha256": "7677bb892265918f48021135c2ed76153dcc1e066d114eb36dd4c21faea88f73"
+    },
+    {
+      "name": "arcus_digit5_repeat_analysis.py",
+      "bytes": 14733,
+      "sha256": "6820db237eb534a3a83afc277012063dda76e9200358db936ae90d150b153d42"
+    },
+    {
+      "name": "arcus_digit5_repeat_notes.txt",
+      "bytes": 3693,
+      "sha256": "f8e571de629171bb9dd3c47b92ffd11276250cb64ff8f829af2601aeed9725f0"
+    },
+    {
+      "name": "arcus_digit5_repeat_results.json",
+      "bytes": 176813,
+      "sha256": "bd7c27895d8798abc069fa1cb713dbe2132fd0d6e58c4162250bfbd4b00e752b"
+    },
+    {
+      "name": "arcus_digit5_repeat_spec.json",
+      "bytes": 3746,
+      "sha256": "9eea5f4bfb80d0cdad2225db05795ee1ffc369960108375876ebbde737e2cc64"
+    },
+    {
+      "name": "arcus_field7_round2.mjs",
+      "bytes": 3579,
+      "sha256": "28f27f7bc1a9d5a17dabf01c19b3c9be79b61ecbf14789269978f81fe09180e4"
+    },
+    {
+      "name": "arcus_field7_round2_results.json",
+      "bytes": 3614,
+      "sha256": "e93636b1f734ce2d77fac318e5f0644a4b03b61bd394d38500b3b43576ef1359"
+    },
+    {
+      "name": "arcus_fraction3.py",
+      "bytes": 13083,
+      "sha256": "db1031fcfaf55838dce5f47942e409e3ff67c58aa1c2bfc1b55585f8971eff88"
+    },
+    {
+      "name": "arcus_fraction3_notes.txt",
+      "bytes": 7998,
+      "sha256": "d4e7382ccfe2f18bb6b151316b93e3f2e551a5affa4aa6cb1f2459cbb7d29906"
+    },
+    {
+      "name": "arcus_fraction3_results.json",
+      "bytes": 273553,
+      "sha256": "5efe52e76e8f59a7bad3a7828a7a6c77c0530aabeca5ca46ccfed43388c7ed4f"
+    },
+    {
+      "name": "arcus_fraction3_summary.json",
+      "bytes": 13627,
+      "sha256": "33d4920fec4cd6eac6390a11018e3a3138ed3a8f997444a725ef2019a4e9f73f"
+    },
+    {
+      "name": "arcus_hex4_analysis.py",
+      "bytes": 5157,
+      "sha256": "7ac0815487a68a1530e41489ddcacf6a9e9a9ae9a814260e504b29f7e7a0aa3c"
+    },
+    {
+      "name": "arcus_hex4_notes.txt",
+      "bytes": 4349,
+      "sha256": "26ae0220a284e70f172a28981c61086af2d19ca104abb8fc8cf367ab66a56fa5"
+    },
+    {
+      "name": "arcus_hex4_results.json",
+      "bytes": 30266,
+      "sha256": "3afc685b0204892f1c069bf6b6c095a5774728b9591ee53f73745517876a4473"
+    },
+    {
+      "name": "arcus_latin_dynamic2.py",
+      "bytes": 9882,
+      "sha256": "80c481e1284209512bdca7470cb5179f3592151917af61a9a37480bff6acfe5e"
+    },
+    {
+      "name": "arcus_latin_dynamic2_notes.txt",
+      "bytes": 5344,
+      "sha256": "f03d6e782c6a89200dc9fa7af0ffb2fb8599b6edd82a810b9105d9a1b70ae224"
+    },
+    {
+      "name": "arcus_latin_dynamic2_results.json",
+      "bytes": 721224,
+      "sha256": "ed81ff143f4b3f4d188ed86bf10ffe8390b788cd19c48af268e1c66d43726dc6"
+    },
+    {
+      "name": "arcus_latin_static.mjs",
+      "bytes": 4870,
+      "sha256": "a57fdfbd88a9b4b34a8e1e18c31586d82f908b362368f3adfc226225a4c15b33"
+    },
+    {
+      "name": "arcus_latin_static_results.json",
+      "bytes": 92763,
+      "sha256": "605df72e8f36d5299fa550c6d8dbbfb6462f1e7b0986bc8269489194bf03189b"
+    },
+    {
+      "name": "arcus_mapping.mjs",
+      "bytes": 3383,
+      "sha256": "d54b4e3750ba4261b78d5d8bb3e2071db9dc36366398df1c7864bbfc6f5256ac"
+    },
+    {
+      "name": "arcus_mapping_change.json",
+      "bytes": 13288,
+      "sha256": "44a2361a7e51bc82e37a492818f919523de6d3d3037c73ab7d3c558e6da1b803"
+    },
+    {
+      "name": "arcus_mapping_change.mjs",
+      "bytes": 2501,
+      "sha256": "ee1ad78d108e0e7bc278df03e07fd7154ce1e050e01c6a9986820ea94f39f508"
+    },
+    {
+      "name": "arcus_mapping_dynamics.json",
+      "bytes": 59573,
+      "sha256": "970e15ce3bf242a26761963032feb7283be2b203387e577958bf80db60ad4b79"
+    },
+    {
+      "name": "arcus_mapping_dynamics.mjs",
+      "bytes": 3468,
+      "sha256": "c7070e246d206a9b76ace10803b82439e28f15efafd699aa2acb5ab8fd7f0627"
+    },
+    {
+      "name": "arcus_mapping_layer_swaps.json",
+      "bytes": 16594,
+      "sha256": "ed7f486201370cbf18ac46ea1f6ec118343953e775e2327aae8e474d8b66ced9"
+    },
+    {
+      "name": "arcus_mapping_layer_swaps.mjs",
+      "bytes": 2268,
+      "sha256": "37182cac5e69ae1b4e43e3a83dade6ff56d3e0d1fe36c0e4ccb7abe469a514e0"
+    },
+    {
+      "name": "arcus_mapping_results.json",
+      "bytes": 292978,
+      "sha256": "1ab41b54b0516251d58848c06dd8838f7772908b010485514db7a5dbe662cace"
+    },
+    {
+      "name": "arcus_mapping_temporal.json",
+      "bytes": 11990,
+      "sha256": "e4d007a2e46feb067104718395c7a5d7a5dca9de252972732e0fc793441ac7b8"
+    },
+    {
+      "name": "arcus_mapping_temporal.mjs",
+      "bytes": 2395,
+      "sha256": "1752a73c08a3bfd591040695aafdd39e5ff8619bf643ec3118dbdb0dfe3f7a7e"
+    },
+    {
+      "name": "arcus_metadata3_results.json",
+      "bytes": 10622,
+      "sha256": "73d51c1aa78c8d1cea4300285d88b5f28a747f5e03587534575f8df27f70198f"
+    },
+    {
+      "name": "arcus_metadata3_tail_guard.json",
+      "bytes": 2479,
+      "sha256": "62802ecffe18a6ef8d4de766e12ee880aab4a04f01a098c206b21f52bb6bf9c3"
+    },
+    {
+      "name": "arcus_number4_7117.json",
+      "bytes": 11833,
+      "sha256": "df2132e1e04548b68a6963e3f35132e23d85d9d992c72aaad87956c9b473681c"
+    },
+    {
+      "name": "arcus_number4_7117.py",
+      "bytes": 6341,
+      "sha256": "d6cd9f94673b224c9dabe0b84a16023fad2af4742207c331a61fe4a3a215849c"
+    },
+    {
+      "name": "arcus_number4_7117_notes.txt",
+      "bytes": 6419,
+      "sha256": "81aba343fa33f230b1e35df4544ef781c9775a9746f870298a374e89706d529c"
+    },
+    {
+      "name": "arcus_number4_analysis.py",
+      "bytes": 14573,
+      "sha256": "217bcb0e9921bb436ec3820d42d816c40d368a2cb86909e6c1bec0b9c4d09b20"
+    },
+    {
+      "name": "arcus_number4_ascii.json",
+      "bytes": 54432,
+      "sha256": "661b46d1cbc5243c389c72d5fb654d52a69b3a3b1feae95606b19f3ab912ffe8"
+    },
+    {
+      "name": "arcus_number4_ascii.py",
+      "bytes": 6504,
+      "sha256": "d9044234b0e8ae41d21ff3e25d0982794d885982fb49016f96af64dc2d887a17"
+    },
+    {
+      "name": "arcus_number4_ascii_notes.txt",
+      "bytes": 6158,
+      "sha256": "2af44eb88bf1f12f781c198e0f6f944f0955d17f4538d14c80bafd50849c7345"
+    },
+    {
+      "name": "arcus_number4_notes.txt",
+      "bytes": 10495,
+      "sha256": "3b09ff61323727d877b6e9f24e1ce1f675b2f1aa076a00169634632e7a877d51"
+    },
+    {
+      "name": "arcus_number4_results.json",
+      "bytes": 3267657,
+      "sha256": "d5aba0467cecdb92fff732351263876281a8cfafd3e4de95f9858b893625b3d4"
+    },
+    {
+      "name": "arcus_number4_summary.json",
+      "bytes": 10490,
+      "sha256": "80a0b5e0530257956819d6c6074e933758b691defebf8d0142dfb7c6d95a0335"
+    },
+    {
+      "name": "arcus_pairbits3.py",
+      "bytes": 8686,
+      "sha256": "40160ded846f7ce940dcbfd30684c6744815f5b4d393f5b484bb7d7f2b9de527"
+    },
+    {
+      "name": "arcus_pairbits3_notes.txt",
+      "bytes": 6083,
+      "sha256": "c9af490b62d0226235bd2fe7cfff3cf59d670f761a8596ac2dac95487e27889b"
+    },
+    {
+      "name": "arcus_pairbits3_results.json",
+      "bytes": 16159621,
+      "sha256": "e78e2373b0d693e6801606c1fda7b0418f7b16b5dcf396ffb8916fd7fbf8a60f"
+    },
+    {
+      "name": "arcus_pairbits3_summary.json",
+      "bytes": 20931,
+      "sha256": "2637956833d92a0090dc7cac0df47734be90a8e8dcde7968771513874402a741"
+    },
+    {
+      "name": "arcus_parse.mjs",
+      "bytes": 2049,
+      "sha256": "bf990bda1c6a01aecc13061e9c25310962f9d812aaa68d228b43a2317daa9a70"
+    },
+    {
+      "name": "arcus_rainbow2_analysis.py",
+      "bytes": 10083,
+      "sha256": "82ad7f3effda48129e7a6973fca910377f5044170b25da64139d06abbf282070"
+    },
+    {
+      "name": "arcus_rainbow2_followup.py",
+      "bytes": 5595,
+      "sha256": "33f5071899f619598ad03c685593e4a7dcebf3f3794914555fb50962ef78733e"
+    },
+    {
+      "name": "arcus_rainbow2_followup_results.json",
+      "bytes": 23237,
+      "sha256": "02572cd3a9508bad5d98a75b733fcf7a8a4a8cbe72de8bfe8d2d64db86fa820d"
+    },
+    {
+      "name": "arcus_rainbow2_results.json",
+      "bytes": 203824,
+      "sha256": "3b1bea00a75426d1211a090ac4c82b4eb1046f8cfdf0b04e4e901c0297223823"
+    },
+    {
+      "name": "arcus_rainbow3_causal.py",
+      "bytes": 9673,
+      "sha256": "33168ca4469e269688ae2475085a500ae3344da771d8b652be788561dc6f15db"
+    },
+    {
+      "name": "arcus_rainbow3_causal_results.json",
+      "bytes": 48645,
+      "sha256": "5554494b184e54b09af67fc0842c11def6e54c0fd5b8cc6757fe48d17c5ea1c2"
+    },
+    {
+      "name": "arcus_rainbow3_notes.txt",
+      "bytes": 8568,
+      "sha256": "be1893b0d8571a018d0a5eb93d6d4c9ce114f56be171944b003c284018706f90"
+    },
+    {
+      "name": "arcus_rainbow3_pairs.py",
+      "bytes": 5400,
+      "sha256": "0f128dbd48686cd83274a77849e959bb55774ba05fac44c16b5ab1666f653778"
+    },
+    {
+      "name": "arcus_rainbow3_pairs_results.json",
+      "bytes": 22004,
+      "sha256": "9ede1a8c36ac35ec91c10247aeb65cc7f07eafea459b0718cf0d253b4495cd8d"
+    },
+    {
+      "name": "arcus_rainbow_sources2.json",
+      "bytes": 17661,
+      "sha256": "3b03f05447d560f1762a00ab202766f2621c71d95bbffa863029f9f16b6abd95"
+    },
+    {
+      "name": "arcus_source.csv",
+      "bytes": 13410,
+      "sha256": "2aef0d58333c39c58d1ccc28167c2db3b0b0c74249d6c368119e5e965f113113"
+    },
+    {
+      "name": "arcus_sourcecheck_13_36_audit.json",
+      "bytes": 7887,
+      "sha256": "a8c9319dc64499035b4a3284f4923956ecf2246a52175110ed6bd7cc239020ed"
+    },
+    {
+      "name": "arcus_sourcecheck_storyboard001.jpg",
+      "bytes": 13403,
+      "sha256": "8ca7bd6919e569d135b3592428ddbc3838c8683e9360f2ee9c80224c8fc4f0a3"
+    },
+    {
+      "name": "arcus_sourcecheck_storyboard001_evidence.json",
+      "bytes": 531,
+      "sha256": "9685b2c2223cfcf2dbb09adfe40e80aa4de3cc7cb05cec1e3da61e75b695e581"
+    },
+    {
+      "name": "arcus_sourcecheck_verified.json",
+      "bytes": 21618,
+      "sha256": "1459c4eb90a45fb65c31532d3670ec8eff56af8dd92da1e8d2d9739cc2dbe21b"
+    },
+    {
+      "name": "arcus_sources4.json",
+      "bytes": 2424,
+      "sha256": "4f834b469d015e277eef1ec056d773e897d69874ac982da562dafad400f3582d"
+    },
+    {
+      "name": "arcus_state3_commands.py",
+      "bytes": 11723,
+      "sha256": "a5806558128eaf616e434451a68bb47e2427f4d52f8491ed68436c5166b98826"
+    },
+    {
+      "name": "arcus_state3_commands_results.json",
+      "bytes": 11226957,
+      "sha256": "3015822e7be7eff4bd54597c27b0801abc4e74151317b29a8a300ba4e55314fc"
+    },
+    {
+      "name": "arcus_state3_constraints.py",
+      "bytes": 3858,
+      "sha256": "36443fe834e882cfccbc37cd049bfd1559c523fa1a577b5221bab4667dcda4f9"
+    },
+    {
+      "name": "arcus_state3_constraints_results.json",
+      "bytes": 42648,
+      "sha256": "6fd3e050f2cab5f67caca01b7d1c1c5481fe1ef5c9e2ff1cab932ca1470d5902"
+    },
+    {
+      "name": "arcus_state3_morse_duration_audit.py",
+      "bytes": 5867,
+      "sha256": "ee2351c7a099b11995028d9c4d33b3de57aa3eeae8a5c4212991962f93622567"
+    },
+    {
+      "name": "arcus_state3_morse_duration_audit_results.json",
+      "bytes": 171079,
+      "sha256": "6a9c2fdfc6ea3b4e9c6dbef543080171f7019753f5400bcc3a2d2a4202b65abd"
+    },
+    {
+      "name": "arcus_state3_notes.txt",
+      "bytes": 8507,
+      "sha256": "39d9742e581915707a707dc8b38e365022f336a044dc6cab4fcf66ce8050b9f2"
+    },
+    {
+      "name": "arcus_state3_projections.py",
+      "bytes": 3522,
+      "sha256": "6779d4b2580488dd1eab360a3c1e55159ab68c6e5ca1587c5fe05faef8349b56"
+    },
+    {
+      "name": "arcus_state3_projections_results.json",
+      "bytes": 4790547,
+      "sha256": "79c34b6fb35c4da8c41280025bc2b7c9b869ed52a01dc8e9171acf81b5b6cad2"
+    },
+    {
+      "name": "arcus_structure4_analysis.py",
+      "bytes": 7995,
+      "sha256": "fe33dc50cd42efae00c14f84fb04132b80c5f07dddcf5509ce22027b6c1dbe75"
+    },
+    {
+      "name": "arcus_structure4_notes.txt",
+      "bytes": 2901,
+      "sha256": "6b0e95cc581b585bc703345c3c46305e28841925d2349ff6e87c332194ddabb9"
+    },
+    {
+      "name": "arcus_structure4_results.json",
+      "bytes": 11009,
+      "sha256": "9d118c59d124a08b9d9193b5b08128996ab00f08604b59651ff5d336ada8edaf"
+    },
+    {
+      "name": "arcus_summary_verified.json",
+      "bytes": 2764,
+      "sha256": "3f764eeb57193e4cf5139756c7cfe48a4c47d0b7607b78ddcaad7f88355cb1f6"
+    },
+    {
+      "name": "arcus_timing4_analysis.py",
+      "bytes": 9024,
+      "sha256": "e497cb4b037f98e1f702cce7b5fc8c5f2a1f219f12781c43e3bb6bdf1a0bc46b"
+    },
+    {
+      "name": "arcus_timing4_notes.txt",
+      "bytes": 2294,
+      "sha256": "41c9b55772d6093e71c32da695ad5fcf63007b0c038cc0df94bd6317f377ba14"
+    },
+    {
+      "name": "arcus_timing4_observed.png",
+      "bytes": 162059,
+      "sha256": "55eac8fc068ecfb35547c79435b2b6bb63a9bba85689199048db2d65db42f392"
+    },
+    {
+      "name": "arcus_timing4_results.json",
+      "bytes": 692871,
+      "sha256": "b42bf9c357e02bd85e32165c1b9a32d1bf582e60c411bd1dac0c0aa7dbeaec59"
+    },
+    {
+      "name": "arcus_verified_link_corrections.json",
+      "bytes": 981,
+      "sha256": "fb24fb4e31e26c2cf1830cbe27268c279b7f055139e2fc73fd6dcfae51df0c93"
+    },
+    {
+      "name": "arcus_verify.mjs",
+      "bytes": 2849,
+      "sha256": "48b32cacaa24adb49c3dc293ce806ee76709ee76fcc50251d794ba995a591b48"
+    },
+    {
+      "name": "recording2_audio_analysis.json",
+      "bytes": 32386,
+      "sha256": "4c6a065e2223ccc52ee56094b6ff9f22841e43a6591699b4ad4af3254298ea08"
+    },
+    {
+      "name": "recording2_audio_character_timings.tsv",
+      "bytes": 5387,
+      "sha256": "82253a586d356fde453f7e8d0da4756f01aa435828081355bf0c8cfdd79a9201"
+    },
+    {
+      "name": "recording2_audio_finalize.py",
+      "bytes": 16295,
+      "sha256": "3b4c323032ee54baa492fb8ac160cba1e2e8305579cfb37262f8abbe75f1e9c3"
+    },
+    {
+      "name": "recording2_audio_notes.txt",
+      "bytes": 3186,
+      "sha256": "b33f9a54aeac66451eea533c0a61257d8eec0ad5c6b52aeaf574163adeda0b9c"
+    },
+    {
+      "name": "recording2_audio_pulse_timings.tsv",
+      "bytes": 27886,
+      "sha256": "1c0cf8a150d6143424b80e6b84f67c8a7662ffb2fd4e7228dedd047a91b55543"
+    },
+    {
+      "name": "recording2_audio_template_decode.py",
+      "bytes": 4773,
+      "sha256": "3887685932faa48d3916181137bb83c8324edcd82969d27158bc8b28ca78a223"
+    },
+    {
+      "name": "recording2_audio_template_independent.json",
+      "bytes": 83668,
+      "sha256": "7b43fe23c732dcc192daddbdf6adb01dd06c846aa1a660c8fb1430f7a451e849"
+    },
+    {
+      "name": "recording2_audio_waveform.png",
+      "bytes": 531527,
+      "sha256": "8c28c20701fbef8ae0a0f92562bc5660491f618d806336939f257be712848e0d"
+    },
+    {
+      "name": "recording2_root_timing.py",
+      "bytes": 4710,
+      "sha256": "c01202fe7280418b2326e1a3364a3dd721eab9614f8a1269d27cabd51575861b"
+    },
+    {
+      "name": "recording2_root_timing_results.json",
+      "bytes": 20983,
+      "sha256": "31baa65fc239507b932145f65852fbf87a050a85f22d74288b85bbdd7d686369"
+    },
+    {
+      "name": "recording2_signalcheck.py",
+      "bytes": 5229,
+      "sha256": "0965a8b90441c710e634bd16039b7dd0f89c746a3083427ca1263f4ca42f96ea"
+    },
+    {
+      "name": "recording2_signalcheck_notes.txt",
+      "bytes": 5688,
+      "sha256": "5f3a378957f4c9aef41721362ef2651c849978b612265b347113774413187c83"
+    },
+    {
+      "name": "recording2_signalcheck_results.json",
+      "bytes": 7313,
+      "sha256": "042be06e146d3136365a3e09769f6530b635daca7b3b95a323c2129df5cacebb"
+    },
+    {
+      "name": "recording2_signalcheck_tails.png",
+      "bytes": 482466,
+      "sha256": "04fd32197187e872229d336886a133b758ea8574a7f193427b8a5b6080bef7db"
+    },
+    {
+      "name": "recording2_validation.json",
+      "bytes": 6779,
+      "sha256": "6623b7cf3f73125a1e009e8fad53ac13c8269ff76c7621f72846f231eba00fba"
+    },
+    {
+      "name": "recording2_validation_build.py",
+      "bytes": 3860,
+      "sha256": "d8efa84db1c97fd4e2b1421910670cd64d0a6a60aa1082bb4012ad22c44d73e3"
+    },
+    {
+      "name": "recording2_visual_analyze.py",
+      "bytes": 6424,
+      "sha256": "a7f3db0577b341426fb8dcb1174c2d919601e044c50f1a0842d10bbe2cff9525"
+    },
+    {
+      "name": "recording2_visual_events.json",
+      "bytes": 11312,
+      "sha256": "cbb136c5331aad82cc91c7b1eff717fe97fe03bd874c63d15d6e4c59a2530a1b"
+    },
+    {
+      "name": "recording2_visual_grid_evidence.png",
+      "bytes": 110489,
+      "sha256": "b356dc55d2fef7dc5a3aae4c478a499af986d58e0d53d72408a9f7d73bbe385b"
+    },
+    {
+      "name": "recording2_visual_initial_decode.json",
+      "bytes": 3149,
+      "sha256": "a8ffc171deadcffb51f78535799950f44ee4523a1ac6d50c20c419d89bd48690"
+    },
+    {
+      "name": "recording2_visual_notes.txt",
+      "bytes": 4569,
+      "sha256": "df805c13f1d30ce32f873e58a8e698ffb7523855ad2b5b1fe2503e24b0e0f12f"
+    },
+    {
+      "name": "recording_all_audio_analysis.json",
+      "bytes": 1622449,
+      "sha256": "108f94847029387e224ab95ae0e214bdb9164cae57973d9d03dbb365f1964b02"
+    },
+    {
+      "name": "recording_all_audio_blocks_independent.json",
+      "bytes": 155417,
+      "sha256": "1510fc7f48ca103ce29caaccb2616cd5cecc5f0dae109b264829e76f68e16af3"
+    },
+    {
+      "name": "recording_all_audio_character_timings.tsv",
+      "bytes": 233127,
+      "sha256": "3abf4e2380dce0d255ea3e7ae7e708198fc29b603ff787737f15da5bcf828dd1"
+    },
+    {
+      "name": "recording_all_audio_decode.py",
+      "bytes": 7328,
+      "sha256": "08cbdcf85f7eb8ff4248c1e9bf610a127764d1260cba2202e55e9cc7b9a49ce4"
+    },
+    {
+      "name": "recording_all_audio_finalize.py",
+      "bytes": 15987,
+      "sha256": "873db5a325e6a079ec087b1bb8a82b247bd4cfea75ec04f53f3c8174f1fbd6b0"
+    },
+    {
+      "name": "recording_all_audio_independent.json",
+      "bytes": 4309615,
+      "sha256": "7bdd974e3f53f38819d72be15ad5d10d229bac1e6a5e628acfdc51256dcfdab0"
+    },
+    {
+      "name": "recording_all_audio_model_review.png",
+      "bytes": 578825,
+      "sha256": "9325be8bab6f2308ea760b4ff9d8560f1dedddd8e8f404d9e1e336accb60253e"
+    },
+    {
+      "name": "recording_all_audio_notes.txt",
+      "bytes": 11158,
+      "sha256": "66332807f7a92c75d6b6ce6efbe341f0a50815babdb90004301ead18ee98193d"
+    },
+    {
+      "name": "recording_all_audio_overview.png",
+      "bytes": 474396,
+      "sha256": "30d29da77d40bf3aefd71dde1e1988ee815bb6dcbc18b18425c273d698a39e30"
+    },
+    {
+      "name": "recording_all_audio_refine.py",
+      "bytes": 3865,
+      "sha256": "ca135d0a14492b092131340ef5a62819810f065a9ce7af72f8982d6251d00035"
+    },
+    {
+      "name": "recording_all_audio_refinement.json",
+      "bytes": 76443,
+      "sha256": "cfeec318c847169b1a916b4e094c43eecf4fe3a502b3bcf1fd8f1d68e4d50381"
+    },
+    {
+      "name": "recording_all_audio_unresolved_tails.png",
+      "bytes": 233418,
+      "sha256": "717d9cbc404a2bc39154bec21a3872b247af0c6540485d733f442a331332652a"
+    },
+    {
+      "name": "recording_all_audio_video_summary.tsv",
+      "bytes": 8809,
+      "sha256": "32966700ba79f59c6ecf46a3646fad9c9b5f4c084a2e309a4b57fa1f27c6d81c"
+    },
+    {
+      "name": "recording_all_validation.json",
+      "bytes": 483935,
+      "sha256": "64e07582d15a85b095e4e04a7041617cd098e117655c3c749291104d2773b98f"
+    },
+    {
+      "name": "recording_all_validation_build.py",
+      "bytes": 4679,
+      "sha256": "b1ccbd512db8803d89c164489a14f2511e5db0773d8d6ce466b9ab4276614d1c"
+    },
+    {
+      "name": "recording_all_verified_observations.json",
+      "bytes": 47805,
+      "sha256": "e4c990b3954f390198181dfe2b02ccb0f2568d502e72ffa2a7fccea41cf7af64"
+    },
+    {
+      "name": "recording_all_visual_align.py",
+      "bytes": 3796,
+      "sha256": "cb600d660a90f8711380bb9c250576417875e18e2d2dd6d127ccc59b27f70e67"
+    },
+    {
+      "name": "recording_all_visual_analysis.json",
+      "bytes": 584730,
+      "sha256": "000e0c1b3b2231aaa2626bce3c1422d815ee302f97e1638019d8a5c928f0a194"
+    },
+    {
+      "name": "recording_all_visual_evidence_01.png",
+      "bytes": 402225,
+      "sha256": "c884a17841d275140a010706dd83c52d189653246b5535b0fbc64a66415293da"
+    },
+    {
+      "name": "recording_all_visual_evidence_02.png",
+      "bytes": 413691,
+      "sha256": "4aaeeab3c1836eff45f9acea17efddc3ec1b2a77a0c2c78f27ef8857967b6eb2"
+    },
+    {
+      "name": "recording_all_visual_evidence_03.png",
+      "bytes": 414209,
+      "sha256": "6c3943c2843bed661ab7e5beadea44e670d60e6c8ccb731ef3152a4b51e5eaf6"
+    },
+    {
+      "name": "recording_all_visual_evidence_04.png",
+      "bytes": 427629,
+      "sha256": "5cd9884a4110c4396e1a585628d7a39f43f429439c98f86fb0df3b2ae79c7652"
+    },
+    {
+      "name": "recording_all_visual_evidence_05.png",
+      "bytes": 426598,
+      "sha256": "c9b8b2999e16beede3bd8f0c3d733b057c215f16e446cda076d6b8ffaaa9b21b"
+    },
+    {
+      "name": "recording_all_visual_evidence_06.png",
+      "bytes": 557169,
+      "sha256": "6ec46a7bc9ddfe2ad5db5bebb804dd97ce3cd5fa9886777b70b72270537f2cb8"
+    },
+    {
+      "name": "recording_all_visual_extract.py",
+      "bytes": 4720,
+      "sha256": "fe1ef5ca16fe442658c218a22a43dac1b17abc96ca22924d88edc61bb7fc9ccd"
+    },
+    {
+      "name": "recording_all_visual_finalize.py",
+      "bytes": 6029,
+      "sha256": "43bc983025e553903c9f65176dc1a809145042a0f249d66f6d0a1190ab27b7ee"
+    },
+    {
+      "name": "recording_all_visual_independent.json",
+      "bytes": 410427,
+      "sha256": "3d6e3f322acae3c4c1d9fb532c38eb2a9a3c05a098cc1e1de611d51051fafadc"
+    },
+    {
+      "name": "recording_all_visual_notes.txt",
+      "bytes": 6197,
+      "sha256": "3c9159fc04a7d3ccafc2a98df8e1eb1c69259dc19fecb5667d281efac2b8f274"
+    },
+    {
+      "name": "recording_all_visual_title_alignment_independent.json",
+      "bytes": 598463,
+      "sha256": "36cf806b6488562dfbfef7a3249581dc1dd79258933dfa531d8f5fd53d841d9d"
+    },
+    {
+      "name": "recording_audio_analysis.json",
+      "bytes": 51362,
+      "sha256": "c971282bdb6dcbbee41b651790b396db2f147763a88878a974f521667ee8c8c3"
+    },
+    {
+      "name": "recording_audio_analyze.py",
+      "bytes": 6694,
+      "sha256": "d952ec4e8c0ad13267172574ce7d04a94effd44d80302887651feabae067576d"
+    },
+    {
+      "name": "recording_audio_character_timings.tsv",
+      "bytes": 1261,
+      "sha256": "531307e7be205a2f954f32aa69b9c05de5525c9d6509ef0e34dc09c812effe34"
+    },
+    {
+      "name": "recording_audio_waveform.png",
+      "bytes": 543698,
+      "sha256": "6fc9d6418d67bfaec3ecf12be24aabafda55e5d6faa3f809b56cb0a5b726e574"
+    },
+    {
+      "name": "recording_validation.json",
+      "bytes": 5074,
+      "sha256": "c3051318cdc4385509bbe6d64e59f89b55a016eed72571a10fdaa7a020493883"
+    },
+    {
+      "name": "recording_validation_build.py",
+      "bytes": 1980,
+      "sha256": "0f9393806c1ab61dca411f1e52a86bdf60327698b9cdf0244883b0a43677df81"
+    },
+    {
+      "name": "recording_visual_analyze.py",
+      "bytes": 2061,
+      "sha256": "7bb560249da5e87c1720e89c695ae336a1af48b0ad8f0c6e1be4f959b52f9ae2"
+    },
+    {
+      "name": "recording_visual_events.json",
+      "bytes": 2469,
+      "sha256": "608bf3558c1b92e4bb4d56950c3094b04bc3f186f78f68f9a551907fc358c86d"
+    }
+  ]
+}

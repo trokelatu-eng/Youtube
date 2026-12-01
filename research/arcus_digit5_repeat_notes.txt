@@ -1,0 +1,43 @@
+ARCUS GRID: sechs Dezimalziffern als Wiederholungszahlen
+
+Die Spezifikation lag vor der Auswertung separat als JSON vor.
+Genau acht Formeln, 96 Videos, zwei Datenqualifikationen; keine zusätzliche Umcodierung und keine Klartextsuche.
+Daten: 576 geprüfte Bildtripel; 570 akzeptierte Morsetripel, davon 563 streng verwendbar (557 gewöhnlich vollständig identifiziert).
+Die strenge Variante maskiert nur Morsewerte; alle 576 geprüften Bildwerte bleiben verwendbar.
+
+Deutung: 000001 = Ereignis 6 einmal; 000002 = Ereignis 6 zweimal; 000010 = Ereignis 5 einmal; 000012 = Ereignis 5 einmal und Ereignis 6 zweimal.
+Bei 000001..000096 sind die ersten vier Gewichte immer 0. Diese Deutung verwendet deshalb ausschließlich die letzten beiden Ereignisse.
+Numerische Konvention: z = 7*(6*(Zeile-1)+Spaltenindex) + Farbindex, A..F = 0..5, ROYGBIV = 0..6. Sie ist eine Annahme, kein rekonstruiertes Urheberalphabet.
+
+Formeln: S_M und S_V = gewichtete Summe; D252/D256 = (S_V-S_M) modulo 252/256; W_XOR = S_M XOR S_V; X_M und X_V = Wiederholungs-XOR; X_PAIR = X_M XOR X_V.
+Bei Summen ignoriert Gewicht 0 ein unbekanntes Token; ein unbekanntes Token mit positivem Gewicht ergibt eine unbekannte Summe. Bei XOR heben sich auch unbekannte Tokens mit geradem Gewicht paarweise auf.
+
+Direkte ASCII-Lesung: je Video ein Ergebnis, Reihenfolge 000001..000096; druckbar sind 32..126. 127 ist DEL und nicht druckbar. Keine zusätzliche Reduktion der Rohsummen oder des Summen-XOR.
+
+Variante/Formel | bekannt | druckbar | Steuerzeichen | außerhalb 7-bit | verschiedene bekannte Werte | Min..Max
+akzeptiert/S_M | 90 | 1 | 0 | 89 | 85 | 112..3593
+akzeptiert/S_V | 96 | 6 | 1 | 89 | 93 | 4..3843
+akzeptiert/D252 | 90 | 33 | 13 | 44 | 70 | 0..250
+akzeptiert/D256 | 90 | 35 | 9 | 46 | 75 | 3..255
+akzeptiert/W_XOR | 90 | 5 | 1 | 84 | 88 | 3..4031
+akzeptiert/X_M | 93 | 22 | 31 | 40 | 63 | 0..254
+akzeptiert/X_V | 96 | 31 | 33 | 32 | 63 | 0..248
+akzeptiert/X_PAIR | 93 | 20 | 32 | 41 | 64 | 0..255
+streng/S_M | 83 | 1 | 0 | 82 | 79 | 112..3593
+streng/S_V | 96 | 6 | 1 | 89 | 93 | 4..3843
+streng/D252 | 83 | 32 | 12 | 39 | 66 | 0..250
+streng/D256 | 83 | 34 | 9 | 40 | 70 | 3..250
+streng/W_XOR | 83 | 5 | 1 | 77 | 81 | 3..4031
+streng/X_M | 90 | 22 | 30 | 38 | 61 | 0..254
+streng/X_V | 96 | 31 | 33 | 32 | 63 | 0..248
+streng/X_PAIR | 90 | 19 | 32 | 39 | 62 | 0..255
+
+Alle acht festgelegten Ausgaben enthalten bereits bei bekannten Werten nicht druckbare Zeichen bzw. Werte außerhalb von 7-bit-ASCII. Daher ergibt keine die vollständige Nachricht aus 96 direkt druckbaren ASCII-Zeichen. Unsichere Enden können diese bekannten Gegenbeispiele nicht reparieren.
+Das ist keine Widerlegung von Gewichtungen als Zwischenstufe, anderer Alphabete, Codebüchern oder zustandsabhängigen Wiederholungen.
+
+XOR-Invariante: x XOR x = 0. Gerade Wiederholungszahl -> 0, ungerade -> x. Das gilt auch bei unbekanntem x und unabhängig von einer fest gewählten numerischen Symbolcodierung.
+24 Titel haben ausschließlich gerade Ziffern: 000002, 000004, 000006, 000008, 000020, 000022, 000024, 000026, 000028, 000040, 000042, 000044, 000046, 000048, 000060, 000062, 000064, 000066, 000068, 000080, 000082, 000084, 000086, 000088.
+Alle 24 ergeben X_M = X_V = X_PAIR = 0, in beiden Datenvarianten. Eine alleinige Wiederholungs-XOR-Ausgabe kann damit höchstens 73 verschiedene Labels für 96 Videos liefern, also keine eindeutige Zuordnung zu 96 Codebuchzeichen.
+Bei Video 000002 ist die letzte Morsefarbe unbekannt: S_M bleibt unbekannt, X_M ist trotzdem bewiesen 0.
+
+Alle 96 Einzelwerte, Status und Belege stehen im Ergebnis-JSON. Die ursprüngliche CSV blieb unverändert. Kein frischer Holdout: ausgewertet wurden die bekannten Daten.

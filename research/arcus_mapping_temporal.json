@@ -1,0 +1,572 @@
+{
+  "windows": [
+    {
+      "start": 1,
+      "end": 12,
+      "records": 72,
+      "uniqueMorse": 52,
+      "predicted": 20,
+      "lastCorrect": 14,
+      "majorityCorrect": 14,
+      "observed": {
+        "repeatedPairs": 25,
+        "exact": 18,
+        "coords": 23,
+        "color": 18
+      },
+      "null": {
+        "iterations": 10000,
+        "atLeastExact": 0,
+        "atLeastCoords": 0,
+        "meanExact": 0.2526,
+        "meanCoords": 0.7285
+      }
+    },
+    {
+      "start": 13,
+      "end": 24,
+      "records": 72,
+      "uniqueMorse": 56,
+      "predicted": 16,
+      "lastCorrect": 1,
+      "majorityCorrect": 1,
+      "observed": {
+        "repeatedPairs": 18,
+        "exact": 1,
+        "coords": 6,
+        "color": 3
+      },
+      "null": {
+        "iterations": 10000,
+        "atLeastExact": 886,
+        "atLeastCoords": 0,
+        "meanExact": 0.0922,
+        "meanCoords": 0.4927
+      }
+    },
+    {
+      "start": 25,
+      "end": 36,
+      "records": 72,
+      "uniqueMorse": 57,
+      "predicted": 15,
+      "lastCorrect": 2,
+      "majorityCorrect": 2,
+      "observed": {
+        "repeatedPairs": 16,
+        "exact": 2,
+        "coords": 3,
+        "color": 2
+      },
+      "null": {
+        "iterations": 10000,
+        "atLeastExact": 19,
+        "atLeastCoords": 71,
+        "meanExact": 0.064,
+        "meanCoords": 0.3858
+      }
+    },
+    {
+      "start": 37,
+      "end": 48,
+      "records": 72,
+      "uniqueMorse": 64,
+      "predicted": 8,
+      "lastCorrect": 0,
+      "majorityCorrect": 0,
+      "observed": {
+        "repeatedPairs": 8,
+        "exact": 0,
+        "coords": 0,
+        "color": 1
+      },
+      "null": {
+        "iterations": 10000,
+        "atLeastExact": 10000,
+        "atLeastCoords": 10000,
+        "meanExact": 0.0239,
+        "meanCoords": 0.246
+      }
+    },
+    {
+      "start": 49,
+      "end": 60,
+      "records": 72,
+      "uniqueMorse": 56,
+      "predicted": 16,
+      "lastCorrect": 0,
+      "majorityCorrect": 1,
+      "observed": {
+        "repeatedPairs": 20,
+        "exact": 2,
+        "coords": 3,
+        "color": 5
+      },
+      "null": {
+        "iterations": 10000,
+        "atLeastExact": 83,
+        "atLeastCoords": 168,
+        "meanExact": 0.157,
+        "meanCoords": 0.5551
+      }
+    },
+    {
+      "start": 61,
+      "end": 72,
+      "records": 72,
+      "uniqueMorse": 60,
+      "predicted": 12,
+      "lastCorrect": 0,
+      "majorityCorrect": 0,
+      "observed": {
+        "repeatedPairs": 15,
+        "exact": 0,
+        "coords": 3,
+        "color": 1
+      },
+      "null": {
+        "iterations": 10000,
+        "atLeastExact": 10000,
+        "atLeastCoords": 189,
+        "meanExact": 0.0934,
+        "meanCoords": 0.5598
+      }
+    },
+    {
+      "start": 73,
+      "end": 84,
+      "records": 72,
+      "uniqueMorse": 60,
+      "predicted": 12,
+      "lastCorrect": 0,
+      "majorityCorrect": 0,
+      "observed": {
+        "repeatedPairs": 14,
+        "exact": 0,
+        "coords": 1,
+        "color": 2
+      },
+      "null": {
+        "iterations": 10000,
+        "atLeastExact": 10000,
+        "atLeastCoords": 3298,
+        "meanExact": 0.052,
+        "meanCoords": 0.3912
+      }
+    },
+    {
+      "start": 85,
+      "end": 96,
+      "records": 72,
+      "uniqueMorse": 62,
+      "predicted": 10,
+      "lastCorrect": 0,
+      "majorityCorrect": 0,
+      "observed": {
+        "repeatedPairs": 13,
+        "exact": 0,
+        "coords": 0,
+        "color": 3
+      },
+      "null": {
+        "iterations": 10000,
+        "atLeastExact": 10000,
+        "atLeastCoords": 10000,
+        "meanExact": 0.0683,
+        "meanCoords": 0.367
+      }
+    }
+  ],
+  "lags": [
+    {
+      "start": 1,
+      "end": 12,
+      "best": [
+        {
+          "lag": 0,
+          "n": 72,
+          "repeatedPairs": 25,
+          "exact": 18,
+          "coords": 23,
+          "color": 18,
+          "ratio": 0.72
+        },
+        {
+          "lag": -43,
+          "n": 29,
+          "repeatedPairs": 5,
+          "exact": 1,
+          "coords": 1,
+          "color": 1,
+          "ratio": 0.2
+        },
+        {
+          "lag": -38,
+          "n": 34,
+          "repeatedPairs": 8,
+          "exact": 1,
+          "coords": 1,
+          "color": 3,
+          "ratio": 0.125
+        },
+        {
+          "lag": -37,
+          "n": 35,
+          "repeatedPairs": 8,
+          "exact": 1,
+          "coords": 1,
+          "color": 1,
+          "ratio": 0.125
+        },
+        {
+          "lag": -18,
+          "n": 54,
+          "repeatedPairs": 11,
+          "exact": 1,
+          "coords": 1,
+          "color": 1,
+          "ratio": 0.09090909090909091
+        },
+        {
+          "lag": 4,
+          "n": 72,
+          "repeatedPairs": 25,
+          "exact": 2,
+          "coords": 2,
+          "color": 5,
+          "ratio": 0.08
+        },
+        {
+          "lag": -5,
+          "n": 67,
+          "repeatedPairs": 19,
+          "exact": 1,
+          "coords": 1,
+          "color": 2,
+          "ratio": 0.05263157894736842
+        },
+        {
+          "lag": -4,
+          "n": 68,
+          "repeatedPairs": 20,
+          "exact": 1,
+          "coords": 2,
+          "color": 5,
+          "ratio": 0.05
+        }
+      ]
+    },
+    {
+      "start": 13,
+      "end": 24,
+      "best": [
+        {
+          "lag": 29,
+          "n": 72,
+          "repeatedPairs": 18,
+          "exact": 2,
+          "coords": 2,
+          "color": 3,
+          "ratio": 0.1111111111111111
+        },
+        {
+          "lag": -59,
+          "n": 72,
+          "repeatedPairs": 18,
+          "exact": 1,
+          "coords": 1,
+          "color": 5,
+          "ratio": 0.05555555555555555
+        },
+        {
+          "lag": -57,
+          "n": 72,
+          "repeatedPairs": 18,
+          "exact": 1,
+          "coords": 1,
+          "color": 5,
+          "ratio": 0.05555555555555555
+        },
+        {
+          "lag": -52,
+          "n": 72,
+          "repeatedPairs": 18,
+          "exact": 1,
+          "coords": 2,
+          "color": 3,
+          "ratio": 0.05555555555555555
+        },
+        {
+          "lag": -34,
+          "n": 72,
+          "repeatedPairs": 18,
+          "exact": 1,
+          "coords": 1,
+          "color": 1,
+          "ratio": 0.05555555555555555
+        },
+        {
+          "lag": -20,
+          "n": 72,
+          "repeatedPairs": 18,
+          "exact": 1,
+          "coords": 1,
+          "color": 2,
+          "ratio": 0.05555555555555555
+        },
+        {
+          "lag": -14,
+          "n": 72,
+          "repeatedPairs": 18,
+          "exact": 1,
+          "coords": 1,
+          "color": 3,
+          "ratio": 0.05555555555555555
+        },
+        {
+          "lag": -10,
+          "n": 72,
+          "repeatedPairs": 18,
+          "exact": 1,
+          "coords": 1,
+          "color": 1,
+          "ratio": 0.05555555555555555
+        }
+      ]
+    },
+    {
+      "start": 25,
+      "end": 48,
+      "best": [
+        {
+          "lag": -21,
+          "n": 144,
+          "repeatedPairs": 41,
+          "exact": 2,
+          "coords": 2,
+          "color": 6,
+          "ratio": 0.04878048780487805
+        },
+        {
+          "lag": 0,
+          "n": 144,
+          "repeatedPairs": 41,
+          "exact": 2,
+          "coords": 3,
+          "color": 7,
+          "ratio": 0.04878048780487805
+        },
+        {
+          "lag": 55,
+          "n": 144,
+          "repeatedPairs": 41,
+          "exact": 2,
+          "coords": 2,
+          "color": 8,
+          "ratio": 0.04878048780487805
+        },
+        {
+          "lag": -60,
+          "n": 144,
+          "repeatedPairs": 41,
+          "exact": 1,
+          "coords": 3,
+          "color": 4,
+          "ratio": 0.024390243902439025
+        },
+        {
+          "lag": -25,
+          "n": 144,
+          "repeatedPairs": 41,
+          "exact": 1,
+          "coords": 2,
+          "color": 11,
+          "ratio": 0.024390243902439025
+        },
+        {
+          "lag": -23,
+          "n": 144,
+          "repeatedPairs": 41,
+          "exact": 1,
+          "coords": 1,
+          "color": 8,
+          "ratio": 0.024390243902439025
+        },
+        {
+          "lag": -19,
+          "n": 144,
+          "repeatedPairs": 41,
+          "exact": 1,
+          "coords": 1,
+          "color": 7,
+          "ratio": 0.024390243902439025
+        },
+        {
+          "lag": 4,
+          "n": 144,
+          "repeatedPairs": 41,
+          "exact": 1,
+          "coords": 2,
+          "color": 6,
+          "ratio": 0.024390243902439025
+        }
+      ]
+    },
+    {
+      "start": 49,
+      "end": 96,
+      "best": [
+        {
+          "lag": 0,
+          "n": 288,
+          "repeatedPairs": 224,
+          "exact": 8,
+          "coords": 30,
+          "color": 46,
+          "ratio": 0.03571428571428571
+        },
+        {
+          "lag": 47,
+          "n": 241,
+          "repeatedPairs": 162,
+          "exact": 5,
+          "coords": 11,
+          "color": 25,
+          "ratio": 0.030864197530864196
+        },
+        {
+          "lag": 33,
+          "n": 255,
+          "repeatedPairs": 177,
+          "exact": 4,
+          "coords": 7,
+          "color": 30,
+          "ratio": 0.022598870056497175
+        },
+        {
+          "lag": -12,
+          "n": 288,
+          "repeatedPairs": 224,
+          "exact": 5,
+          "coords": 15,
+          "color": 33,
+          "ratio": 0.022321428571428572
+        },
+        {
+          "lag": 57,
+          "n": 231,
+          "repeatedPairs": 147,
+          "exact": 3,
+          "coords": 5,
+          "color": 28,
+          "ratio": 0.02040816326530612
+        },
+        {
+          "lag": 45,
+          "n": 243,
+          "repeatedPairs": 163,
+          "exact": 3,
+          "coords": 5,
+          "color": 29,
+          "ratio": 0.018404907975460124
+        },
+        {
+          "lag": 3,
+          "n": 285,
+          "repeatedPairs": 221,
+          "exact": 4,
+          "coords": 6,
+          "color": 34,
+          "ratio": 0.01809954751131222
+        },
+        {
+          "lag": -54,
+          "n": 288,
+          "repeatedPairs": 224,
+          "exact": 4,
+          "coords": 11,
+          "color": 33,
+          "ratio": 0.017857142857142856
+        }
+      ]
+    },
+    {
+      "start": 13,
+      "end": 96,
+      "best": [
+        {
+          "lag": 0,
+          "n": 504,
+          "repeatedPairs": 634,
+          "exact": 31,
+          "coords": 87,
+          "color": 112,
+          "ratio": 0.04889589905362776
+        },
+        {
+          "lag": 47,
+          "n": 457,
+          "repeatedPairs": 522,
+          "exact": 9,
+          "coords": 27,
+          "color": 76,
+          "ratio": 0.017241379310344827
+        },
+        {
+          "lag": 33,
+          "n": 471,
+          "repeatedPairs": 555,
+          "exact": 9,
+          "coords": 24,
+          "color": 82,
+          "ratio": 0.016216216216216217
+        },
+        {
+          "lag": 1,
+          "n": 503,
+          "repeatedPairs": 632,
+          "exact": 8,
+          "coords": 26,
+          "color": 104,
+          "ratio": 0.012658227848101266
+        },
+        {
+          "lag": -21,
+          "n": 504,
+          "repeatedPairs": 634,
+          "exact": 8,
+          "coords": 26,
+          "color": 83,
+          "ratio": 0.012618296529968454
+        },
+        {
+          "lag": 57,
+          "n": 447,
+          "repeatedPairs": 499,
+          "exact": 6,
+          "coords": 21,
+          "color": 65,
+          "ratio": 0.012024048096192385
+        },
+        {
+          "lag": 55,
+          "n": 449,
+          "repeatedPairs": 502,
+          "exact": 6,
+          "coords": 27,
+          "color": 71,
+          "ratio": 0.01195219123505976
+        },
+        {
+          "lag": 42,
+          "n": 462,
+          "repeatedPairs": 535,
+          "exact": 6,
+          "coords": 19,
+          "color": 89,
+          "ratio": 0.011214953271028037
+        }
+      ]
+    }
+  ]
+}

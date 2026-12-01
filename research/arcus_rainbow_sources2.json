@@ -1,0 +1,190 @@
+{
+  "task": "Arcus Grid: historically available rainbow-table and Latin/quasigroup mechanisms, primary-source check",
+  "date": "2026-11-30",
+  "status": "Mechanisms identified for falsifiable tests; no cipher identification or creator corroboration established.",
+  "sources": [
+    {
+      "id": "oechslin2003",
+      "title": "Making a Faster Cryptanalytic Time-Memory Trade-Off",
+      "author": "Philippe Oechslin",
+      "year": 2003,
+      "urls": ["https://www.iacr.org/archive/crypto2003/27290615/27290615.pdf", "https://infoscience.epfl.ch/record/99512/files/Oech03.pdf"],
+      "refs": ["turn270502390search7", "turn153133438search6", "turn153133438search7"],
+      "access": "Primary paper text returned in search indexing. Direct IACR open returned 403; EPFL direct open redirected to inaccessible signed download. Do not claim the full PDF was opened successfully.",
+      "source_evidence": "Rainbow tables use fixed-length chains with a different reduction function for each successive column. Chain collisions in the same column merge, yielding identical endpoints; collisions in different columns need not merge. Only chain starts and ends need be stored. The original paper applies the method to known-plaintext key recovery and password-hash inversion.",
+      "testable_inference": [
+        "With a fixed underlying map H and column reduction R_j, x_(j+1) = R_j(H(x_j)). Same complete state at the same column must give the same next state and future tail.",
+        "A direct interpretation of each six-event video as one chain therefore predicts column-conditioned deterministic transitions. A global map is too restrictive because column functions differ.",
+        "If the two simultaneous observed channels represent alternating intermediate states, adjacency should connect the end of one displayed step to the beginning of the next, either literally or by a fixed alphabet bijection.",
+        "A deterministic contradiction survives any fixed injective renaming of the observed full-state symbols. A hidden projection, omitted state, per-video key, or different segmentation changes the tested model and is not excluded by that contradiction.",
+        "Seven colors and six steps could inspire a seven-node/six-edge path test, but Oechslin's method does not require the seven visible rainbow colors. This is a separate puzzle-specific hypothesis, not a feature supplied by the source."
+      ],
+      "fit_assessment": "Historically possible. No observed hash, known reduction, chain structure, or creator claim currently connects it to Arcus Grid. Rainbow tables are a precomputation/inversion structure, not by themselves a text cipher or instruction to read last symbols."
+    },
+    {
+      "id": "avoine2013",
+      "title": "Using Several Reduction Functions (Oechslin, 2003)",
+      "author": "Gildas Avoine, researcher-authored lecture slides",
+      "year": 2013,
+      "url": "https://sites.uclouvain.be/security/download/slides/Avoine-2013-kent-slides.pdf",
+      "refs": ["turn270502390search8"],
+      "access": "Indexed primary teaching material; direct open returned 500.",
+      "source_evidence": "Explicitly gives h:A->B, arbitrary reductions R_i:B->A, and f_i=R_i composed with h, with a different reduction per column.",
+      "role": "Independent corroboration of the exact mathematical column-conditioned mechanism; not evidence about the puzzle."
+    },
+    {
+      "id": "markovski_quasigroup2004",
+      "title": "Classification of Quasigroups by Random Walk on Torus, in IJCAR 2004 workshop proceedings",
+      "authors": "Smile Markovski, Danilo Gligoroski, Jasen Markovski",
+      "year": 2004,
+      "url": "https://strathprints.strath.ac.uk/32301/1/10.1.1.114.3532.pdf",
+      "refs": ["turn213973028view0", "turn747219777view4", "turn747219777view5"],
+      "location": "Quasigroup paper starts on printed page 91; formulas printed pp.92-93, PDF pages93-94 (zero-based tool numbering).",
+      "access": "Full proceedings PDF opened successfully, formula found in text.",
+      "source_evidence": "A finite quasigroup multiplication table is a Latin square. With b_0=l, the paper defines b_(i+1)=b_i*a_(i+1) and the opposite-order variant b_(i+1)=a_(i+1)*b_i. The paper also composes multiple e-transformations. Quasigroup left and right cancellation mean fixing either operand gives a permutation.",
+      "testable_inference": [
+        "Test visual as output b and Morse as input a, and vice versa, using the previous output as the first operand. A leader affects only the first event of a single pass, so all later events provide direct constraints without guessing leaders.",
+        "The observed operand-pair must never demand two different outputs; fixing either operand and varying the other cannot collide in output. These are necessary Latin-table conditions, testable without enumerating every possible Latin square.",
+        "Apply the constraints separately to 6-symbol axes, 7 colors, 36 coordinates, or 252 full tuples only where both operands and output have the same alphabet size. Dropping tuple components introduces a distinct projection hypothesis.",
+        "Passing consistency and cancellation is only a necessary condition; a partial table may still fail to extend to a complete Latin square. A large alphabet with sparse repeats can pass weakly by underconstraint.",
+        "A failed single-pass test does not reject compositions, keyed switching between squares, or unobserved intermediates."
+      ],
+      "fit_assessment": "Provides a genuine historical dynamic Latin-square alternative to fixed cell-color maps. No source ties it to Arcus Grid; data agent owns actual tests."
+    },
+    {
+      "id": "gligoroski2004",
+      "title": "Stream cipher based on quasigroup string transformations in Z_p*",
+      "author": "Danilo Gligoroski",
+      "year": 2004,
+      "urls": ["https://arxiv.org/abs/cs/0403043", "https://arxiv.org/html/cs/0403043v2"],
+      "refs": ["turn213973028view1", "turn747219777view3"],
+      "access": "Author-submitted abstract and full HTML opened successfully.",
+      "source_evidence": "Submission March30 2004, revised April22 2004. Constructs a stream cipher from quasigroup transformations over the nonzero residues of a large prime field.",
+      "fit_assessment": "Confirms such mechanisms predate2014. The actual large-prime design supplies no special explanation for 6x6 coordinates or seven colors; useful as historical context only."
+    },
+    {
+      "id": "edon80_primary_analysis",
+      "title": "A note on the Edon80 S-box",
+      "author": "T. E. Bjorstad, University of Bergen",
+      "url": "https://www.ii.uib.no/~tor/pdf/edon.pdf",
+      "refs": ["turn428584769search7", "turn340046513view2"],
+      "access": "Four-page researcher paper opened successfully.",
+      "source_evidence": "Edon80 has80 pipeline stages, each selecting one of four order4 quasigroups and updating two state bits from previous state/input. The paper references original Edon80 eSTREAM Report2005/007. It prints all four4x4 tables.",
+      "fit_assessment": "Actual alphabet size4, four table choices and80 stages do not match the observed6x6/seven-color format. Do not identify Edon80 from the shared Latin-square vocabulary. The576 possible order4 quasigroups matching576 observed events is an unsupported numerical coincidence without an enumeration mechanism."
+    },
+    {
+      "id": "grc_off_the_grid",
+      "title": "How to use Off The Grid",
+      "author": "Steve Gibson / Gibson Research Corporation",
+      "url": "https://www.grc.com/otg/operation.htm",
+      "refs": ["turn153133438search4", "turn340046513view1"],
+      "access": "Creator documentation opened successfully; search publication metadata places page in2011, with exact original launch date not independently inspected.",
+      "source_evidence": "Uses a26x26 Latin square as a state machine. Locates successive input letters by alternating row/column lookup, first follows six input characters to seed a start, then emits two letters beyond each target along the direction of travel with wrapping and a repeated-cell exception. The author's experimentation workbench covers3x3 through6x6 squares.",
+      "testable_inference": [
+        "A plain path of literal displayed cells should alternately share a row then a column (or the reverse). A fixed coordinate translation/reflection preserves axis-aligned same-row/same-column relations.",
+        "If Morse coordinates are target cells and visual coordinates are successive overshoot cells, same-event points should be aligned on one axis with an appropriate fixed offset, and the next step should switch axes.",
+        "These tests only address literal path/target/output interpretations. Arbitrary hidden relabeling can erase geometric predicates and is a substantially less constrained model."
+      ],
+      "fit_assessment": "Potential conceptual analogy for remembered grid position, but the original26-symbol alphabet and two outputs per input give a poor direct fit. The six-character seeding rule alone is not evidence that six-event videos use this system."
+    }
+  ],
+  "puzzle_source_search": {
+    "queries": ["Arcus Grid Latin", "Arcus Grid Latin square", "Arcus Grid rainbow", "Arcus Grid rainbow table", "Arcus Grid square", "Arcus Grid site:reddit.com", "UCuLI-e6_R5Zg7xc3wpoe03w", "arcusgrid7117", "A Latin square is a square array Arcus"],
+    "finding": "No indexed creator statement on the name and no detailed original Arcus Latin-square/rainbow-table attempt found in this bounded search. This is not a claim that none exists, especially in private/deleted discussion.",
+    "sources": [
+      {
+        "url": "https://puzzling.stackexchange.com/questions/129528/strange-unsolved-cipher-on-youtube-from-2014",
+        "refs": ["turn747219777view0", "turn371149794view0"],
+        "observation": "Opened question gives first10 transcripts, Polybius attempt unsuccessful, comment Feb27 2025 suggests XOR. No answer text present in retrieved page. A separate tag-list search snippet claims oneanswer; treat that conflicting index metadata cautiously rather than announcing a new solution."
+      },
+      {
+        "url": "https://www.reddit.com/r/InternetMysteries/comments/1h61cfn",
+        "refs": ["turn239178237reddit5"],
+        "observation": "Participant retrospective reports transcription and unsuccessful approaches; distinguishes recollection of earlier events from direct creator evidence. Search returned post text; direct open disabled."
+      },
+      {
+        "url": "https://www.reddit.com/r/adventofcode/comments/xidzkr",
+        "refs": ["turn239178237reddit6"],
+        "observation": "2022 participant call documents96 videos,6 flashes, A-F/1-6/ROYGBIV transcription, team needing ideas. Comments recognize rainbow colors and speculate on24x24 image; no worked Latin or rainbow-table mechanism in retrieved text. Direct open disabled."
+      },
+      {
+        "url": "https://www.reddit.com/r/ARG/comments/1h6rw6b",
+        "refs": ["turn239178237reddit7"],
+        "observation": "2024 parallel participant summary; no claimed solution."
+      }
+    ]
+  },
+  "wdm_followup": {
+    "question": "Could fiber optics / wavelength-division multiplexing have been known to the puzzle creator in2014?",
+    "answer": "Yes. Optical-fiber telecommunications and WDM were established well before2014. This verifies historical availability only, not a connection to Arcus Grid.",
+    "history": [
+      {
+        "date": "1970",
+        "claim": "Corning researchers Robert Maurer, Peter Schultz and Donald Keck produced the first low-loss optical fiber for telecommunications use.",
+        "url": "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-basics/lesson-in-a-box.html",
+        "refs": ["turn383520053search1"],
+        "source_type": "Manufacturer's account of its own research history; search-index text obtained, direct page open timed out."
+      },
+      {
+        "date": "1990s",
+        "claim": "Corning's industry timeline describes AT&T deploying WDM in the period around the mid1990s, transmitting multiple wavelengths simultaneously to raise capacity.",
+        "url": "https://www.corning.com/worldwide/en/markets/Optical-Communications-Market/streamlined-connectivity/timeline-1995.html",
+        "refs": ["turn301207810search2"],
+        "source_type": "First-party optical-fiber manufacturer industry timeline; do not convert its approximate chronology into an exact invention date."
+      },
+      {
+        "date": "2002-06-13",
+        "claim": "ITU approved G.694.1, Spectral grids for WDM applications: DWDM frequency grid. The grid is anchored at193.1THz and supports channel spacings from12.5GHz to100GHz and wider.",
+        "url": "https://www.itu.int/ITU-T/recommendations/rec.aspx?lang=en&rec=6051",
+        "refs": ["turn771433873view0"],
+        "source_type": "Standards publisher, successful direct open. Historical edition; its later supersession does not affect its relevance to availability in2014."
+      },
+      {
+        "date": "2003-12-14",
+        "claim": "ITU approved the revised G.694.2 CWDM grid. Table1 lists18 nominal central wavelengths from1271nm to1611nm at20nm spacing, and explicitly treats table endpoints as illustrative.",
+        "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-G.694.2-200312-I!!PDF-E&lang=e&type=items",
+        "database_url": "https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=7057",
+        "refs": ["turn301207810view0", "turn771433873search6", "turn771433873search0"],
+        "source_type": "Original standard PDF, successful direct open. Edition dating and table provide contemporary pre2014 evidence."
+      },
+      {
+        "date": "2004-05",
+        "claim": "An ITU CWDM brochure explicitly dated05.2004 lists4,8,12,and16-wavelength applications and gives examples with2,6,8,and16 channels/wavelengths. It also documents1310nm/1550nm transmission regions.",
+        "url": "https://www.itu.int/dms_pub/itu-t/oth/0B/04/T0B040000150009PDFE.pdf",
+        "refs": ["turn383520053view0", "turn771433873search7"],
+        "source_type": "Contemporaneous standards-organization brochure, two-page PDF successfully opened. Best concise evidence that multiple channel counts existed a decade before Arcus Grid."
+      }
+    ],
+    "wavelengths_and_channel_counts": {
+      "primary_vendor_confirmation": {
+        "url": "https://www.corning.com/oem-solutions/worldwide/en/home/products-solutions/optical-communication-components/wavelength-management/cwdm-dwdm/spectramux-cwdm.html",
+        "refs": ["turn301207810view1", "turn771433873search2"],
+        "evidence": "Current manufacturer documentation describes CWDM mux/demux modules covering1270–1610nm, with4,8,and16-channel variants and custom channel plans.",
+        "limit": "Corroborates physical mechanism and variable channel counts; do not use this undated current product page as proof a particular product model existed in2014."
+      },
+      "infrared_confirmation": {
+        "url": "https://www.ciena.com/insights/what-is/What-Is-WDM.html",
+        "refs": ["turn897460685search0"],
+        "evidence": "Optical-networking manufacturer Ciena explains multiplexing several wavelengths on one fiber and describes near-infrared LED pulses in1980s fiber-optic data modems. Its introductory discussion spans early systems including some visible wavelengths, so do not claim every optical-fiber application necessarily uses infrared."
+      },
+      "spectrum_reference": {
+        "url": "https://science.nasa.gov/mission/webb/faqs-full/",
+        "refs": ["turn897460685search4"],
+        "evidence": "NASA explains that infrared is beyond visible red and uses the astronomical near-infrared range0.7–5micrometers. The documented CWDM range1.271–1.611micrometers lies inside it.",
+        "limit": "The subdivisions of infrared vary between technical disciplines. For a concise answer, 'unsichtbares Infrarot' avoids suggesting one universal near-infrared boundary."
+      },
+      "inference": "ROYGBIV is not a physically required channel alphabet or a requirement for seven WDM channels. The standard's wavelengths are outside the visible rainbow, and documented applications use several different channel counts. Diagrams can assign visible colors to distinguish these channels; such drawing colors must not be mistaken for the actual light color."
+    },
+    "puzzle_fit": {
+      "supported": "The idea was technologically and historically available to a2014 creator.",
+      "not_supported": "No source ties the creator or puzzle to telecom, WDM, an ITU grid, or a specific wavelength/channel assignment. Neither seven colors nor the word grid establishes this connection.",
+      "bounded_test": "As a deliberately simple multiplex/demultiplex analogy, split the observations into seven color-labelled substreams and check ordering/coordinate consistency. Ordinary mux/demux alone combines or separates wavelengths; observed color conversion would need an extra explicit wavelength-conversion or different-symbol-role hypothesis. This is a deduction from the mechanism, not creator evidence.",
+      "communication": "Sent the no-required-seven-channels conclusion and the limited per-color stream inference to rainbow_structure_round2."
+    }
+  },
+  "communications": [
+    "Sent column-dependent deterministic transition and tail-merging predictions to rainbow_structure_round2.",
+    "Sent quasigroup e-transform recurrence and cancellation tests to latin_dynamic_round2.",
+    "No external communication performed; no media fetched."
+  ]
+}

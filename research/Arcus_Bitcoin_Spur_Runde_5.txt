@@ -1,0 +1,222 @@
+ARCUS GRID – BITCOIN-BLÖCKE ALS DATENQUELLE
+Stand: 1. Dezember 2026 (Europe/Berlin). Untersuchung für Tobi / Kai.
+
+ERGEBNIS
+Tobis Vorschlag wurde konkret überprüft: Video n verweist auf Bitcoin-
+Blockhöhe n, Koordinaten wählen Daten aus und Farben liefern zusätzliche
+Adressen oder Rechenbefehle. Die Blöcke 1–96 sind zeitlich verfügbar und
+als externe Datenquelle verwendbar. Die unten beschriebenen unmittelbaren
+Base36-, Hash-Auslese- und Einzelbyte-Schlüsselmodelle liefern jedoch keine
+Entschlüsselung. Ein Bitcoin-Bezug des Rätselerstellers ist nicht belegt.
+Der negative Befund bezieht sich auf festgelegte Regeln, nicht auf jede
+denkbare Verwendung einer Blockchain.
+
+1. TATSÄCHLICHE BLOCKDATEN
+Die öffentlichen Bitcoin-Mainnet-Daten der Höhen 0–96 wurden über zehn
+Blockstream-Esplora-Abfragen geladen. Genesisblock 0 dient der Kettenkontrolle;
+die Auslesetests verwenden ausschließlich Höhe 1–96 für Video 1–96.
+
+Aus Version, vorherigem Hash, Merkle-Root, Zeit, nBits und Nonce wurde jeder
+80-Byte-Header rekonstruiert. Doppeltes SHA-256 reproduziert alle 97 angegebenen
+Blockhashes. Alle 96 Verknüpfungen zum Vorgänger und die 97 Zielwertprüfungen
+stimmen. Das verifiziert die gelesenen Header und ihre gegenseitigen Links,
+ersetzt aber keine eigene vollständige Transaktionsvalidierung aller Blöcke.
+
+  Block 1:  9. Januar 2009, 02:54:25 UTC.
+  Block 96: 11. Januar 2009, 06:59:45 UTC.
+
+In allen 96 untersuchten Blöcken sind:
+  Version = 1.
+  nBits = 486604799 = 0x1d00ffff.
+  Transaktionszahl = 1.
+Die Blockgrößen sind 215 oder 216 Bytes. Version und nBits liefern in diesem
+Abschnitt allein keine unterschiedlichen Schlüssel je Video. Hashes,
+Zeitstempel und Nonce unterscheiden sich dagegen. Da jeder Block nur seine
+Coinbase-Transaktion enthält, ist deren TXID zugleich die Merkle-Root.
+
+Dateien: arcus_bitcoin5_blocks.json und arcus_bitcoin5_fetch.py.
+SHA256 der konkret verwendeten Blockdatei:
+27b7d17a26c23336cbba502ba510f49b47d4b45cb7b01bce104a560316ae9eac
+Abfragebeginn: https://blockstream.info/api/blocks/96
+Weitere Batch-URLs und Antwortprüfsummen stehen in der Datei.
+
+2. WARUM SECHS UND SIEBEN HIER NOCH KEINE FESTE VORSCHRIFT SIND
+Ein Bitcoin-Header besitzt tatsächlich sechs Felder:
+  Version:                  4 Bytes,  8 Hexzeichen.
+  Hash des vorherigen Blocks:32 Bytes, 64 Hexzeichen.
+  Merkle-Root:             32 Bytes, 64 Hexzeichen.
+  Zeit:                     4 Bytes,  8 Hexzeichen.
+  nBits:                    4 Bytes,  8 Hexzeichen.
+  Nonce:                    4 Bytes,  8 Hexzeichen.
+  Gesamt:                  80 Bytes,160 Hexzeichen.
+
+Der daraus berechnete Blockhash hat 32 Bytes bzw. 64 Hexzeichen und ist
+kein siebtes Headerfeld. Man könnte ihn zusätzlich zu den sechs Feldern
+als siebte Datenquelle für sieben Farben festlegen. Diese Auswahl wäre
+technisch möglich, beweist aber weder die Farbzuordnung noch die Auslesung.
+Die stark unterschiedlichen Feldbreiten benötigen eine weitere Regel.
+Ein 6×6-Gitter hat 36 Felder; Hex selbst verwendet 16 Ziffern, Base36 36.
+
+Das Format und die sechs Felder sind auch im originalen Bitcoin-Core-Tag
+v0.9.0 vom März 2014 nachweisbar, vor den Arcus-Videos. Der Quellen-Agent
+hat core.h und miner.cpp unverändert gespeichert. Historische ExtraNonce-
+Daten in der Coinbase dürfen nicht mit der vier Byte großen Header-Nonce
+verwechselt werden. Eine Blockhöhe steht nicht als siebtes Headerfeld im
+Header. Die spätere BIP-34-Höhenpflicht darf nicht rückwirkend auf die
+Coinbase-Daten der Blöcke 1–96 angewendet werden.
+
+Quellen:
+https://developer.bitcoin.org/reference/block_chain.html#block-headers
+https://raw.githubusercontent.com/bitcoin/bitcoin/v0.9.0/src/core.h
+https://raw.githubusercontent.com/bitcoin/bitcoin/v0.9.0/src/miner.cpp
+https://github.com/bitcoin/bips/blob/master/bip-0034.mediawiki
+Weitere Herkunftsprüfung: arcus_bitcoin5_sources.json und .txt.
+
+3. DIREKTE BASE36-BLOCKHÖHEN
+Geprüft wurde die natürliche numerische Rasterlesung:
+  q = 6*(Zeile−1) + Spaltenindex, q=0..35.
+  H = q1*36^5 + q2*36^4 + q3*36^3 + q4*36^2 + q5*36 + q6.
+Enthalten sind acht Drehungen/Spiegelungen, beide Ereignisrichtungen,
+beide Kanäle und alle 96 Videos: 3.072 Zahlen, keine freien Alphabete.
+
+  Morse: kleinster Wert 1.045.014; größter Wert 2.175.737.321.
+  Bild:  kleinster Wert 2.344.047; größter Wert 2.174.438.288.
+Keine Zahl ist höchstens 1.000.000; daher auch keine höchstens 400.000.
+Als sehr großzügiger historischer Vergleich wurde zusätzlich Block 400000
+abgerufen und sein Headerhash nachgerechnet. Sein Zeitstempel lautet
+25. Februar 2016, 16:24:44 UTC. Die getesteten höheren Zahlen können folglich
+keine bereits zur Veröffentlichung 2014 vorhandenen Blockhöhen auswählen.
+Beleg: arcus_bitcoin5_reference.json.
+
+Der Ausschluss ist auch ohne das Durchlesen aller Ergebnisse verständlich:
+Schon 36^5=60.466.176 und 36^4=1.679.616. Für eine Höhe unter einer Million
+müssten die ersten beiden Koordinaten dieselbe zu null orientierte Ecke
+sein. Nur Morse in Video 75 vorwärts erfüllt diese Voraussetzung (F1,F1).
+Dort ist aber schon die dritte Ziffer mindestens 22, und
+22*36^3=1.026.432. Die letzten drei Stellen können das nicht verkleinern.
+
+Die Farben wurden in dieser Probe absichtlich nicht eingesetzt. Sechs
+einzelne kleine Blockhöhen q=0..35 oder z=0..251 sind eine andere Leseregel
+und bleiben hier ungeprüft. Ebenso sind andere Alphabete oder nachfolgende
+mathematische Umrechnungen nicht von diesem Ausschluss erfasst.
+Dateien: arcus_bitcoin5_base36_*.
+
+4. SECHS RASTERPOSITIONEN ALS HEXINDIZES
+Die jeweilige Koordinate q=0..35 wählt eine Hexstelle aus dem 64-stelligen
+Blockhash oder der Merkle-Root. Je Video ergeben sechs Hexziffern drei Bytes;
+96 Videos ergeben 288 Bytes je Kanal. Geprüft wurden genau 64 Einstellungen:
+  2 Datenfelder × 8 Rasterorientierungen × 2 Ereignisrichtungen × 2 Bytefolgen.
+Byteumkehr meint die Umkehr der 32 Bytes, nicht der 64 einzelnen Hexziffern.
+
+Alle 64 Einstellungen enthalten in beiden Kanälen sicher bekannte Bytes,
+die weder druckbares ASCII32..126 noch Tab/LF/CR sind. Keine liefert somit
+unter genau dieser Direktlesung eine vollständige Textnachricht. Das gilt
+auch bei strenger Behandlung der qualifizierten Morse-Enden.
+
+Die reine Auslesung q=0..35 als Byteposition in nur 32 Hashbytes scheitert
+zudem an tatsächlich beobachteten Adressen 32..35. Alle acht Orientierungen
+haben solche Überschreitungen in beiden Kanälen. Ein nachträgliches Modulo
+wurde nicht stillschweigend eingeführt; es wäre eine zusätzliche Regel.
+
+5. FARBE UND KOORDINATE ALS BITADRESSE
+Eine eigene konkrete Zusatzidee verwendet die Kapazität
+  36 Rasterfelder × 7 Farben = 252 Tripel.
+Diese können 252 der 256 Bitpositionen eines Hashes adressieren. Das ist
+eine plausible mathematische Konstruktion, kein Urheberhinweis. Die vier
+übrigen Bitpositionen werden in dieser Definition nicht benutzt.
+
+Geprüft wurden genau die beiden natürlichen Anordnungen:
+  i = 7*q + f.
+  i = 36*f + q.
+Dabei ist f die natürliche ROYGBIV-Zahl0..6 oder ihre Umkehr.
+Insgesamt 512 Einstellungen enthalten zusätzlich beide Hashfelder, acht
+Rasterorientierungen, beide Bytefolgen, beide Bitrichtungen innerhalb eines
+Bytes und beide Ereignisrichtungen. Aus sechs Bits je Video entstehen
+insgesamt 576 Bits bzw. 72 Bytes pro Kanal. Auch das positionsweise XOR
+der ausgelesenen Morse- und Bildbits wurde zu 72 Bytes gepackt.
+
+Jede Einstellung liefert in jedem vorgesehenen Ausgabestrom mindestens
+ein sicher bekanntes Byte außerhalb der direkten ASCII-/Whitespace-Lesung.
+Unbekannte Farben wurden über alle sieben Möglichkeiten behandelt; ein
+Bit gilt nur dann trotzdem als bekannt, wenn sämtliche Möglichkeiten
+dasselbe Bit ergeben. Unsichere Koordinaten werden entsprechend variiert.
+
+Zusätzlich wurden drei Beziehungen ausschließlich auf den 563 vollständig
+streng belegten Paaren geprüft:
+  Morsebit = Bildbit überall:                    0 von 512 passen.
+  Morsebit XOR Bildbit global konstant:          0 von 512 passen.
+  Dieses XOR separat pro Ereignisposition konstant:0 von 512 passen.
+
+Beispiel für Blockhash, i=7q+f und unveränderte Standardreihenfolgen:
+  V1/P1: C5V liest Bit188=0; A6Y liest Bit212=1; XOR=1.
+  V1/P2: A3O liest Bit85=0; F5B liest Bit207=0; XOR=0.
+  V4/P1: A6O liest Bit211=0; E6O liest Bit239=0; XOR=0.
+Damit scheitern dort Gleichheit, global konstantes XOR und ein konstantes
+XOR an Position1. Für jede andere Einstellung sind Gegenbelege gespeichert.
+
+Die Darstellung von 96 Sechserbitgruppen mit dem Base64-Alphabet würde
+automatisch 96 Base64-Zeichen erzeugen. Das wäre eine Folge der Konstruktion
+und noch kein Nachweis einer Nachricht. Es wurde keine Suche nach zufällig
+lesbaren Textfragmenten oder Rangliste ähnlicher Wörter durchgeführt.
+Dateien: arcus_bitcoin5_extract_*.
+
+Unabhängige Kontrolle: Ein zweiter Simulator rechnete acht feste
+Bit-Einstellungen und sechs verschiedene Hex-Einstellungen über alle
+576 Ereignisse nach. Alle 40 Bit- und 18 Hex-Streamberichte stimmen in
+Bytes, Unsicherheitsmasken, Zählungen und Gegenbelegen. Das ist eine
+Implementierungsstichprobe, keine zweite vollständige Enumeration.
+Belege: arcus_bitcoin5_extract_audit.py, .json und .txt.
+
+6. KANN EIN HASHBYTE DER GESUCHTE DIFFERENZ-/XOR-SCHLÜSSEL SEIN?
+Zusätzlich wurde eine notwendige Bedingung geprüft, die jede beliebige
+Indexwahl abdeckt: Der erforderliche Schlüsselwert muss überhaupt irgendwo
+in den verfügbaren Bytes des betreffenden Blocks vorkommen.
+
+Verwendet wurden zwei natürliche Tripelcodierungen, 7q+f und 36f+q, sowie
+XOR, Bild−Morse modulo252 und Bild−Morse modulo256. Als erlaubte Bytequellen
+dienten der Blockhash, die Merkle-Root, beide gemeinsam und die großzügige
+Vereinigung aus 80 Headerbytes und 32 Blockhashbytes. Bei modulo252 werden
+auch die Quellbytes modulo252 genommen. Das sind 24 Bedingungsprüfungen,
+keine Behauptung, alle denkbaren Blockchiffren aufgezählt zu haben.
+
+Alle 24 Kombinationen haben harte Gegenbeispiele an gewöhnlichen Positionen
+1–5. Der besonders kleine Beleg lautet:
+  Video1, Position4: Morse E5R; Bild B3R.
+  Mit z=7q+f: Morse196, Bild91.
+  Benötigter XOR-Schlüssel: 196 XOR91 =159 =0x9f.
+  Weder Blockhash1 noch Merkle-Root1 enthält das Byte0x9f.
+Somit kann keine Koordinaten-/Farbwahl irgendeines einzelnen Bytes aus
+diesen beiden Hashes diesen konkreten Übergang erklären. Die Bytefolge
+ändert daran nichts, da sie die vorhandenen Bytewerte nicht ändert.
+
+Der Beleg gilt nicht für Kombinationen mehrerer Bytes, ganze Integerfelder,
+weitere Rechenschritte, andere Alphabete oder eine andere Blockzuordnung.
+Dateien: arcus_bitcoin5_mask_spec.json, _analysis.py, _results.json.
+Ein weiterer Agent baute die Zahlencodierungen und Headerbytes unabhängig
+auf und bestätigte sämtliche 24 Kennzahlen und ersten Gegenbeispiele.
+Auch im breiten Pool aus Header und Blockhash fehlt das oben benötigte
+Byte 0x9f. Die umgekehrte Differenzrichtung wurde nicht zusätzlich geprüft.
+Beleg: arcus_bitcoin5_mask_audit.json.
+
+7. WAS OFFEN BLEIBT
+Die Bitcoin-Idee kann allgemein weiterhin eine externe Datenquelle meinen,
+aus der beide Kanäle gemeinsam etwas berechnen. Auch eine Kombination aus
+Blockdaten, Ereignisnummer und einem weiteren Zustand bleibt offen. Eine
+einzige feste Übersetzung je Video genügt dagegen unabhängig von Bitcoin
+schon wegen des früher belegten Doppelinputs in Video64 nicht.
+
+Die Quellenrecherche identifizierte keine Bitcoin-Ankündigung oder eigene
+Website des Rätselerstellers. Das ist kein Beweis der Nichtverbindung.
+Namensgleiche heutige Handelsplattformen belegen keinen Bezug zu Arcus Grid.
+Die Anzahl sechs, die 96 Videos und 252 gegenüber 256 können Hypothesen
+motivieren, ersetzen aber keine durchgängig funktionierende Ausleseregel.
+
+Die Daten waren aus früheren Untersuchungen bekannt. Spezifikationen vor
+einzelnen Rechenläufen sind keine nachträglichen unabhängigen Testsätze.
+Es gibt weiterhin keinen bestätigten Klartext, kein Passwort und keine
+belegte Belohnung. Es wurde keine Wallet- oder Kontointeraktion ausgeführt.
+
+ERGÄNZENDE NACHVOLLZIEHBARKEIT
+Die Ergebnisse zur gleichzeitig geprüften Titel-/Wiederholungsidee stehen
+in Arcus_Sechs_Stellen_Pruefung_Runde_5.txt. Alle Daten, Spezifikationen,
+Skripte, Einzelbelege und Quellen liegen im gemeinsamen Arbeitsarchiv.
