@@ -1,0 +1,42 @@
+# Runde 6 – dokumentierter Ergebnisstand
+
+Die folgenden Resultate stammen aus der zuvor erstellten Übergabedokumentation. Die ursprünglichen zusätzlichen Runde-6-Dateien waren bei diesem Transfer nicht verfügbar; daher ist dies eine Zusammenfassung, keine bitidentische Wiederherstellung. Die deterministischen Kernzahlen wurden anhand des validierten Datensatzes erneut geprüft (576 Records, 563 strenge Paare, 506 Typen, 68 identische Ereignispaare, mittlerer Videoabstand 18,617647; Blockzahlen bestätigt). Für eine erneute Berechnung: `python3 research/round6_recheck.py`. Aussagen zu früheren Zufallssimulationen, geometrischen Ketten und Sprachvergleichen werden als dokumentierte frühere Befunde erhalten, nicht als neu reproduzierte Rechnungen ausgegeben.
+
+## Wesentliche Befunde
+
+### Exakte Wiederholungen sind vorhanden
+
+Eine vollständige gerichtete Kante ist hier das geordnete Paar **`(morse, visual)`**. Diese diskrete Definition benötigt keine räumliche Interpretation.
+
+Die 563 strengen Ereignisse ergeben **506 verschiedene Kantentypen**, davon **48 wiederholte Typen**, **57 zusätzliche Vorkommen** über je ein erstes Exemplar hinaus und **68 ungeordnete Paare identischer Ereignisse**. Diese vier Zahlen bezeichnen verschiedene Größen.
+
+| Vorkommen je Typ | Anzahl Typen | Beitrag zu den 68 gleichen Ereignispaaren |
+|---:|---:|---:|
+| 1 | 458 | 0 |
+| 2 | 41 | 41 |
+| 3 | 5 | 15 |
+| 4 | 2 | 12 |
+
+Beispiel: `A3O → F5B` liegt an den globalen Indizes **2, 7, 40, 49**, also in Video/Position **1/2, 2/1, 7/4, 9/1**. Die aufeinanderfolgenden Indexabstände sind **5, 33, 9**.
+
+Beim empirischen Neuzuordnen der vorhandenen Bildtripel zu den vorhandenen Morsetripeln entstehen im Mittel etwa vier identische Ereignispaare: analytisch **4,04452507** global und **4,24098128** innerhalb fester Zwölferfenster. Je 10.000 gespeicherte Ziehungen ergeben Mittelwerte **4,0604** beziehungsweise **4,2593**; keine erreicht 68. Das zeigt Paarungsstruktur gegenüber diesen Referenzen. Es identifiziert weder den Code noch die Absicht des Urhebers. Die Prüfungen sind explorativ; die Auswahlkorrekturen erfassen nicht die gesamte bisherige Rätselsuche.
+
+
+### Häufung am Anfang belegt keine 24er-Kapitel
+
+Feste Blöcke ab Video 1 mit Größen **16, 24, 32** enthalten jeweils **28, 39, 46** der 68 identischen Ereignispaare. Der stärkste standardisierte Wert bei Größe 24 beweist keine Kapitel dieser Länge. Die Häufung wird stark von frühen Videos getragen und ist auch mit gleitendem Wandel der Häufigkeiten vereinbar. Der Test misst gemeinsame Blockzugehörigkeit, keine nachgewiesenen Sprünge an Blockgrenzen. Die Zwölferfenster der lokalen Referenzen sind ebenfalls eine gewählte Vergleichsbedingung. Sie sind kein entziffertes Format.
+
+
+### Geometrie bleibt ein Modell
+
+Die geometrischen Rechnungen verwenden die ausdrücklich angenommene Einbettung `x = Spalte 0..5`, `y = Zeile 0..5`, `z = ROYGBIV 0..6` und gerade Segmente von Morse nach Bild. Gleichabständige Farbhöhen und gerade Striche sind keine aus dem Material bewiesenen Eigenschaften.
+
+Zwölf Ereignisse haben gleiche XY-Koordinaten in beiden Kanälen; alle liegen im inneren 4×4-Bereich und haben unterschiedliche Farben. Als XY-Marken sind davon acht isoliert und vier überdeckt. Im genannten 3D-Modell sind es zwölf vertikale Segmente. Exakte Schnittpunkte, bloße Projektionsüberdeckungen und gemeinsame Endpunkte werden getrennt geprüft.
+
+Keine beliebige Umordnung der sechs Striche eines Videos ergibt eine vollständige exakte End-zu-Start-Kette, auch bei erlaubter Strichumkehr und konservativer Behandlung der Unsicherheiten. Das schließt mehrteilige Zeichen, Sprünge, andere Zeichenregeln und Zustandsmodelle nicht allgemein aus.
+
+### Bisher keine direkte Token-zu-Schrift-Lösung
+
+506 unterschiedliche vollständige Kantentypen passen nicht zu einer festen **Eins-zu-eins-Zuordnung** auf 16 Hexzeichen, 26 Buchstaben oder 64 Base64-Zeichen. Die Rechnungen schließen damit keine homophonen, zustandsabhängigen oder mehrstufigen Verfahren aus. Die englischen Vergleichstexte sind zwei illustrative Bücher, kein allgemeiner Sprachdetektor.
+
+
