@@ -1,0 +1,99 @@
+ARCUS GRID — FORSCHUNGSBERICHT RUNDE 17 (2026-12-01, 03:37 CET)
+=====================================================================
+Repo: /root/Projekte/Youtube (main) | Seeds: 20261247..20261250
+Quelldaten (streng schreibgeschützt):
+  - research/recording_all_validation.json (576 Events in V01..V96, Pos 1..6)
+  - research/recording_all_audio_video_summary.tsv (96 Videos)
+Teilmengen-Buchführung (Originalindizes 1..96 / 1..6 bleiben stets erhalten):
+  - Alle Events: 576 | Strict XY: 575 (ohne V95P6 timing-distorted Mrow)
+  - Strict Mclr (identified / identified_terminal_fragment): 564 (alle identified: 570)
+  - Jointly strict (`strictly_supported_for_constraint_tests`): 563
+
+---------------------------------------------------------------------
+1. TRACK 1 — VERSCHACHTELTE NULL-PRÜFUNG DER Mxy 3-/4-GRAMME & UNIFORMITÄT
+   Script: research/round17/arcus_r17_track1_mxy_ngrams_and_local_drift.py
+   Output: research/round17/arcus_r17_track1_results.json (Seed 20261247, 20.12s)
+---------------------------------------------------------------------
+[A] Verschachtelte Nullmodelle für Mxy-N-Gramme (jeweils 1000 Perms; Lücke V95P6 nie überbrückt):
+  1) V37-96_strict_masked (359 valid): rep2=61, **rep3=7**, **rep4=2**, rep3_within_vid=2, rep3_cross_vid=2, within_vid_ABA=9.
+     - Null A (Era-Shuffle V37-96, exakte Mxy-Randsummen): rep3 mu=1.54 (**z=+4.26, p=0.003**), rep4 (**z=+8.85, p=0.002**), rep2 z=+2.26 (p=0.009).
+     - Null B (12-Block-Shuffle B4..B8, exakter lokaler Drift): rep3 mu=1.49 (**z=+4.48, p=0.002**), rep4 (**z=+9.63, p=0.003**), rep2 z=+2.22 (p=0.015).
+     - Null C (Positions-Shuffle innerhalb jedes Videos): rep3 mu=1.71 (**z=+4.11, p=0.002**), rep4 (**z=+9.22, p=0.002**), rep2 z=+1.98 (p=0.031).
+  2) V37-94_gapless (348 valid, komplett lückenlos): identische Befunde (rep3=7, Null A/B/C z=+4.20..+4.48, p=0.001..0.004; rep4=2, z=+8.42..+9.52, p<=0.005).
+  3) V01-96_strict_masked (575 valid): rep3=11 vs Null A/B/C mu=3.71..3.89 (**z=+3.42..+3.79, p=0.001..0.005**); rep4=2 (z=+5.40..+5.75, p<=0.011).
+  4) V01-36_gapless (216 valid): rep3=0, rep4=0 (p=1.000!). Der 3-/4-Gramm-Überschuss existiert ausschließlich ab V37!
+
+[B] Within-Video A-B-A Palindrom-Test (x[t]==x[t+2]) & I(Mcol; Mrow) & 36-Zellen-Uniformität:
+  - Within-video ABA auf allen 8 Kanälen (Vxy, Vcol, Vrow, Vclr, Mxy, Mcol, Mrow, Mclr):
+    KEIN Signal in V01-96 (z=-0.94..+1.34) oder V37-96 (z=-1.01..+1.12) -> keine A-B-A-Schleife innerhalb Videos.
+  - I(Mcol; Mrow): komplett unabhängig (V01-96 sxy z=-0.46 p=0.654; V01-36 z=+0.76; V37-96 z=+1.49; V25-96_dedup z=-0.09).
+  - **Scharfe Asymmetrie der 36-Zellen-Häufigkeiten (1000 Multinomial-Sim., df=35)**:
+    * **Mxy V01-96 (n=575)**: chi2=36.6 (**z=+0.23, p=0.383**, range 8..28) -> **statistisch uniform**! (V37-96 leicht gestreut: chi2=51.0, z=+1.89, p=0.042, range 1..18).
+    * **Vxy V01-96 (n=576)**: chi2=84.5 (**z=+5.66, p=0.001**, range 7..36) | V37-96: chi2=89.0 (**z=+6.55, p=0.001**, range 3..26) -> **stark ungleichmäßig**.
+
+---------------------------------------------------------------------
+2. TRACK 2 — Mclr LAG-1 SELBSTVERMEIDUNG & KAUSAL-BENCHMARK
+   Script: research/round17/arcus_r17_track2_mclr_lag1_and_structure.py
+   Output: research/round17/arcus_r17_track2_results.json (Seed 20261248, 10.58s)
+---------------------------------------------------------------------
+[A] Lag-Profil (lag 1..5 innerhalb Video & Cross pos6->pos1, n_strict=564 / n_allid=570):
+  - strict V01-96: lag1_within = **52/468 (11.1%)** vs_glob **z=-2.79 (p=0.004)** | vs_within_vid **z=-2.66 (p=0.011)**.
+  - allid570 V01-96: lag1_within = **52/474 (11.0%)** vs_glob **z=-3.07 (p=0.001)** | vs_within_vid **z=-2.56 (p=0.005)**.
+  - strict V37-96: lag1_within = **30/291 (10.3%)** vs_glob **z=-3.14 (p=0.004)** | vs_within_vid **z=-2.35 (p=0.012)**.
+  - Alle höheren Lags (`lag 2..5`: 14.4..21.6%) und `pos6->pos1` (18.0..19.1%) sind völlig flach (|z|<=1.69).
+
+[B] Exakte 7x7 Mclr Lag-1-Übergangsmatrix (vs 1000 within-vid Perms):
+  - Diag_sum strict V01-96 = 52 vs erw. 66.9 (z=-2.42, p_low=0.013).
+  - Verantwortlich sind fast ausschließlich **R->R (6 vs 13.3, z=-2.79)** und **Y->Y (12 vs 22.7, z=-3.30)**; in V37-96 analog R->R (3 vs 7.7, z=-2.19) und Y->Y (8 vs 15.3, z=-2.62). Alle anderen 5 Farben liegen nahe 0 (z=-0.79..+1.78). Top off-diagonal in V01-96: R->Y (27 vs 19.2, z=+2.21) und V->G (3 vs 8.5, z=-2.29).
+
+[C] Strikter präquentieller Kausal-Benchmark (V13-96, pos 2..6 n=409 / alle 6 Pos n=493):
+  - Gesamt V13-96: C1_lag1_only vs C0 +0.00264 Bit (z=+0.24); C2_excl -0.01267 Bit; C3_lag1+RY/GB/IV -0.00158 Bit.
+  - Aufspaltung: V13-36 negativ (-0.03905, z=-1.71), **V37-96 (n=291) schwach positiv +0.01955 Bit (z=+1.71)**; fixes RY/GB/IV liefert gegenüber C1 allein -0.00141 Bit (kein Beleg für kausale RY/GB/IV-Paarung bei Mclr).
+
+---------------------------------------------------------------------
+3. TRACK 3 — SYNCHRONER 10-OBSERVABLEN-BRUCHPUNKTATLAS & ANATOMIE VON V77
+   Script: research/round17/arcus_r17_track3_synchronized_changepoints.py
+   Output: research/round17/arcus_r17_track3_results.json (Seed 20261249, 8.39s)
+---------------------------------------------------------------------
+[A] Synchroner Bruchpunkt-Atlas über V01..V96 (s=6..90, 1000 Video-Perms):
+  - **V36-Cluster (synchron in beiden Kanälen)**:
+    * Mrow_marg: split=**V36**, stat=63.37, **z=+12.40, max_p=0.001**
+    * Vcol_marg: split=**V36**, stat=22.87, **z=+3.95, max_p=0.004**
+  - **V73..V77-Cluster (später Abfall)**:
+    * Vxy_Mcol_LOVO_acc: split=**V77**, stat=18.65, **z=+5.28, max_p=0.001** (auch isoliert in V37-96: **V77, z=+4.18, p=0.004**)
+    * unit_ms_tempo: split=**V73**, stat=17.24, **z=+4.92, max_p=0.006**
+  - Schwach/stationär: Vclr_marg (V25, p=0.040), Mclr_marg (p=0.157), Mcol_marg (p=0.144), Vrow_marg (p=0.702), Vclr_XOR1_rate (p=0.341), Mclr_lag1_same (V01-96 p=0.704; innerhalb V37-96 schwach V44 p=0.048).
+
+[B] Anatomie des V77-Bruchs (V01-77 n=462 vs V78-96 n=114):
+  - Ist V78-96 nur eine Pechsträhne seltenerer Vxy-Zellen? **NEIN!**
+    Mit den exakt in V78-96 besuchten Vxy-Feldern wären unter den V01-77-LOVO-Zelltrefferquoten **67.9/114 (59.6%)** erwartet gewesen; beobachtet werden **47/114 (41.2%)** (**z = -4.38**; auch unter stark geglättetem conc=4.0: erw. 57.9/114 = 50.8%, z=-2.10).
+    Inner-4x4-Anteil ändert sich kaum (45.5% -> 41.2%). Echter später Reinheitsverlust der Vxy->Mcol-Zuordnung.
+
+---------------------------------------------------------------------
+4. TRACK 4 — ARCUS 2D-GEOMETRIE-CV, 46.656 QUADRATISCHE MOD-6-POLYNOME & FREQUENZ-REINHEIT
+   Script: research/round17/arcus_r17_track4_mcol_rule_and_origin_tests.py
+   Output: research/round17/arcus_r17_track4_results.json (Seed 20261250, 124.20s)
+---------------------------------------------------------------------
+[A] Glatte 2D/Arcus-Softmax-Klassifikatoren vs volle 36er-Tabelle (11-Fold CV V01-77 n=462 / 12-Fold V01-96 n=576):
+  V01-77 (n=462):
+    - F0_marginal          : ll=2.5900 (0.0% des Signals, acc=20.1%)
+    - F1_linear            : ll=2.4539 (+0.1361 Bit, **18.1%**, acc=30.1%)
+    - F2_arcus_mirrorX_sym : ll=2.4308 (+0.1592 Bit, **21.1%**, acc=32.0%)
+    - F3_full_quad_2D      : ll=2.3398 (+0.2502 Bit, **33.2%**, acc=41.1%)
+    - F4_mirrorX_18_c4     : ll=2.0033 (+0.5866 Bit, **77.9%**, acc=50.0%)
+    - F5_full_36_c4        : ll=1.8366 (+0.7534 Bit, **100.0%**, acc=61.9%)
+  V01-96 (n=576): exakt analog (F1 15.9% -> F2 23.7% -> F3 32.3% -> F4 74.5% -> F5 100.0%).
+  ==> Nur rund **ein Drittel** (32-33%) der Vxy->Mcol-Information ist durch glatte 2D-Geometrie erklärbar; ca. **45%** stecken in nicht-glatter Mirror-X-Zellpaarung (75-78%), und **22-25%** in Links/Rechts-Asymmetrien einzelner Zellen.
+
+[B] Exakter Scan aller 46.656 quadratischen Mod-6-Polynome (200 Zell-Permutationen):
+  - V01-77: best = 148/462 (32.0%) vs Null 151.0 (**z=-0.30, p=0.617**) | V01-96: 176/576 (30.6%) vs 181.1 (**z=-0.45, p=0.647**).
+  - Einfache Regeln (XOR, Produkt mod 6, Summe mod 6, |dx-dy|, Ringe): max 36.6% (V01-77) / 35.1% (V01-96) -> weit unter 61.9% der Lookup-Tabelle. **FALSIFIZIERT.**
+
+[C] Frequenz-Reinheits-Korrelation über 36 Vxy-Felder:
+  - Pearson r(Zellhäufigkeit, LOVO-Acc) = +0.155 (p=0.214), r(n, H) = +0.187 -> häufige Vxy-Zellen (E3=36, A6=31) sind nicht systematisch reiner als seltene Zellen.
+
+---------------------------------------------------------------------
+HAUPT-SYNTHESE NACH RUNDE 17:
+1. Vxy->Mcol ist eine diskrete, zu ~75% Mirror-X-gepaarte 36->6 Lookup-Regel (nur ~33% glatte 2D-Geometrie, kein Polynom mod 6), die ab V78 echt in der Reinheit einbricht (59.6% -> 41.2%, z=-4.38).
+2. Mxy selbst ist marginal uniform über alle 36 Felder (p=0.383), während Vxy stark nicht-uniform ist (p=0.001).
+3. Ab V37 treten im Mxy-Strom überzufällig viele exakte 3-/4-Gramm-Wiederholungen auf (z=+4.11..+9.63 gegen Era-, Block- und Video-Nulls); zudem zeigt Mclr im selben Video bei lag=1 eine isolierte R->R / Y->Y Selbstvermeidung (z=-2.79 / -3.30).
