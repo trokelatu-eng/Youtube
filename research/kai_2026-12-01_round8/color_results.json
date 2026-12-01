@@ -1,0 +1,473 @@
+{
+  "analysis": "I(Vcolor; Morse component | Vxy, fixed time bin)",
+  "source_base_commit": "75288bc6259723c51969d768b1e4c5715d11cdf7",
+  "data_path": "research/recording_all_validation.json",
+  "data_sha256": "64e07582d15a85b095e4e04a7041617cd098e117655c3c749291104d2773b98f",
+  "source_git_blob_sha": "7057ea078ad304d7dabf4018ac5fbd8e25eee8dd",
+  "seed": 2026120101,
+  "rng": "numpy PCG64; SeedSequence(SEED).spawn(6) in sample-major/bin-width order",
+  "permutations_per_sample_and_bin": 4999,
+  "permutation_tie_tolerance_bits": 1e-12,
+  "numpy_version": "2.3.5",
+  "python_version": "3.12.14",
+  "primary_family": "6 tests: 2 targets times 3 fixed stratifications, Holm adjustment; exploratory on reused data",
+  "dedup_caveat": "First-occurrence selection uses both full Morse and full visual triples. This changes event frequencies and chronology. Dedup tails/adjustments are descriptive sensitivity quantities, not calibrated confirmation of conditional independence after selection.",
+  "null_caveat": "Assumes exchangeable color labels within each (Vxy,time-bin). Retains coarse chronology but not within-bin order, video clusters, or repeated-pair clusters. It cannot rule out finer temporal confounding.",
+  "support_caveat": "Short bins have small, often fixed-margin strata. Failure to reject such a low-power null does not show that color is irrelevant.",
+  "unchanged_source": true,
+  "analyses": {
+    "strict_563_primary": [
+      {
+        "n_events": 563,
+        "bin_width_videos": 96,
+        "n_fixed_time_bins": 1,
+        "n_observed_xy_time_strata": 36,
+        "stratum_size_histogram": {
+          "7": 1,
+          "8": 3,
+          "9": 2,
+          "11": 1,
+          "12": 3,
+          "13": 2,
+          "14": 5,
+          "15": 4,
+          "16": 4,
+          "17": 2,
+          "18": 1,
+          "19": 3,
+          "20": 1,
+          "23": 1,
+          "29": 1,
+          "31": 1,
+          "35": 1
+        },
+        "singleton_strata": 0,
+        "events_in_singleton_strata": 0,
+        "strata_with_multiple_colors": 36,
+        "events_in_strata_with_multiple_colors": 563,
+        "expected_event_color_changes_per_shuffle": 435.7302380937844,
+        "targets": {
+          "Mcol": {
+            "observed_cmi_bits": 0.7781661279250038,
+            "null_mean_bits": 0.662904766978945,
+            "excess_over_null_mean_bits": 0.11526136094605888,
+            "null_sd_bits": 0.022725841942024008,
+            "standardized_excess_descriptive": 5.071819175725266,
+            "null_quantiles_bits": {
+              "0.025": 0.6194807676878614,
+              "0.5": 0.6626289898127615,
+              "0.95": 0.7016287820219038,
+              "0.975": 0.7089180794850122,
+              "0.99": 0.717692477645543
+            },
+            "null_min_bits": 0.5889662950741664,
+            "null_max_bits": 0.7503895453565165,
+            "null_at_least_observed": 0,
+            "monte_carlo_upper_tail": 0.0002,
+            "strata_with_color_and_target_variation": 36,
+            "events_in_jointly_varying_strata": 563,
+            "strata_with_repeated_colors_and_repeated_targets": 36,
+            "events_in_repeated_both_strata": 563,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.0012000000000000001
+          },
+          "Mrow": {
+            "observed_cmi_bits": 1.0825022975836698,
+            "null_mean_bits": 0.9509063206461009,
+            "excess_over_null_mean_bits": 0.13159597693756886,
+            "null_sd_bits": 0.02562488087175563,
+            "standardized_excess_descriptive": 5.13547663289304,
+            "null_quantiles_bits": {
+              "0.025": 0.9010743068893126,
+              "0.5": 0.9508167460962494,
+              "0.95": 0.9932312322458344,
+              "0.975": 0.9996795791412351,
+              "0.99": 1.0110301289202106
+            },
+            "null_min_bits": 0.8537844361795698,
+            "null_max_bits": 1.0436033019710762,
+            "null_at_least_observed": 0,
+            "monte_carlo_upper_tail": 0.0002,
+            "strata_with_color_and_target_variation": 36,
+            "events_in_jointly_varying_strata": 563,
+            "strata_with_repeated_colors_and_repeated_targets": 36,
+            "events_in_repeated_both_strata": 563,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.0012000000000000001
+          }
+        }
+      },
+      {
+        "n_events": 563,
+        "bin_width_videos": 24,
+        "n_fixed_time_bins": 4,
+        "n_observed_xy_time_strata": 135,
+        "stratum_size_histogram": {
+          "1": 11,
+          "2": 17,
+          "3": 32,
+          "4": 18,
+          "5": 31,
+          "6": 14,
+          "7": 4,
+          "8": 2,
+          "10": 2,
+          "11": 2,
+          "12": 1,
+          "13": 1
+        },
+        "singleton_strata": 11,
+        "events_in_singleton_strata": 11,
+        "strata_with_multiple_colors": 117,
+        "events_in_strata_with_multiple_colors": 535,
+        "expected_event_color_changes_per_shuffle": 346.62181152181154,
+        "targets": {
+          "Mcol": {
+            "observed_cmi_bits": 0.7248890956124272,
+            "null_mean_bits": 0.6725507635972288,
+            "excess_over_null_mean_bits": 0.05233833201519844,
+            "null_sd_bits": 0.015920619631672215,
+            "standardized_excess_descriptive": 3.287455716301232,
+            "null_quantiles_bits": {
+              "0.025": 0.6416657333170926,
+              "0.5": 0.6722964837572996,
+              "0.95": 0.69855110854027,
+              "0.975": 0.7037979713123789,
+              "0.99": 0.709813232281536
+            },
+            "null_min_bits": 0.620351346105725,
+            "null_max_bits": 0.7335579846377136,
+            "null_at_least_observed": 5,
+            "monte_carlo_upper_tail": 0.0012,
+            "strata_with_color_and_target_variation": 94,
+            "events_in_jointly_varying_strata": 458,
+            "strata_with_repeated_colors_and_repeated_targets": 59,
+            "events_in_repeated_both_strata": 344,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.0024
+          },
+          "Mrow": {
+            "observed_cmi_bits": 1.061592875713784,
+            "null_mean_bits": 0.9915927497838892,
+            "excess_over_null_mean_bits": 0.0700001259298948,
+            "null_sd_bits": 0.015589715171643587,
+            "standardized_excess_descriptive": 4.49014784165007,
+            "null_quantiles_bits": {
+              "0.025": 0.9625263792469683,
+              "0.5": 0.9909455621954585,
+              "0.95": 1.0180239147671042,
+              "0.975": 1.0231639733631628,
+              "0.99": 1.029798675838313
+            },
+            "null_min_bits": 0.9390004245438839,
+            "null_max_bits": 1.0515831563116531,
+            "null_at_least_observed": 0,
+            "monte_carlo_upper_tail": 0.0002,
+            "strata_with_color_and_target_variation": 113,
+            "events_in_jointly_varying_strata": 522,
+            "strata_with_repeated_colors_and_repeated_targets": 64,
+            "events_in_repeated_both_strata": 362,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.0012000000000000001
+          }
+        }
+      },
+      {
+        "n_events": 563,
+        "bin_width_videos": 12,
+        "n_fixed_time_bins": 8,
+        "n_observed_xy_time_strata": 246,
+        "stratum_size_histogram": {
+          "1": 79,
+          "2": 76,
+          "3": 55,
+          "4": 26,
+          "5": 3,
+          "6": 3,
+          "7": 3,
+          "9": 1
+        },
+        "singleton_strata": 79,
+        "events_in_singleton_strata": 79,
+        "strata_with_multiple_colors": 155,
+        "events_in_strata_with_multiple_colors": 456,
+        "expected_event_color_changes_per_shuffle": 258.97301587301587,
+        "targets": {
+          "Mcol": {
+            "observed_cmi_bits": 0.5574185451461748,
+            "null_mean_bits": 0.5382435575799671,
+            "excess_over_null_mean_bits": 0.019174987566207724,
+            "null_sd_bits": 0.010531674263676828,
+            "standardized_excess_descriptive": 1.8206969837968892,
+            "null_quantiles_bits": {
+              "0.025": 0.5196394621131016,
+              "0.5": 0.5374449883116517,
+              "0.95": 0.5565478080313027,
+              "0.975": 0.5592294687849916,
+              "0.99": 0.5636526037684252
+            },
+            "null_min_bits": 0.49836861175747765,
+            "null_max_bits": 0.5863078213566374,
+            "null_at_least_observed": 191,
+            "monte_carlo_upper_tail": 0.0384,
+            "strata_with_color_and_target_variation": 109,
+            "events_in_jointly_varying_strata": 341,
+            "strata_with_repeated_colors_and_repeated_targets": 37,
+            "events_in_repeated_both_strata": 157,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.0384
+          },
+          "Mrow": {
+            "observed_cmi_bits": 0.7615164518209988,
+            "null_mean_bits": 0.7238950327780617,
+            "excess_over_null_mean_bits": 0.03762141904293714,
+            "null_sd_bits": 0.0099365626345011,
+            "standardized_excess_descriptive": 3.7861603078221884,
+            "null_quantiles_bits": {
+              "0.025": 0.7046780859240184,
+              "0.5": 0.7229101685287971,
+              "0.95": 0.7406721578716035,
+              "0.975": 0.7442245557401648,
+              "0.99": 0.7486570925888375
+            },
+            "null_min_bits": 0.6860453594663398,
+            "null_max_bits": 0.759304884329282,
+            "null_at_least_observed": 0,
+            "monte_carlo_upper_tail": 0.0002,
+            "strata_with_color_and_target_variation": 134,
+            "events_in_jointly_varying_strata": 404,
+            "strata_with_repeated_colors_and_repeated_targets": 32,
+            "events_in_repeated_both_strata": 137,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.0012000000000000001
+          }
+        }
+      }
+    ],
+    "unique_full_pairs_506_first_occurrence_sensitivity": [
+      {
+        "n_events": 506,
+        "bin_width_videos": 96,
+        "n_fixed_time_bins": 1,
+        "n_observed_xy_time_strata": 36,
+        "stratum_size_histogram": {
+          "7": 2,
+          "8": 2,
+          "9": 3,
+          "10": 1,
+          "11": 5,
+          "12": 2,
+          "13": 2,
+          "14": 8,
+          "15": 1,
+          "16": 3,
+          "17": 1,
+          "18": 2,
+          "19": 1,
+          "27": 1,
+          "28": 1,
+          "32": 1
+        },
+        "singleton_strata": 0,
+        "events_in_singleton_strata": 0,
+        "strata_with_multiple_colors": 36,
+        "events_in_strata_with_multiple_colors": 506,
+        "expected_event_color_changes_per_shuffle": 395.6701082972755,
+        "targets": {
+          "Mcol": {
+            "observed_cmi_bits": 0.7715698107336899,
+            "null_mean_bits": 0.7338807898922752,
+            "excess_over_null_mean_bits": 0.03768902084141468,
+            "null_sd_bits": 0.023550555269145304,
+            "standardized_excess_descriptive": 1.6003453171566127,
+            "null_quantiles_bits": {
+              "0.025": 0.68856585816452,
+              "0.5": 0.7338796662542835,
+              "0.95": 0.7728874145712912,
+              "0.975": 0.7805296496125407,
+              "0.99": 0.7909624339656743
+            },
+            "null_min_bits": 0.6528133618893548,
+            "null_max_bits": 0.8178524429255741,
+            "null_at_least_observed": 275,
+            "monte_carlo_upper_tail": 0.0552,
+            "strata_with_color_and_target_variation": 36,
+            "events_in_jointly_varying_strata": 506,
+            "strata_with_repeated_colors_and_repeated_targets": 36,
+            "events_in_repeated_both_strata": 506,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.3312
+          },
+          "Mrow": {
+            "observed_cmi_bits": 1.088298173779581,
+            "null_mean_bits": 1.0651913190905897,
+            "excess_over_null_mean_bits": 0.023106854688991207,
+            "null_sd_bits": 0.026526994884512482,
+            "standardized_excess_descriptive": 0.8710694441488324,
+            "null_quantiles_bits": {
+              "0.025": 1.0141681836524523,
+              "0.5": 1.0652258970192894,
+              "0.95": 1.1090375710076517,
+              "0.975": 1.117458030503224,
+              "0.99": 1.1283469139109847
+            },
+            "null_min_bits": 0.9568172943072866,
+            "null_max_bits": 1.156932671710807,
+            "null_at_least_observed": 967,
+            "monte_carlo_upper_tail": 0.1936,
+            "strata_with_color_and_target_variation": 36,
+            "events_in_jointly_varying_strata": 506,
+            "strata_with_repeated_colors_and_repeated_targets": 36,
+            "events_in_repeated_both_strata": 506,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.7744
+          }
+        }
+      },
+      {
+        "n_events": 506,
+        "bin_width_videos": 24,
+        "n_fixed_time_bins": 4,
+        "n_observed_xy_time_strata": 135,
+        "stratum_size_histogram": {
+          "1": 14,
+          "2": 23,
+          "3": 32,
+          "4": 25,
+          "5": 22,
+          "6": 10,
+          "7": 3,
+          "8": 3,
+          "11": 1,
+          "12": 2
+        },
+        "singleton_strata": 14,
+        "events_in_singleton_strata": 14,
+        "strata_with_multiple_colors": 114,
+        "events_in_strata_with_multiple_colors": 477,
+        "expected_event_color_changes_per_shuffle": 312.1400432900433,
+        "targets": {
+          "Mcol": {
+            "observed_cmi_bits": 0.7172158762145967,
+            "null_mean_bits": 0.6985764540812834,
+            "excess_over_null_mean_bits": 0.018639422133313266,
+            "null_sd_bits": 0.01605970220140833,
+            "standardized_excess_descriptive": 1.1606331113461563,
+            "null_quantiles_bits": {
+              "0.025": 0.6673243495390304,
+              "0.5": 0.6979760787965936,
+              "0.95": 0.7256440629863169,
+              "0.975": 0.7310885046901973,
+              "0.99": 0.7375017704961984
+            },
+            "null_min_bits": 0.647561503689228,
+            "null_max_bits": 0.7636778821520017,
+            "null_at_least_observed": 643,
+            "monte_carlo_upper_tail": 0.1288,
+            "strata_with_color_and_target_variation": 92,
+            "events_in_jointly_varying_strata": 408,
+            "strata_with_repeated_colors_and_repeated_targets": 50,
+            "events_in_repeated_both_strata": 275,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.644
+          },
+          "Mrow": {
+            "observed_cmi_bits": 1.0622886198598798,
+            "null_mean_bits": 1.0500455990481141,
+            "excess_over_null_mean_bits": 0.012243020811765648,
+            "null_sd_bits": 0.014927330353691086,
+            "standardized_excess_descriptive": 0.8201748418288547,
+            "null_quantiles_bits": {
+              "0.025": 1.022762928160275,
+              "0.5": 1.0494620882478776,
+              "0.95": 1.0746693758015602,
+              "0.975": 1.0801138175054406,
+              "0.99": 1.0865270833114418
+            },
+            "null_min_bits": 1.0005393856744318,
+            "null_max_bits": 1.107781801695164,
+            "null_at_least_observed": 1067,
+            "monte_carlo_upper_tail": 0.2136,
+            "strata_with_color_and_target_variation": 109,
+            "events_in_jointly_varying_strata": 465,
+            "strata_with_repeated_colors_and_repeated_targets": 54,
+            "events_in_repeated_both_strata": 287,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.7744
+          }
+        }
+      },
+      {
+        "n_events": 506,
+        "bin_width_videos": 12,
+        "n_fixed_time_bins": 8,
+        "n_observed_xy_time_strata": 244,
+        "stratum_size_histogram": {
+          "1": 95,
+          "2": 75,
+          "3": 50,
+          "4": 17,
+          "5": 3,
+          "6": 1,
+          "7": 2,
+          "8": 1
+        },
+        "singleton_strata": 95,
+        "events_in_singleton_strata": 95,
+        "strata_with_multiple_colors": 144,
+        "events_in_strata_with_multiple_colors": 399,
+        "expected_event_color_changes_per_shuffle": 226.9,
+        "targets": {
+          "Mcol": {
+            "observed_cmi_bits": 0.5316480177947884,
+            "null_mean_bits": 0.5350706708076026,
+            "excess_over_null_mean_bits": -0.003422653012814192,
+            "null_sd_bits": 0.009309439202317596,
+            "standardized_excess_descriptive": -0.3676540485878159,
+            "null_quantiles_bits": {
+              "0.025": 0.5158377411149466,
+              "0.5": 0.5346317628626284,
+              "0.95": 0.5504420395424703,
+              "0.975": 0.5543946087124307,
+              "0.99": 0.5568553053484713
+            },
+            "null_min_bits": 0.5039800336050652,
+            "null_max_bits": 0.5731886304601124,
+            "null_at_least_observed": 3363,
+            "monte_carlo_upper_tail": 0.6728,
+            "strata_with_color_and_target_variation": 100,
+            "events_in_jointly_varying_strata": 294,
+            "strata_with_repeated_colors_and_repeated_targets": 25,
+            "events_in_repeated_both_strata": 104,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.7744
+          },
+          "Mrow": {
+            "observed_cmi_bits": 0.7338099612845884,
+            "null_mean_bits": 0.7259288820805108,
+            "excess_over_null_mean_bits": 0.007881079204077657,
+            "null_sd_bits": 0.009007123987090387,
+            "standardized_excess_descriptive": 0.8749828708224009,
+            "null_quantiles_bits": {
+              "0.025": 0.7100945462648256,
+              "0.5": 0.7259048229446675,
+              "0.95": 0.7417150996245094,
+              "0.975": 0.7432069721584292,
+              "0.99": 0.7471595413283897
+            },
+            "null_min_bits": 0.6982368387549441,
+            "null_max_bits": 0.7565565522022305,
+            "null_at_least_observed": 1188,
+            "monte_carlo_upper_tail": 0.2378,
+            "strata_with_color_and_target_variation": 121,
+            "events_in_jointly_varying_strata": 349,
+            "strata_with_repeated_colors_and_repeated_targets": 19,
+            "events_in_repeated_both_strata": 82,
+            "support_caveat": "Joint variation alone does not ensure the CMI can vary: if either variable is unique per event, its stratum contribution is fixed; even repeated margins may give a fixed entropy.",
+            "holm_six_tests_adjusted_tail": 0.7744
+          }
+        }
+      }
+    ]
+  }
+}

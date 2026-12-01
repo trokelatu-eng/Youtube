@@ -1,0 +1,71 @@
+{
+  "repository": "trokelatu-eng/Youtube",
+  "research_date": "2026-12-01",
+  "analysis_base_commit": "75288bc6259723c51969d768b1e4c5715d11cdf7",
+  "publication_parent_commit": "5f27ca230419eb31f9926bbd86953fd6a348aff9",
+  "input_path": "research/recording_all_validation.json",
+  "input_sha256": "64e07582d15a85b095e4e04a7041617cd098e117655c3c749291104d2773b98f",
+  "scope": "All round files except this manifest itself; root README only gains research navigation links and an updated round6 label.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 17288,
+      "sha256": "a6f5c87fa527b1517a4fef5c3c7d7b74274d35bf4a12e13378629986761db0a4"
+    },
+    {
+      "path": "color_controls.py",
+      "bytes": 11084,
+      "sha256": "671c100d58c974f5fe308e99b7950a2664ee0a6ee2286dfd35a24df911cb3836"
+    },
+    {
+      "path": "color_notes.md",
+      "bytes": 8462,
+      "sha256": "26e05c3ee7af7f6ff42c6a4bfd583d3963034e2f579ac70bf10a47fbb32ed2b7"
+    },
+    {
+      "path": "color_results.json",
+      "bytes": 20769,
+      "sha256": "3696cc8398eeed9e7957c4f8f91e1e0030de281f246c177c47e85cb8f43af904"
+    },
+    {
+      "path": "independent_review.md",
+      "bytes": 6887,
+      "sha256": "67d370b8cdfda9ad5b976f588ac28cd567e433f98a7c8b8170d6fd0a67305a91"
+    },
+    {
+      "path": "predictive_notes.md",
+      "bytes": 9184,
+      "sha256": "a251a2c3b37d2cbdf437e55c633aacf9f5e7667d55537f7afc15e45785210abe"
+    },
+    {
+      "path": "predictive_results.json",
+      "bytes": 248298,
+      "sha256": "cbb5a1c77a75f72800918afe77495c0886eef580be35514caec92533a52505d7"
+    },
+    {
+      "path": "predictive_transfer.py",
+      "bytes": 14022,
+      "sha256": "934597b564cc359464dc0fb054bdba89039c830979e21183f0dbfb6fc4e32f1a"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 32,
+      "sha256": "4c40934e438ae009a1eb0b5a9322cce029fba6ca1af6e314c088c1957cee0c04"
+    },
+    {
+      "path": "temporal_changes.py",
+      "bytes": 13580,
+      "sha256": "e4dd0239f77c70ac75f845635d8e625a41b76c35d2ff101acfa0386ef64f75a1"
+    },
+    {
+      "path": "temporal_changes.svg",
+      "bytes": 92361,
+      "sha256": "d4dc83092418c415d9647d08bc0161488c34b6aee1ce3d8e58f852462a51e752"
+    },
+    {
+      "path": "temporal_results.json",
+      "bytes": 179146,
+      "sha256": "0d96d0bf50fdff3a2ab31891a5758d2f1cbf3abd7b00ce0e41dbcc5466a3e543"
+    }
+  ]
+}
