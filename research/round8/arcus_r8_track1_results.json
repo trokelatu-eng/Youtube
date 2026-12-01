@@ -1,0 +1,286 @@
+{
+  "seed": 20261208,
+  "mirror_symmetry": {
+    "mirror_X_cos_all": 0.5939,
+    "mirror_X_cos_V1_24": 0.3062,
+    "mirror_X_cell_perm_null_mean": 0.3848,
+    "mirror_X_cell_perm_z": 3.34,
+    "top5_col_pairings": [
+      {
+        "pairs": [
+          [
+            "A",
+            "F"
+          ],
+          [
+            "B",
+            "E"
+          ],
+          [
+            "C",
+            "D"
+          ]
+        ],
+        "mean_cos": 0.5939
+      },
+      {
+        "pairs": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "C",
+            "D"
+          ],
+          [
+            "E",
+            "F"
+          ]
+        ],
+        "mean_cos": 0.5606
+      },
+      {
+        "pairs": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "C",
+            "E"
+          ],
+          [
+            "D",
+            "F"
+          ]
+        ],
+        "mean_cos": 0.5172
+      },
+      {
+        "pairs": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "C",
+            "F"
+          ],
+          [
+            "D",
+            "E"
+          ]
+        ],
+        "mean_cos": 0.502
+      },
+      {
+        "pairs": [
+          [
+            "A",
+            "D"
+          ],
+          [
+            "B",
+            "E"
+          ],
+          [
+            "C",
+            "F"
+          ]
+        ],
+        "mean_cos": 0.4868
+      }
+    ],
+    "top5_row_pairings": [
+      {
+        "pairs": [
+          [
+            "1",
+            "5"
+          ],
+          [
+            "2",
+            "3"
+          ],
+          [
+            "4",
+            "6"
+          ]
+        ],
+        "mean_cos": 0.5239
+      },
+      {
+        "pairs": [
+          [
+            "1",
+            "4"
+          ],
+          [
+            "2",
+            "3"
+          ],
+          [
+            "5",
+            "6"
+          ]
+        ],
+        "mean_cos": 0.5049
+      },
+      {
+        "pairs": [
+          [
+            "1",
+            "5"
+          ],
+          [
+            "2",
+            "4"
+          ],
+          [
+            "3",
+            "6"
+          ]
+        ],
+        "mean_cos": 0.4386
+      },
+      {
+        "pairs": [
+          [
+            "1",
+            "6"
+          ],
+          [
+            "2",
+            "3"
+          ],
+          [
+            "4",
+            "5"
+          ]
+        ],
+        "mean_cos": 0.4339
+      },
+      {
+        "pairs": [
+          [
+            "1",
+            "5"
+          ],
+          [
+            "2",
+            "6"
+          ],
+          [
+            "3",
+            "4"
+          ]
+        ],
+        "mean_cos": 0.4307
+      }
+    ],
+    "MI_Vxy_to_Mcol": 1.0291,
+    "MI_symX_to_Mcol": 0.6948,
+    "MI_left_vs_right_to_Mcol": 0.0448
+  },
+  "binary_31_of_36_and_quadrants": {
+    "obs_max_3vs3_Vrow_Mcol": 398,
+    "null_3vs3_mean": 365.65,
+    "null_3vs3_z": 2.51,
+    "obs_max_2x2_quadrant": 398,
+    "null_2x2_mean": 389.47,
+    "null_2x2_z": 1.21,
+    "row1_vs_row4_identity_cos": 0.5013,
+    "row1_vs_row4_top5_Mcol_perms": [
+      [
+        0.8967,
+        "ADFBEC"
+      ],
+      [
+        0.8955,
+        "ADFEBC"
+      ],
+      [
+        0.8223,
+        "BDFAEC"
+      ],
+      [
+        0.8124,
+        "AEFBDC"
+      ],
+      [
+        0.8073,
+        "BDFEAC"
+      ]
+    ]
+  },
+  "geometric_curves_and_quadratic": {
+    "scan_hits_out_of_576": {
+      "row_major": 213,
+      "col_major": 165,
+      "boustrophedon_row": 213,
+      "boustrophedon_col": 165,
+      "diagonal": 185,
+      "anti_diagonal": 166,
+      "dist_center": 173,
+      "dist_bottom_center_arch": 190,
+      "dist_top_center_arch": 188,
+      "angle_from_bottom_center": 187,
+      "angle_from_center": 200
+    },
+    "best_quadratic_mod6_hits": 220,
+    "best_quadratic_mod6_params": [
+      0,
+      1,
+      5,
+      0,
+      3
+    ],
+    "unconstrained_dom_all_hits": 346
+  },
+  "exceptions_and_confusion": {
+    "rule_31_of_36_exceptions": [
+      [
+        "A5",
+        "B"
+      ],
+      [
+        "B3",
+        "A"
+      ],
+      [
+        "B6",
+        "C"
+      ],
+      [
+        "C1",
+        "B"
+      ],
+      [
+        "C4",
+        "D"
+      ],
+      [
+        "E6",
+        "A"
+      ]
+    ],
+    "Vrow_145_Mcol_counts": {
+      "A": 74,
+      "B": 29,
+      "C": 48,
+      "D": 17,
+      "E": 18,
+      "F": 70
+    },
+    "Vrow_236_Mcol_counts": {
+      "A": 44,
+      "B": 69,
+      "C": 45,
+      "D": 70,
+      "E": 67,
+      "F": 25
+    },
+    "errors_staying_in_same_ACF_BDE_group": "92/230 (0.400)"
+  }
+}

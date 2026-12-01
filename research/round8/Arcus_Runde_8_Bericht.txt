@@ -1,0 +1,23 @@
+ARCUS GRID – RUNDE 8 (TRACK 1: GITTER-ALGEBRA, SPIEGELSYMMETRIE & ARCUS-KURVEN)
+Stand: 1. Dezember 2026
+
+1. Mirror-X (A<->F, B<->E, C<->D) Cosinus: all=0.5939 (V1-24=0.3062), Null=0.3848 (z=+3.34)
+   Top Spalten-Paarungen: [{'pairs': [('A', 'F'), ('B', 'E'), ('C', 'D')], 'mean_cos': 0.5939}, {'pairs': [('A', 'B'), ('C', 'D'), ('E', 'F')], 'mean_cos': 0.5606}, {'pairs': [('A', 'B'), ('C', 'E'), ('D', 'F')], 'mean_cos': 0.5172}]
+   Top Zeilen-Paarungen : [{'pairs': [('1', '5'), ('2', '3'), ('4', '6')], 'mean_cos': 0.5239}, {'pairs': [('1', '4'), ('2', '3'), ('5', '6')], 'mean_cos': 0.5049}, {'pairs': [('1', '5'), ('2', '4'), ('3', '6')], 'mean_cos': 0.4386}]
+   MI(|x-2.5|, y -> Mcol) = 0.6948 vs voll 1.0291 (Anteil 67.5%, Links/Rechts=0.0448)
+2. 31/36-Regel (Vrow {1,4,5} <-> Mcol {A,C,F}): 398/576 (Null=365.65, z=+2.51)
+   2x2-Quadranten-Reinheit: 398/576 (Null=389.47, z=+1.21)
+   Zeile 1 vs Zeile 4 beste Mcol-Perm: [(0.8967, 'ADFBEC'), (0.8955, 'ADFEBC'), (0.8223, 'BDFAEC')]
+3. Kurvenscans (max 576): {'row_major': 213, 'col_major': 165, 'boustrophedon_row': 213, 'boustrophedon_col': 165, 'diagonal': 185, 'anti_diagonal': 166, 'dist_center': 173, 'dist_bottom_center_arch': 190, 'dist_top_center_arch': 188, 'angle_from_bottom_center': 187, 'angle_from_center': 200}
+   Bestes Quadrat mod 6: 220/576 (Params (0, 1, 5, 0, 3)) vs dom_all 346/576
+4. 5 Ausnahmen von 31/36: [('A5', 'B'), ('B3', 'A'), ('B6', 'C'), ('C1', 'B'), ('C4', 'D'), ('E6', 'A')]
+   Fehler innerhalb {ACF}/{BDE}: 92/230 (0.400)
+
+======================================================================
+TRACK 2: 2x2 HILL mod 6, DIGRAPH & ZUSTANDS-AUTOKEY (LAG 1..12)
+======================================================================
+1. Hill mod 6 (global): {'hits': 73, 'out_of': 576, 'A': [[2, 0], [1, 0]], 'flip_v': 0} vs Null=36.53 (z=+41.23)
+   Hill mod 6 (pro Video): {'hits': 150, 'out_of': 576, 'A': [[5, 0], [0, 0]], 'flip_v': 0} vs Null=148.57 (z=+0.61)
+   Digraph stats (288 Paare): {'n': 288, 'first_exact_xy': 11, 'swapped_cols': 8, 'both_same_row': 7, 'a_same_col': 39, 'both_same_col': 6, 'swapped_rows': 6}
+2. Lag-k MI-Gewinne Top 8: [{'lag': 2, 'state': 'Vclr_prev', 'obs_gain': 0.92621, 'null_mean': 0.99475, 'z': -2.57}, {'lag': 1, 'state': 'Mcol_prev', 'obs_gain': 0.9223, 'null_mean': 0.87124, 'z': 1.81}, {'lag': 2, 'state': 'Vcol_prev', 'obs_gain': 0.82628, 'null_mean': 0.87125, 'z': -1.79}, {'lag': 6, 'state': 'Vcol_prev', 'obs_gain': 0.92085, 'null_mean': 0.87084, 'z': 1.79}, {'lag': 12, 'state': 'Vcol_prev', 'obs_gain': 0.92598, 'null_mean': 0.88687, 'z': 1.49}, {'lag': 12, 'state': 'Vclr_prev', 'obs_gain': 1.02851, 'null_mean': 0.99281, 'z': 1.31}, {'lag': 3, 'state': 'Vrow_prev', 'obs_gain': 0.84257, 'null_mean': 0.86998, 'z': -1.05}, {'lag': 6, 'state': 'Vrow_prev', 'obs_gain': 0.83718, 'null_mean': 0.86345, 'z': -0.91}]
+3. Kumulative Summen-Zustände Top 6: [{'reset_per_video': True, 'state': 'cum_Mrow', 'obs_gain': 0.80119, 'null_mean': 0.85132, 'z': -1.9}, {'reset_per_video': False, 'state': 'cum_Mclr', 'obs_gain': 0.94964, 'null_mean': 0.98412, 'z': -1.27}, {'reset_per_video': True, 'state': 'cum_Vrow', 'obs_gain': 0.891, 'null_mean': 0.85513, 'z': 1.22}, {'reset_per_video': False, 'state': 'cum_Mrow', 'obs_gain': 0.83483, 'null_mean': 0.87033, 'z': -1.2}, {'reset_per_video': False, 'state': 'cum_Mcol', 'obs_gain': 0.83965, 'null_mean': 0.86456, 'z': -0.91}, {'reset_per_video': True, 'state': 'cum_Mclr', 'obs_gain': 0.93052, 'null_mean': 0.9545, 'z': -0.86}]
