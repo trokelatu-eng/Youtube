@@ -1,0 +1,66 @@
+ARCUS GRID - RUNDE 13 BERICHT (TEIL-WIEDERHOLUNGEN, MCLR-BENCHMARK, MROW-VCOL V01-36 & CHECKSUMS)
+=====================================================================================================
+
+Datensatz: research/recording_all_validation.json (Commit-Basis 0665801)
+- Alle Ereignisse: 576 | Strikte Paare: 563 | Strikte XY (ohne V95P6): 575 | Identifizierte Mclr: 570
+- Teil-Stichproben explizit: V01-36=216 | V01-36 dedup=185 | V13-36=144 | V37-96 strict=359 | V61-96 strict=209
+
+1. TRACK 1 - TEIL-WIEDERHOLUNGEN, 8x8-VERLAUF & END-BEREICH V61-96 (arcus_r13_track1_partial_repeats_and_eras.py, Seed 20261230)
+----------------------------------------------------------------------------------------------------------------------------------
+- 2x2-Tabelle aller Paare mit gleichem (Mxy, Vxy) (strict_563, Gesamt = 464 Paare):
+  * sameMclr=1, sameVclr=1 (exact_MV): 68 | sameMclr=1, sameVclr=0 (partial_A): 75
+  * sameMclr=0, sameVclr=1 (partial_C): 68 | sameMclr=0, sameVclr=0: 253
+- Nicht-exakter Überschuss (same Mxy & Vxy, ohne exakte (M,V)) gegen Within-Mcol-Null (1000 Permutationen):
+  * V01_24 (n=142): obs = 73 vs 38.82 (z = +6.463) | V25_60 (n=212): 40 vs 40.02 (z = -0.003) | V61_96 (n=209): 54 vs 41.71 (z = +2.269).
+- Endbereich V61-96 vs Kreuz-Echo V37-60 <-> V61-96 (strict_563, 1000 Within-Mcol-Permutationen):
+  * within_V61_96 (n=209): obs_exact_MV = 1 vs Null 1.181 (z = -0.163, p = 0.6773) — fast null Selbstwiederholung!
+  * within_V37_60 (n=141): obs_exact_MV = 4 vs Null 0.811 (z = +3.636, p = 0.0090).
+  * cross_V37_60_vs_V61_96: obs_pairs = 13 vs Null 2.118 (z = +7.915, p = 0.0010)! Wiederholungen in V61-96 sind Echos aus V37-60.
+- Pos-Lock (pos1 == pos2) in V25_96 (2000 Within-Video-Pos-Permutationen):
+  * exact_MV in V25_96: 8/26 = 0.3077 vs Null 4.30 (z = +1.908, p_high = 0.0595); V37_96: 5/18 = 0.2778 (z = +1.276).
+- Zeitliche Verteilung (8x8 Blöcke, 1000 Videopermutationen):
+  * Alle 5 Repeat-Typen (exact_MV, partial_A, partial_C, partial_C2, same_Mxy_Vxy) stark in V01-36 angereichert (z = +4.08..+8.30)
+    und über V36->V37 hinweg deutlich unterrepräsentiert (z = -3.21..-4.99).
+  * partial_C2 (same V & diff Mclr -> same Mrow, tot=149) bleibt auch in V61-96 positiv (z = +2.41).
+
+2. TRACK 2 & 2b - MCLR 105-PAARUNGEN, KAUSALER BENCHMARK & NORMIERTES XOR=5-SIGNAL (Seeds 20261231 / 20261234)
+----------------------------------------------------------------------------------------------------------------
+- Exhaustive Suche über alle 105 Paarungen auf n = 474 Video-internen Mclr-Übergängen (2000 Positionsshuffles, '?' fix):
+  * Platz #1: RY/GB/IV mit 95 Übergängen (max105 p = 0.0035)! Top 5: RY/GB/IV (95), RY/OI/GB (93), RY/OV/GB (91),
+    RY/OG/BV (89), RY/GI/BV (XOR==2: 87, Rang #5/105, z_single = +3.046, p_single = 0.0050, p_max105 = 0.0840).
+  * Einzelpaare (474 innerhalb / 89 über Videos): RY = 52 vs 38.38 (z = +3.165; V01-36 z=+3.122, V37-96 z=+1.853),
+    GB = 34 vs 27.86 (z = +1.556), IV = 9 vs 8.76 (z = +0.110).
+  * Gleichzeitiges Auftreten von Vclr OY/GB/IV und Mclr RY/GB/IV am selben Schritt (n=474): 21 vs Null 16.55 (z = +1.272).
+- Strikte kausale Mclr-Vorhersage V13-96 (n = 415 gültige Pos 2..6 ohne '?'):
+  * M0_marginal: 82/415 (19.76%), ll = 2.748262 bits.
+  * Keines der Ausschluss-/Paarmodelle schlägt M0_marginal im Log-Verlust: M4_lag1_antirepeat_only 94/415 (ll=2.760930),
+    M2_excl_plus_fixed_RYGIBV 92/415 (ll=2.776249), M3_excl_plus_adaptive_105 87/415 (ll=2.784574); auch unter Track 2b
+    lag1-only-Regeln maximal ll = 2.756360 (gain = -0.008098 bits).
+- Track 2b Normierte XOR-Differenz-Anteile unter Paaren mit gleichem (Mxy, Vxy) & ungleicher Farbe (1000 Permutationen):
+  * Mclr1 ^ Mclr2 == 5 ({R,G}, {O,V}, {Y,I}) bleibt nach exakter Nenner-Normierung deutlich unterdrückt:
+    Anteil = 0.0654 (6.54%) vs Null 0.1417 (14.17%, z = -4.759)! (Alle anderen Mclr XOR 1..7 liegen bei |z| <= 1.88;
+    Vclr_xor normierte Anteile haben max |z| = 2.105.) Künftige Prüfung auf Epochen-/Marginalkonfund nötig!
+
+3. TRACK 3 - MROW <-> VCOL FRÜHPHASE (V01-36) & SYNCHRONER 7-KANAL-CHANGEPOINT (Seed 20261232)
+------------------------------------------------------------------------------------------------
+- Mrow <-> Vcol überlebt Deduplizierung & Konditionierung auf Mcol strikt in V01-36 (1000 Permutationen):
+  * V01_36_all216: I_uncond = +0.1264 (z = +5.15, p = 0.001) | I_cond_Mcol = +0.3018 bits (z = +6.89, p = 0.001)
+  * V01_36_dedup_unique_MV (n=185): I_uncond = +0.0878 (z = +2.98, p = 0.007) | I_cond_Mcol = +0.1953 bits (z = +4.03, p = 0.001)!
+  * V13_36_all144 (ohne V01-12 Burst): I_cond_Mcol = +0.1552 bits (z = +2.87, p = 0.005).
+  * V37_96_strict359: I_uncond = +0.0120 (z = +0.82, p = 0.1938) | I_cond_Mcol = +0.0590 (z = +1.70, p = 0.0509).
+  * Regelprüfung V01-36 (500 Within-Mcol-Nulls): Vcol == pi(Mrow) erreicht 62/216 vs 52.20 (z = +3.047, p = 0.008),
+    einfache +/- mod 6 Verschiebungen sind null (z = -0.46 / -1.71).
+- Synchroner 7-Kanal-Changepoint-Scan (t = 6..90, 1000 Videopermutationen) trennt zwei unabhängige Brüche:
+  * Bruch #1 (Wiederholungsburst): ExactMV_rep_strict563 Peak exakt nach V12 (2*dLL = 40.787, max_p = 0.001).
+  * Bruch #2 (Mrow/Vcol-Regimewechsel): Mrow Peak exakt nach V36 (63.374, max_p = 0.001) und Vcol Peak exakt nach V36
+    (22.870, max_p = 0.007)! (Daneben Vclr schwacher Peak V25 = 13.129, max_p = 0.038; Mcol/Vrow/Mclr max_p >= 0.12.)
+
+4. TRACK 4 - JOINT (MCLR, VCLR), VIDEO-CHECKSUMS & 6-ZELLEN-KONSTELLATION (Seed 20261233)
+------------------------------------------------------------------------------------------
+- Joint (Mclr, Vclr) (id_570, dedup_strict): Keinerlei direkte Kopplung nach Deduplizierung (uncond z=-0.63, cond_Mcol z=-1.07,
+  cond_Vxy z=-1.24) und keine (Mclr +/- Vclr) mod 7 / XOR-Anomalie (max |z| <= 2.332).
+- Video-interne Checksums (pos6 vs +/-sum(pos1..5) mod m, xor5): NULL über alle 8 getesteten Kanalvarianten (alle |z| <= 1.610).
+- Video-Index v Invarianten (explorativ über 128 Tests): maximal Vrow vid_sum ~ v_mod2 (z=+3.532, p=0.0075) und
+  Mrow vid_sum ~ v_mod6 (z=+3.329, p=0.0075), nicht signifikant nach Multiplizitätskorrektur.
+- Ungeordnete 6-Zellen-Konstellation pro Video (2000 globale Shuffles): nur leichte Spreizung von Vxy durch fehlende Doppelbelegung
+  (mean_pair_euclid 3.1630 vs 3.0872, z=+2.220; centroid_dist z=-2.018); keine Spiegelpaar- oder Reihen-/Spaltenbalance-Regel (|z| <= 1.833).

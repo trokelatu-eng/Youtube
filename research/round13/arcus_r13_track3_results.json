@@ -1,0 +1,357 @@
+{
+  "seed": 20261232,
+  "mrow_vcol_dissection": {
+    "tables_6x6": {
+      "V01_36": [
+        [
+          4,
+          2,
+          4,
+          5,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          6,
+          2,
+          5,
+          1
+        ],
+        [
+          11,
+          15,
+          5,
+          15,
+          7,
+          17
+        ],
+        [
+          2,
+          8,
+          0,
+          17,
+          8,
+          8
+        ],
+        [
+          11,
+          5,
+          3,
+          1,
+          4,
+          2
+        ],
+        [
+          9,
+          5,
+          6,
+          9,
+          9,
+          5
+        ]
+      ],
+      "V37_96": [
+        [
+          21,
+          7,
+          15,
+          13,
+          13,
+          14
+        ],
+        [
+          11,
+          8,
+          16,
+          7,
+          14,
+          8
+        ],
+        [
+          7,
+          6,
+          6,
+          4,
+          11,
+          7
+        ],
+        [
+          14,
+          15,
+          9,
+          7,
+          9,
+          5
+        ],
+        [
+          7,
+          10,
+          11,
+          2,
+          20,
+          6
+        ],
+        [
+          14,
+          5,
+          13,
+          6,
+          9,
+          9
+        ]
+      ]
+    },
+    "mi_and_cmi_tests": {
+      "V01_36_all216": {
+        "I_uncond": {
+          "n": 216,
+          "obs_bits": 0.2153,
+          "null_bits": 0.089,
+          "excess_bits": 0.1264,
+          "z": 5.15,
+          "p": 0.001
+        },
+        "I_cond_Mcol": {
+          "n": 216,
+          "obs_bits": 0.8001,
+          "null_bits": 0.4984,
+          "excess_bits": 0.3018,
+          "z": 6.889,
+          "p": 0.001
+        }
+      },
+      "V01_36_dedup_unique_MV": {
+        "I_uncond": {
+          "n": 185,
+          "obs_bits": 0.1918,
+          "null_bits": 0.104,
+          "excess_bits": 0.0878,
+          "z": 2.978,
+          "p": 0.007
+        },
+        "I_cond_Mcol": {
+          "n": 185,
+          "obs_bits": 0.7819,
+          "null_bits": 0.5866,
+          "excess_bits": 0.1953,
+          "z": 4.034,
+          "p": 0.001
+        }
+      },
+      "V13_36_all144": {
+        "I_uncond": {
+          "n": 144,
+          "obs_bits": 0.2061,
+          "null_bits": 0.1401,
+          "excess_bits": 0.066,
+          "z": 1.706,
+          "p": 0.0599
+        },
+        "I_cond_Mcol": {
+          "n": 144,
+          "obs_bits": 0.8514,
+          "null_bits": 0.6962,
+          "excess_bits": 0.1552,
+          "z": 2.867,
+          "p": 0.005
+        }
+      },
+      "V37_96_strict359": {
+        "I_uncond": {
+          "n": 359,
+          "obs_bits": 0.064,
+          "null_bits": 0.052,
+          "excess_bits": 0.012,
+          "z": 0.824,
+          "p": 0.1938
+        },
+        "I_cond_Mcol": {
+          "n": 359,
+          "obs_bits": 0.4104,
+          "null_bits": 0.3513,
+          "excess_bits": 0.059,
+          "z": 1.704,
+          "p": 0.0509
+        }
+      }
+    },
+    "v01_36_rules_500withinMcol": {
+      "Vcol_eq_pi_Mrow_720": {
+        "obs": 62,
+        "null_withinMcol": 52.2,
+        "z": 3.047,
+        "p": 0.008
+      },
+      "Vcol_minus_Mrow_mod6_max": {
+        "obs": 42,
+        "null_withinMcol": 43.44,
+        "z": -0.463,
+        "p": 0.6866
+      },
+      "Vcol_plus_Mrow_mod6_max": {
+        "obs": 39,
+        "null_withinMcol": 44.59,
+        "z": -1.708,
+        "p": 0.994
+      }
+    }
+  },
+  "synchronized_changepoint_scan": {
+    "Mrow": {
+      "n_events": 575,
+      "peak_after_video": 36,
+      "peak_2dLL": 63.374,
+      "max_scan_perm1000_p": 0.001,
+      "v36_2dLL": 63.374,
+      "v36_perm1000_p": 0.001,
+      "top3_separated_peaks": [
+        [
+          36,
+          63.374
+        ],
+        [
+          42,
+          49.018
+        ],
+        [
+          30,
+          46.675
+        ]
+      ]
+    },
+    "Vcol": {
+      "n_events": 576,
+      "peak_after_video": 36,
+      "peak_2dLL": 22.87,
+      "max_scan_perm1000_p": 0.007,
+      "v36_2dLL": 22.87,
+      "v36_perm1000_p": 0.002,
+      "top3_separated_peaks": [
+        [
+          36,
+          22.87
+        ],
+        [
+          43,
+          20.514
+        ],
+        [
+          53,
+          17.307
+        ]
+      ]
+    },
+    "Mcol": {
+      "n_events": 576,
+      "peak_after_video": 90,
+      "peak_2dLL": 13.719,
+      "max_scan_perm1000_p": 0.1339,
+      "v36_2dLL": 4.128,
+      "v36_perm1000_p": 0.4356,
+      "top3_separated_peaks": [
+        [
+          90,
+          13.719
+        ],
+        [
+          84,
+          9.755
+        ],
+        [
+          55,
+          5.867
+        ]
+      ]
+    },
+    "Vrow": {
+      "n_events": 576,
+      "peak_after_video": 15,
+      "peak_2dLL": 9.209,
+      "max_scan_perm1000_p": 0.7023,
+      "v36_2dLL": 5.85,
+      "v36_perm1000_p": 0.2917,
+      "top3_separated_peaks": [
+        [
+          15,
+          9.209
+        ],
+        [
+          32,
+          8.442
+        ],
+        [
+          7,
+          7.726
+        ]
+      ]
+    },
+    "Mclr": {
+      "n_events": 570,
+      "peak_after_video": 16,
+      "peak_2dLL": 15.812,
+      "max_scan_perm1000_p": 0.1239,
+      "v36_2dLL": 12.667,
+      "v36_perm1000_p": 0.032,
+      "top3_separated_peaks": [
+        [
+          16,
+          15.812
+        ],
+        [
+          33,
+          13.93
+        ],
+        [
+          24,
+          13.336
+        ]
+      ]
+    },
+    "Vclr": {
+      "n_events": 576,
+      "peak_after_video": 25,
+      "peak_2dLL": 13.129,
+      "max_scan_perm1000_p": 0.038,
+      "v36_2dLL": 5.612,
+      "v36_perm1000_p": 0.1508,
+      "top3_separated_peaks": [
+        [
+          25,
+          13.129
+        ],
+        [
+          18,
+          11.669
+        ],
+        [
+          31,
+          8.28
+        ]
+      ]
+    },
+    "ExactMV_rep_strict563": {
+      "n_events": 563,
+      "peak_after_video": 12,
+      "peak_2dLL": 40.787,
+      "max_scan_perm1000_p": 0.001,
+      "v36_2dLL": 26.197,
+      "v36_perm1000_p": 0.001,
+      "top3_separated_peaks": [
+        [
+          12,
+          40.787
+        ],
+        [
+          18,
+          37.92
+        ],
+        [
+          24,
+          33.746
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "seed": 20261231,
+  "mclr_105_pairings_and_21_pairs": {
+    "n_within_pairs": 474,
+    "top5_pairings": [
+      {
+        "pairing": "RY/GB/IV",
+        "count": 95
+      },
+      {
+        "pairing": "RY/OI/GB",
+        "count": 93
+      },
+      {
+        "pairing": "RY/OV/GB",
+        "count": 91
+      },
+      {
+        "pairing": "RY/OG/BV",
+        "count": 89
+      },
+      {
+        "pairing": "RY/GI/BV",
+        "count": 87
+      }
+    ],
+    "RYGIBV_xor2": {
+      "obs": 87,
+      "rank_of_105": 5,
+      "null_mean": 68.5,
+      "z_single": 3.046,
+      "p_single": 0.005,
+      "p_max105": 0.084
+    },
+    "OYGBIV_xor1": {
+      "obs": 62,
+      "rank_of_105": 52
+    },
+    "best_pairing_max105_p": 0.0035,
+    "best_pairing_null_max_mean": 80.8,
+    "top_pairs_21": [
+      {
+        "pair": "RY",
+        "xor": 2,
+        "obs": 52,
+        "null_mean": 38.29,
+        "z": 3.199
+      },
+      {
+        "pair": "BV",
+        "xor": 2,
+        "obs": 17,
+        "null_mean": 12.12,
+        "z": 1.873
+      },
+      {
+        "pair": "BI",
+        "xor": 3,
+        "obs": 8,
+        "null_mean": 12.76,
+        "z": -1.731
+      },
+      {
+        "pair": "YV",
+        "xor": 4,
+        "obs": 15,
+        "null_mean": 20.2,
+        "z": -1.659
+      },
+      {
+        "pair": "GB",
+        "xor": 1,
+        "obs": 34,
+        "null_mean": 27.87,
+        "z": 1.636
+      },
+      {
+        "pair": "RG",
+        "xor": 5,
+        "obs": 39,
+        "null_mean": 32.44,
+        "z": 1.603
+      },
+      {
+        "pair": "OV",
+        "xor": 5,
+        "obs": 5,
+        "null_mean": 7.63,
+        "z": -1.255
+      },
+      {
+        "pair": "YG",
+        "xor": 7,
+        "obs": 45,
+        "null_mean": 40.24,
+        "z": 1.053
+      },
+      {
+        "pair": "OI",
+        "xor": 4,
+        "obs": 7,
+        "null_mean": 9.22,
+        "z": -0.98
+      },
+      {
+        "pair": "RI",
+        "xor": 7,
+        "obs": 14,
+        "null_mean": 16.76,
+        "z": -0.928
+      },
+      {
+        "pair": "YB",
+        "xor": 6,
+        "obs": 33,
+        "null_mean": 29.76,
+        "z": 0.832
+      },
+      {
+        "pair": "RO",
+        "xor": 3,
+        "obs": 13,
+        "null_mean": 15.09,
+        "z": -0.721
+      },
+      {
+        "pair": "OG",
+        "xor": 6,
+        "obs": 20,
+        "null_mean": 18.24,
+        "z": 0.584
+      },
+      {
+        "pair": "GV",
+        "xor": 3,
+        "obs": 16,
+        "null_mean": 17.67,
+        "z": -0.548
+      },
+      {
+        "pair": "RV",
+        "xor": 6,
+        "obs": 11,
+        "null_mean": 12.31,
+        "z": -0.495
+      },
+      {
+        "pair": "RB",
+        "xor": 4,
+        "obs": 20,
+        "null_mean": 21.42,
+        "z": -0.407
+      },
+      {
+        "pair": "OY",
+        "xor": 1,
+        "obs": 19,
+        "null_mean": 20.01,
+        "z": -0.322
+      },
+      {
+        "pair": "YI",
+        "xor": 5,
+        "obs": 16,
+        "null_mean": 16.84,
+        "z": -0.281
+      },
+      {
+        "pair": "IV",
+        "xor": 1,
+        "obs": 9,
+        "null_mean": 8.56,
+        "z": 0.196
+      },
+      {
+        "pair": "OB",
+        "xor": 7,
+        "obs": 11,
+        "null_mean": 10.55,
+        "z": 0.181
+      },
+      {
+        "pair": "GI",
+        "xor": 2,
+        "obs": 18,
+        "null_mean": 18.08,
+        "z": -0.027
+      }
+    ]
+  },
+  "causal_mclr_benchmark_v13_96": {
+    "M0_marginal": {
+      "n": 415,
+      "hits": 82,
+      "acc": 0.1976,
+      "delta_hits": 0,
+      "ll": 2.748262,
+      "gain_bits": 0.0,
+      "cluster_z": 0.0,
+      "choices": [
+        {
+          "block": 2,
+          "pairing": "NONE",
+          "p1": 1.0,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 3,
+          "pairing": "NONE",
+          "p1": 1.0,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 4,
+          "pairing": "NONE",
+          "p1": 1.0,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 5,
+          "pairing": "NONE",
+          "p1": 1.0,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 6,
+          "pairing": "NONE",
+          "p1": 1.0,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 7,
+          "pairing": "NONE",
+          "p1": 1.0,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 8,
+          "pairing": "NONE",
+          "p1": 1.0,
+          "p2": 1.0,
+          "boost": 1.0
+        }
+      ]
+    },
+    "M1_excl_only": {
+      "n": 415,
+      "hits": 86,
+      "acc": 0.2072,
+      "delta_hits": 4,
+      "ll": 2.775257,
+      "gain_bits": -0.026995,
+      "cluster_z": -1.856,
+      "choices": [
+        {
+          "block": 2,
+          "pairing": "NONE",
+          "p1": 0.4,
+          "p2": 0.4,
+          "boost": 1.0
+        },
+        {
+          "block": 3,
+          "pairing": "NONE",
+          "p1": 0.7,
+          "p2": 0.7,
+          "boost": 1.0
+        },
+        {
+          "block": 4,
+          "pairing": "NONE",
+          "p1": 0.8,
+          "p2": 0.8,
+          "boost": 1.0
+        },
+        {
+          "block": 5,
+          "pairing": "NONE",
+          "p1": 0.7,
+          "p2": 0.7,
+          "boost": 1.0
+        },
+        {
+          "block": 6,
+          "pairing": "NONE",
+          "p1": 0.8,
+          "p2": 0.8,
+          "boost": 1.0
+        },
+        {
+          "block": 7,
+          "pairing": "NONE",
+          "p1": 0.8,
+          "p2": 0.8,
+          "boost": 1.0
+        },
+        {
+          "block": 8,
+          "pairing": "NONE",
+          "p1": 0.8,
+          "p2": 0.8,
+          "boost": 1.0
+        }
+      ]
+    },
+    "M2_excl_plus_fixed_RYGIBV": {
+      "n": 415,
+      "hits": 92,
+      "acc": 0.2217,
+      "delta_hits": 10,
+      "ll": 2.776249,
+      "gain_bits": -0.027987,
+      "cluster_z": -1.359,
+      "choices": [
+        {
+          "block": 2,
+          "pairing": "RY/GI/BV",
+          "p1": 0.3,
+          "p2": 0.3,
+          "boost": 1.25
+        },
+        {
+          "block": 3,
+          "pairing": "RY/GI/BV",
+          "p1": 0.7,
+          "p2": 0.7,
+          "boost": 1.5
+        },
+        {
+          "block": 4,
+          "pairing": "RY/GI/BV",
+          "p1": 0.85,
+          "p2": 0.85,
+          "boost": 1.5
+        },
+        {
+          "block": 5,
+          "pairing": "RY/GI/BV",
+          "p1": 0.7,
+          "p2": 0.7,
+          "boost": 1.5
+        },
+        {
+          "block": 6,
+          "pairing": "RY/GI/BV",
+          "p1": 0.85,
+          "p2": 0.85,
+          "boost": 1.5
+        },
+        {
+          "block": 7,
+          "pairing": "RY/GI/BV",
+          "p1": 0.85,
+          "p2": 0.85,
+          "boost": 1.5
+        },
+        {
+          "block": 8,
+          "pairing": "RY/GI/BV",
+          "p1": 0.85,
+          "p2": 0.85,
+          "boost": 1.5
+        }
+      ]
+    },
+    "M3_excl_plus_adaptive_105": {
+      "n": 415,
+      "hits": 87,
+      "acc": 0.2096,
+      "delta_hits": 5,
+      "ll": 2.784574,
+      "gain_bits": -0.036313,
+      "cluster_z": -1.599,
+      "choices": [
+        {
+          "block": 2,
+          "pairing": "RY/GB/IV",
+          "p1": 0.3,
+          "p2": 0.3,
+          "boost": 2.0
+        },
+        {
+          "block": 3,
+          "pairing": "RY/GB/IV",
+          "p1": 0.7,
+          "p2": 0.7,
+          "boost": 1.75
+        },
+        {
+          "block": 4,
+          "pairing": "RY/GB/IV",
+          "p1": 0.85,
+          "p2": 0.85,
+          "boost": 1.75
+        },
+        {
+          "block": 5,
+          "pairing": "RY/GB/IV",
+          "p1": 0.7,
+          "p2": 0.7,
+          "boost": 1.75
+        },
+        {
+          "block": 6,
+          "pairing": "RY/GB/IV",
+          "p1": 0.85,
+          "p2": 0.85,
+          "boost": 1.75
+        },
+        {
+          "block": 7,
+          "pairing": "RY/OG/BV",
+          "p1": 0.85,
+          "p2": 0.85,
+          "boost": 1.75
+        },
+        {
+          "block": 8,
+          "pairing": "RY/OG/BV",
+          "p1": 0.85,
+          "p2": 0.85,
+          "boost": 1.5
+        }
+      ]
+    },
+    "M4_lag1_antirepeat_only": {
+      "n": 415,
+      "hits": 94,
+      "acc": 0.2265,
+      "delta_hits": 12,
+      "ll": 2.76093,
+      "gain_bits": -0.012668,
+      "cluster_z": -0.752,
+      "choices": [
+        {
+          "block": 2,
+          "pairing": "NONE",
+          "p1": 0.3,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 3,
+          "pairing": "NONE",
+          "p1": 0.85,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 4,
+          "pairing": "NONE",
+          "p1": 0.7,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 5,
+          "pairing": "NONE",
+          "p1": 0.6,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 6,
+          "pairing": "NONE",
+          "p1": 0.6,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 7,
+          "pairing": "NONE",
+          "p1": 0.6,
+          "p2": 1.0,
+          "boost": 1.0
+        },
+        {
+          "block": 8,
+          "pairing": "NONE",
+          "p1": 0.6,
+          "p2": 1.0,
+          "boost": 1.0
+        }
+      ]
+    }
+  }
+}

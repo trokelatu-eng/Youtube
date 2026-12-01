@@ -1,0 +1,220 @@
+{
+  "seed": 20261234,
+  "normalized_color_deltas": {
+    "Mclr_xor_norm_props": {
+      "denom_diff": 321,
+      "1": {
+        "cnt": 50,
+        "prop": 0.1558,
+        "null_prop": 0.1246,
+        "z": 1.882
+      },
+      "2": {
+        "cnt": 50,
+        "prop": 0.1558,
+        "null_prop": 0.1592,
+        "z": -0.185
+      },
+      "3": {
+        "cnt": 44,
+        "prop": 0.1371,
+        "null_prop": 0.1151,
+        "z": 1.403
+      },
+      "4": {
+        "cnt": 41,
+        "prop": 0.1277,
+        "null_prop": 0.1233,
+        "z": 0.282
+      },
+      "5": {
+        "cnt": 21,
+        "prop": 0.0654,
+        "null_prop": 0.1417,
+        "z": -4.759
+      },
+      "6": {
+        "cnt": 63,
+        "prop": 0.1963,
+        "null_prop": 0.1707,
+        "z": 1.427
+      },
+      "7": {
+        "cnt": 52,
+        "prop": 0.162,
+        "null_prop": 0.1656,
+        "z": -0.196
+      }
+    },
+    "Vclr_xor_norm_props": {
+      "denom_diff": 328,
+      "1": {
+        "cnt": 49,
+        "prop": 0.1494,
+        "null_prop": 0.156,
+        "z": -0.361
+      },
+      "2": {
+        "cnt": 37,
+        "prop": 0.1128,
+        "null_prop": 0.1375,
+        "z": -1.453
+      },
+      "3": {
+        "cnt": 43,
+        "prop": 0.1311,
+        "null_prop": 0.1266,
+        "z": 0.271
+      },
+      "4": {
+        "cnt": 51,
+        "prop": 0.1555,
+        "null_prop": 0.1518,
+        "z": 0.217
+      },
+      "5": {
+        "cnt": 40,
+        "prop": 0.122,
+        "null_prop": 0.1313,
+        "z": -0.519
+      },
+      "6": {
+        "cnt": 47,
+        "prop": 0.1433,
+        "null_prop": 0.148,
+        "z": -0.275
+      },
+      "7": {
+        "cnt": 61,
+        "prop": 0.186,
+        "null_prop": 0.1488,
+        "z": 2.105
+      }
+    }
+  },
+  "rygbiv_and_vclr_coincidence": {
+    "mclr_rygbiv_by_era": {
+      "all_474": {
+        "n_pairs": 474,
+        "RY": {
+          "obs": 52,
+          "null": 38.38,
+          "z": 3.165
+        },
+        "GB": {
+          "obs": 34,
+          "null": 27.86,
+          "z": 1.556
+        },
+        "IV": {
+          "obs": 9,
+          "null": 8.76,
+          "z": 0.11
+        },
+        "ALL3": {
+          "obs": 95,
+          "null": 75.0,
+          "z": 3.072
+        }
+      },
+      "V01_36": {
+        "n_pairs": 178,
+        "RY": {
+          "obs": 17,
+          "null": 10.05,
+          "z": 3.122
+        },
+        "GB": {
+          "obs": 14,
+          "null": 11.18,
+          "z": 1.219
+        },
+        "IV": {
+          "obs": 4,
+          "null": 4.06,
+          "z": -0.041
+        },
+        "ALL3": {
+          "obs": 35,
+          "null": 25.3,
+          "z": 2.649
+        }
+      },
+      "V37_96": {
+        "n_pairs": 296,
+        "RY": {
+          "obs": 35,
+          "null": 28.17,
+          "z": 1.853
+        },
+        "GB": {
+          "obs": 20,
+          "null": 16.63,
+          "z": 1.112
+        },
+        "IV": {
+          "obs": 5,
+          "null": 4.68,
+          "z": 0.193
+        },
+        "ALL3": {
+          "obs": 60,
+          "null": 49.48,
+          "z": 2.001
+        }
+      },
+      "across_89": {
+        "n_pairs": 89,
+        "RY": 6,
+        "GB": 3,
+        "IV": 2,
+        "ALL3": 11
+      }
+    },
+    "coincidence_VclrOYGBIV_vs_MclrRYGBIV_n474": {
+      "table_V1_M1": {
+        "00": 302,
+        "01": 74,
+        "10": 77,
+        "11": 21
+      },
+      "obs_both": 21,
+      "null_both": 16.55,
+      "z": 1.272
+    }
+  },
+  "causal_mclr_lag1_only": {
+    "M0_marg": {
+      "n": 415,
+      "hits": 82,
+      "delta_hits": 0,
+      "ll": 2.748262,
+      "gain_bits": 0.0,
+      "cluster_z": 0.0
+    },
+    "M1_lag1_only": {
+      "n": 415,
+      "hits": 94,
+      "delta_hits": 12,
+      "ll": 2.762687,
+      "gain_bits": -0.014425,
+      "cluster_z": -0.868
+    },
+    "M2_lag1_plus_RYGBIV": {
+      "n": 415,
+      "hits": 86,
+      "delta_hits": 4,
+      "ll": 2.75636,
+      "gain_bits": -0.008098,
+      "cluster_z": -0.423
+    },
+    "M3_lag1_plus_105": {
+      "n": 415,
+      "hits": 92,
+      "delta_hits": 10,
+      "ll": 2.757667,
+      "gain_bits": -0.009406,
+      "cluster_z": -0.495
+    }
+  }
+}
