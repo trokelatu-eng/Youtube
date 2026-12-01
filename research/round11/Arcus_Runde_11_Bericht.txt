@@ -1,0 +1,80 @@
+ARCUS GRID - RUNDE 11 BERICHT (KAUSALER VCLR-BENCHMARK, MIRROR-Y-KONTROLLE, REPEAT-LAG P=1..32 & TIMING/DIGRAPH-AUDIT)
+========================================================================================================================
+
+Datensatz: research/recording_all_validation.json (Commit-Basis 0665801 inkl. Kai Runde 9)
+- Alle Ereignisse: 576 | Strikte Constraint-Paare: 563 | Strikte XY ohne V95P6: 575 | Identifizierte Mclr-Dauern: 570
+- Vorwärts-Benchmarks V13-96: 420 Video-interne Übergänge (Pos 2..6, entsprechend Kai Runde 9) sowie 504 Ereignisse
+
+1. TRACK 1 - STRENG KAUSALER VCLR-BENCHMARK (arcus_r11_track1_causal_vclr_benchmark.py, Seed 20261222)
+-----------------------------------------------------------------------------------------------------
+Alle Parameter (Paarung aus 105, seen_pen, pair_boost, lag1/lag2..5-Split) ausschließlich auf V1..12k per Trainings-
+Log-Loss bestimmt und pro 12-Video-Prüfblock eingefroren:
+- Kais 420-Übergänge-Protokoll (V13-96, Pos 2..6, alpha=0.5):
+  * M0_marginal: 62/420 (14.76%), ll = 2.822673 bits (alpha=1.0: 2.821872 bits)
+  * M1_excl_only (nur Video-internes Ausschließen): 94/420 (22.38%, +32 Hits), ll = 2.712510,
+    Gain = +0.110163 bits (cluster_z = +4.13)
+  * M2_excl_plus_fixed_OYGBIV: 102/420 (24.29%, +40 Hits), ll = 2.683412,
+    Gain = +0.139261 bits (cluster_z = +4.37)
+  * M3_excl_plus_adaptive_105pairings (ohne hartcodierte Paarung): 104/420 (24.76%, +42 Hits), ll = 2.705404,
+    Gain = +0.117269 bits (cluster_z = +3.49; wählt ab Block 5 stabil OY/GB/IV, zuvor GB bereits ab Block 2)
+  * M4_excl_lag1_lag25_adaptive: 102/420 (24.29%), ll = 2.703937, Gain = +0.118737 bits (z = +3.31)
+- Alle 504 Ereignisse V13-96 (alpha=0.5, kontinuierliches prev_c):
+  * M0_marginal: 79/504 (15.67%), ll = 2.821401 bits
+  * M1_excl_only: 108/504 (+29 Hits), ll = 2.747399 (+0.074001 bits, z = +3.15)
+  * M2_excl_plus_fixed_OYGBIV: 119/504 (23.61%, +40 Hits), ll = 2.708858 (+0.112542 bits, z = +3.93)
+  * M3_excl_plus_adaptive_105pairings: 111/504 (+32 Hits), ll = 2.734127 (+0.087273 bits, z = +2.94)
+- Unabhängige Vxy-Selbstvermeidung innerhalb von Videos (1440 Paare):
+  * Beobachtet 24 gleiche Vxy-Paare im selben Video vs Global-Shuffle 43.60 (z = -2.988, p = 0.0010) und
+    Within-Vclr-Shuffle 42.82 (z = -2.978, p = 0.0015). Vxy meidet Wiederholungen im Video unabhängig von Vclr.
+
+2. TRACK 2 - MROW 15-PAARUNGS-MIRROR-Y-KONTROLLE, EINDEUTIGKEIT & GITTERWEGE (Seed 20261223)
+----------------------------------------------------------------------------------------------
+- Mrow 15-Paarungs-Kontrolle (Mcol festgehalten, strict_563):
+  * Ziel Vcol: natürliche Spiegelung 1-6/2-5/3-4 liegt auf Rang #1/15 mit cos = 0.7625 (Bereich 0.6236..0.7625,
+    Rang #2 ist 1-5/2-6/3-4 mit 0.7158) und MI = 0.3636 (Rang #1/15). Auf strict_xy_575 ebenfalls Rang #1/15 (0.7598).
+  * Ziel Vrow: 1-6/2-5/3-4 nur Rang #12/15 (cos = 0.7828 in [0.7738..0.8261], MI Rang #13/15).
+- Eindeutigkeit pro 6-Slot-Video (2000 globale Permutationen):
+  * Signifikant: Vclr (4.9375 vs 4.2220, z=+8.70, p=0.0005), Vxy (5.7500 vs 5.5693, z=+3.08, p=0.0020),
+    V (5.9896 vs 5.9225, z=+2.42, p=0.0220), Mclr_90full (4.2556 vs 4.0772, z=+2.27, p=0.0230),
+    Mcol (4.1562 vs 3.9867, z=+2.15, p=0.0390).
+  * Unauffällig: Vcol (z=+1.77), Vrow (z=+0.05), Mrow_95clean (z=-0.76), Mxy_95clean (z=-0.66), M_90full (z=+1.45), MV_90full (z=+0.76).
+- Video-interne Schrittgeometrie (Vxy n=480, Mxy_strict575 n=479) & Same-Pos-Verschiebung:
+  * Keine Turm-, Läufer-, Königs- oder Springer-Schrittregeln (alle |z| <= 1.66 gegen Within-Video-Shuffles).
+  * Same-Pos (Vxy - Mxy) gegen Within-Mcol-Null: lediglich zyklische H-Entropie leicht erniedrigt (z = -2.615) und
+    Bishop-Diagonale z = +2.253.
+
+3. TRACK 3 - ZEITLICHE ANATOMIE DER (M,V)-WIEDERHOLUNGEN & VIDEO-LAG-PERIODIZITÄT P=1..32 (Seed 20261224)
+----------------------------------------------------------------------------------------------------------
+- Feinkörniger Changepoint der (M,V)-Wiederholungsdichte (t=6..90, 1000 Videopermutationen):
+  * Maximum exakt nach Video V12 (nicht erst V24!):
+    - strict_563: 2*dLL = 40.787 (V01-12 Rate = 0.4930 vs V13-96 Rate = 0.1423, max_p = 0.0010)
+    - all_576: 2*dLL = 41.106 (V01-12 Rate = 0.4861 vs V13-96 Rate = 0.1389, max_p = 0.0010)
+- Lag- & Positionsanatomie der 68 exakten (M,V)-Paare (strict_563):
+  * Gesamt (n=68): mean_lag = 18.618 Videos (Null = 32.3716, z = -4.619), median = 11, frac(lag<=5) = 0.2206
+    (Null = 0.1009, z = +3.297), pos_match = 15/68 = 0.2206 (Pos-Perm-Null 0.1668, z = +1.164).
+  * Subsets: both_V01_24 (n=33, mean_lag=7.788, median=6), both_V25_96 (n=26, mean_lag=26.115, median=24),
+    cross_24 (n=9, mean_lag=36.667, median=30).
+- Video-Lag-Periodizitätsscan P=1..32 über 8 Kanäle (1000 Videopermutationen, 96x96 Matrix):
+  * Mrow bei P = 2 Videos: aligned = 0.2362 vs 0.1699 (z = +4.321, p_bonf32 = 0.0639) und
+    multiset = 0.5702 vs 0.5049 (z = +4.232, p_bonf32 = 0.0320)!
+  * Mxy multiset bei P = 18: 0.1906 vs 0.1438 (z = +3.241, p_bonf32 = 0.0320).
+  * Alle übrigen Kanäle (Mcol, Mclr, Vcol, Vrow, Vclr, Vxy): alle p_bonf32 >= 0.0959.
+  * Hinweis: Ob Mrow P=2 echte 2-Video-Alternierung oder Epochen-Autokorrelation (V37-Bruch) ist, muss gegen P=1,3,4
+    und innerhalb V01-36 / V37-96 in Runde 12 getrennt geprüft werden.
+
+4. TRACK 4 - TIMING-SIDECHANNEL, MULTI-INFORMATION & PLAYFAIR/BASE-36 (Seed 20261225)
+--------------------------------------------------------------------------------------
+- Per-Event Timing-Audit (n=570 vollständige Dauern, 0 fehlende Timing-Felder, OLS slope = 0.022397 s/unit, intercept = 0.05076 s):
+  * residual_dur zeigt starken Epochenunterschied vor/nach V37: z = +30.948, p = 0.001 (V01-36 Mean +0.00614 s vs
+    V37-96 Mean -0.00369 s), plus rep_flag (z = +3.361, p = 0.017) und Mcol (z = +2.705, p = 0.021).
+  * inter_morse_gap (n=480): era z = +6.837, p = 0.001 (0.15984 s vs 0.15811 s).
+  * vis_morse_offset (n=570): Mcol z = +4.322, p = 0.003 (E: 0.31606 s vs B: 0.39314 s — zu prüfen als möglicher
+    Einfluss der Zeichendauer auf image_sample_s vs morse_start_s).
+- Exakte Multi-Informations-Zerlegung (500 Permutationen, Excess-Bits und z):
+  * strict_563: Mcol~Vxy = 0.7985 (+30.80), Mrow|Mcol = 0.2236 (+8.00), Mclr|Mxy = 0.1586 (+7.31), Vclr|Vxy = 0.1303 (+8.90), Total = 0.2014 (+29.90).
+  * dedup_strict_506: Mcol~Vxy = 0.7517 (+26.41), Mrow|Mcol = 0.1109 (+3.55), Mclr|Mxy = 0.0208 (+0.97), Vclr|Vxy = -0.0344 (-3.35).
+  * V25_96_dedup_396: Mcol~Vxy = 0.6446 (+17.75) bleibt als EINZIGE signifikante kopplungsübergreifende Information;
+    Mrow|Mcol = 0.0153 (+0.45), Mclr|Mxy = 0.0314 (+1.57), Vclr|Vxy = -0.0222 (-2.34) fallen komplett ins Rauschen.
+- Playfair-720 & Base-36 (all_575):
+  * Vrow == pi(Mrow): max 129/575 vs Within-Mcol-Null 121.91 (p = 0.0978).
+  * Base-36 (V+/-M mod 36, XOR, row/col-major): maximal IoC = 0.03055 (weit unter 0.050).
